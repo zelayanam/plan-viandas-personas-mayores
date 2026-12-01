@@ -1,0 +1,2048 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viandas Mayores · Comer bien después de los 65</title>
+<style>
+:root{--verde:#2b4d38;--verde2:#3d6b50;--terra:#bd6239;--crema:#faf6ee;--arena:#f0e6d6;
+--texto:#2b2a24;--gris:#6d6a5e;--blanco:#fffdf9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--texto);line-height:1.65}
+header{position:sticky;top:0;z-index:50;background:var(--verde);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.barra{max-width:1100px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.marca{font-weight:bold;font-size:17px;letter-spacing:.04em;color:#fff;text-decoration:none;white-space:nowrap}
+.marca span{color:#f3c877}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#dbe5d3;text-decoration:none;font-family:Arial,sans-serif;font-size:13px;padding:7px 10px;border-radius:6px;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.13);color:#fff}
+.btn-print{background:#f3c877;color:#2b2a24;border:0;border-radius:999px;padding:8px 14px;font-family:Arial,sans-serif;font-weight:bold;font-size:13px;cursor:pointer}
+main{max-width:1100px;margin:0 auto;padding:0 18px 80px}
+section{padding-top:54px}
+h1{font-size:clamp(26px,4vw,40px);color:var(--verde);margin:0 0 6px;line-height:1.15}
+h2{font-size:clamp(21px,3vw,28px);color:var(--verde2);margin:38px 0 8px;border-bottom:2px solid var(--arena);padding-bottom:6px}
+h3{font-size:18px;color:var(--terra);margin:24px 0 4px}
+p{margin:.5em 0}
+.meta{color:var(--gris);font-size:13.5px;font-style:italic}
+.hero{background:var(--verde);color:#fff;border-radius:16px;padding:52px 34px;margin-top:26px;text-align:center}
+.hero .kicker{color:#f3c877;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.hero h1{color:#fff;font-size:clamp(32px,6vw,56px);margin:12px 0 10px}
+.hero p{color:#dbe5d3;font-size:17px;margin:0}
+.datos{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.datos span{background:rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-family:Arial,sans-serif;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--blanco);border:1px solid #e2d8c8;border-left:5px solid var(--terra);border-radius:10px;padding:16px 18px;transition:transform .12s}
+a.card:hover{transform:translateY(-2px)}
+a.card h3{margin:0 0 4px;font-size:17px;color:var(--verde)}
+a.card p{margin:0;color:var(--gris);font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:12px 0;background:var(--blanco)}
+th{background:var(--verde2);color:#fff;text-align:left;padding:7px 8px;font-size:12.5px}
+td{border:1px solid #e2d8c8;padding:6px 8px;vertical-align:top}
+tr:nth-child(even) td{background:#fdfaf4}
+td.dia{font-weight:bold;color:var(--verde);white-space:nowrap}
+a{color:#8f4626}
+.tabla-scroll{overflow-x:auto}
+.receta{background:var(--blanco);border:1px solid #e2d8c8;border-radius:12px;padding:22px 24px;margin:18px 0;scroll-margin-top:80px}
+.receta h2{margin-top:0;border:0;font-size:25px;color:var(--verde)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 14px}
+.chip{background:var(--arena);color:#5a5345;border-radius:999px;padding:4px 11px;font-family:Arial,sans-serif;font-size:12px}
+.nutri{background:#e7efe4;border-radius:8px;padding:10px 14px;font-size:13.5px;margin-top:14px}
+.box{background:#fffdf9;border:1px solid #e2d8c8;border-left:5px solid var(--terra);padding:14px 18px;margin:14px 0;border-radius:0 8px 8px 0}
+.alerta{background:#fdf0e8;border-left:5px solid #b23b2e;padding:14px 18px;margin:14px 0;border-radius:0 8px 8px 0}
+.volver{display:inline-block;margin-top:12px;font-family:Arial,sans-serif;font-size:13px;text-decoration:none;color:var(--terra)}
+.buscador{width:100%;padding:12px 16px;border:1px solid #d8cdbb;border-radius:10px;font-size:15px;font-family:inherit;background:var(--blanco);margin:10px 0 4px}
+footer{background:var(--verde);color:#dbe5d3;text-align:center;padding:28px 18px;font-size:13px;margin-top:40px}
+@media print{header,nav,.btn-print,.buscador,.volver{display:none!important}section{page-break-inside:avoid}.receta{page-break-inside:avoid;border:0}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <div class="barra">
+    <a class="marca" href="#inicio">VIANDAS <span>MAYORES</span></a>
+    <nav><a href='#menus'>Menús</a><a href='#recetas'>Recetas</a><a href='#compras'>Compras</a><a href='#viandas'>Viandas</a><a href='#nutricion'>Nutrición</a><a href='#diabetes'>Diabetes</a><a href='#hipertension'>Hipertensión</a><a href='#texturas'>Texturas</a><a href='#alergias'>Alergias</a><a href='#equivalencias'>Equivalencias</a><a href='#autoria'>Autoría</a></nav>
+    <button class="btn-print" onclick="window.print()">Imprimir</button>
+  </div>
+</header>
+<main>
+
+<section id="inicio">
+<div class="hero">
+  <div class="kicker">Edición revisada · 2026</div>
+  <h1>Comer bien después de los 65</h1>
+  <p>8 semanas de menús, 66 recetas y listas de compras para cada estación.</p>
+  <div class="datos">
+    <span>2 menús</span><span>4 estaciones</span><span>66 recetas</span>
+    <span>Carbohidratos y sodio por porción</span><span>Diabetes · Hipertensión · Texturas</span>
+  </div>
+</div>
+<div class="grid">
+  <a class="card" href="#menus"><h3>Menús por estación</h3><p>Invierno, otoño, primavera y verano, con dos semanas cada uno.</p></a>
+  <a class="card" href="#recetas"><h3>Las 66 recetas</h3><p>Ingredientes en gramos, tazas y onzas, y nutrientes por porción.</p></a>
+  <a class="card" href="#compras"><h3>Listas de compras</h3><p>Por estación y por menú, con cantidades.</p></a>
+  <a class="card" href="#diabetes"><h3>Diabetes</h3><p>Conteo de carbohidratos y porciones de 15 g.</p></a>
+  <a class="card" href="#hipertension"><h3>Hipertensión</h3><p>Sodio por porción y sabor sin sal.</p></a>
+  <a class="card" href="#texturas"><h3>Texturas y disfagia</h3><p>Niveles, señales de alerta y adaptaciones.</p></a>
+</div>
+</section><section id='menus'><h1>Menús por estación</h1><p class='meta'>Toca cualquier plato para ir a su receta. Los meses están escritos para el hemisferio sur; en el hemisferio norte usa el menú de la estación opuesta.</p><h2>Invierno</h2><p class='meta'>Hemisferio sur: 21 de junio al 20 de septiembre · Hemisferio norte: 21 de diciembre al 20 de marzo</p><h3>Menú A · Sabores de casa</h3>
+<p class='meta'>Platos de olla y horno, con legumbres y carnes magras. Rinde para varios días.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_pollo_horno_batata'>Pollo al horno con batata y zapallo</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_tortilla_acelga'>Tortilla de acelga y papa</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_guiso_lentejas'>Guiso de lentejas con carne y zapallo</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_merluza_pure_calabaza'>Merluza al horno con puré de calabaza y brócoli</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_albondigas_arroz'>Albóndigas de carne con arroz integral</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_sopa_verduras_huevo'>Sopa de verduras con fideos y huevo</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_milanesa_pollo_horno'>Milanesa de pollo al horno con ensalada de remolacha</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_revuelto_zapallitos'>Revuelto de zapallitos y huevo</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_tarta_acelga_ricota'>Tarta de acelga y ricota</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_salteado_pollo_arroz'>Salteado de pollo con arroz y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_merluza_papas_horno'>Merluza con papas y zanahorias al horno</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_sopa_lentejas'>Sopa de lentejas y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_carne_horno_ensalada_papa'>Carne al horno con ensalada de papa y huevo</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_zapallitos_rellenos'>Zapallitos rellenos de carne y ricota</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1778 kcal · 94 g de proteína · 206 g de carbohidratos · 1037 mg de calcio · 1710 mg de sodio.</p><h3>Menú B · Cocina mediterránea</h3>
+<p class='meta'>Pescado, legumbres y horno, con más verduras y aceite de oliva.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_merluza_mediterranea'>Merluza a la mediterránea con arroz y brócoli</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_tortilla_espinaca'>Tortilla de espinaca y queso</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_pollo_curry'>Pollo al curry suave con batata y arroz</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_sopa_zapallo'>Sopa crema de zapallo con tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_ensalada_garbanzos_atun'>Ensalada completa de garbanzos, atún y huevo</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_budin_verduras'>Budín de verduras con ensalada</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_carne_salteada_fideos'>Carne salteada con fideos integrales y verduras</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_tortilla_papa_horno'>Tortilla de papa y cebolla al horno</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_merluza_pure_espinaca'>Merluza con puré de papa y espinaca</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_arroz_pollo_wok'>Arroz integral con pollo y verduras al wok</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_guiso_garbanzos'>Guiso de garbanzos con carne y calabaza</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_tarta_puerro'>Tarta de puerro y queso</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_pollo_relleno_quinoa'>Pollo relleno de verduras con ensalada de quinoa</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_sopa_calabaza'>Sopa de calabaza, jengibre y naranja</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1773 kcal · 91 g de proteína · 205 g de carbohidratos · 1062 mg de calcio · 1537 mg de sodio.</p><h2>Otoño</h2><p class='meta'>Hemisferio sur: 21 de marzo al 20 de junio · Hemisferio norte: 21 de septiembre al 20 de diciembre</p><h3>Menú A · Sabores de casa</h3>
+<p class='meta'>Horno moderado y guisos livianos, con zapallo y manzana de la temporada.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_pollo_horno_batata'>Pollo al horno con batata y zapallo</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_tortilla_acelga'>Tortilla de acelga y papa</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_guiso_lentejas'>Guiso de lentejas con carne y zapallo</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_v_caprese'>Ensalada caprese con pan integral</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_albondigas_arroz'>Albóndigas de carne con arroz integral</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_sopa_verduras_huevo'>Sopa de verduras con fideos y huevo</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_milanesa_pollo_horno'>Milanesa de pollo al horno con ensalada de remolacha</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_v_ensalada_lentejas'>Ensalada fría de lentejas y queso fresco</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_tarta_acelga_ricota'>Tarta de acelga y ricota</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_salteado_pollo_arroz'>Salteado de pollo con arroz y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_merluza_papas_horno'>Merluza con papas y zanahorias al horno</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_sopa_lentejas'>Sopa de lentejas y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_carne_horno_ensalada_papa'>Carne al horno con ensalada de papa y huevo</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_zapallitos_rellenos'>Zapallitos rellenos de carne y ricota</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1795 kcal · 92 g de proteína · 208 g de carbohidratos · 1078 mg de calcio · 1769 mg de sodio.</p><h3>Menú B · Cocina mediterránea</h3>
+<p class='meta'>Pescado, legumbres y horno moderado, con ensaladas para los días templados.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_merluza_mediterranea'>Merluza a la mediterránea con arroz y brócoli</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_tortilla_espinaca'>Tortilla de espinaca y queso</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_pollo_curry'>Pollo al curry suave con batata y arroz</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_sopa_zapallo'>Sopa crema de zapallo con tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_ensalada_garbanzos_atun'>Ensalada completa de garbanzos, atún y huevo</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_budin_verduras'>Budín de verduras con ensalada</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_carne_salteada_fideos'>Carne salteada con fideos integrales y verduras</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_v_ensalada_papa_huevo'>Ensalada de papa, huevo y arvejas con yogur</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_merluza_pure_espinaca'>Merluza con puré de papa y espinaca</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_arroz_pollo_wok'>Arroz integral con pollo y verduras al wok</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_guiso_garbanzos'>Guiso de garbanzos con carne y calabaza</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_tarta_puerro'>Tarta de puerro y queso</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_pollo_relleno_quinoa'>Pollo relleno de verduras con ensalada de quinoa</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_sopa_calabaza'>Sopa de calabaza, jengibre y naranja</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1763 kcal · 91 g de proteína · 205 g de carbohidratos · 1048 mg de calcio · 1520 mg de sodio.</p><h2>Primavera</h2><p class='meta'>Hemisferio sur: 21 de septiembre al 20 de diciembre · Hemisferio norte: 21 de marzo al 20 de junio</p><h3>Menú A · Sabores de casa</h3>
+<p class='meta'>Arvejas, espárragos y hojas tiernas, con cocción al vapor o plancha.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_p_pollo_plancha'>Pollo a la plancha con ensalada de papa</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_p_arvejas_huevo'>Arvejas frescas con huevo y menta</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_p_esparragos_huevo'>Espárragos con huevo y papa</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_sopa_verduras_huevo'>Sopa de verduras con fideos y huevo</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_ensalada_pollo_quinoa'>Ensalada de pollo, quinoa y palta</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_p_sopa_arvejas'>Sopa tibia de arvejas y menta</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_p_tarta_zapallito_fria'>Tarta fría de zapallito y queso</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_v_ensalada_lentejas'>Ensalada fría de lentejas y queso fresco</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_v_ensalada_atun_garbanzos'>Ensalada de garbanzos, atún y pepino</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_tortilla_zapallito_plancha'>Tortilla de zapallito a la plancha</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_merluza_papas_horno'>Merluza con papas y zanahorias al horno</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_v_gazpacho_huevo'>Gazpacho con huevo y tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_pollo_horno_batata'>Pollo al horno con batata y zapallo</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_v_sandwich_pollo'>Sándwich integral de pollo y verduras</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1689 kcal · 86 g de proteína · 201 g de carbohidratos · 1012 mg de calcio · 1550 mg de sodio.</p><h3>Menú B · Cocina mediterránea</h3>
+<p class='meta'>Pescado, espárragos y ensaladas completas. Cocción al vapor y plancha.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_p_esparragos_huevo'>Espárragos con huevo y papa</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_p_arvejas_huevo'>Arvejas frescas con huevo y menta</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_v_ensalada_quinoa_verduras'>Ensalada de quinoa y verduras frescas</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_p_sopa_arvejas'>Sopa tibia de arvejas y menta</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_p_pollo_plancha'>Pollo a la plancha con ensalada de papa</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_v_caprese'>Ensalada caprese con pan integral</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_v_wrap_pollo'>Wrap integral de pollo y yogur</a></td>
+<td><a href='#r_mer_tostadas_queso'>Tostadas con queso untable y mermelada</a></td>
+<td><a href='#r_p_tarta_zapallito_fria'>Tarta fría de zapallito y queso</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_pan_queso'>Pan integral con queso y fruta</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_merluza_mediterranea'>Merluza a la mediterránea con arroz y brócoli</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_v_ensalada_papa_huevo'>Ensalada de papa, huevo y arvejas con yogur</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_ensalada_pollo_quinoa'>Ensalada de pollo, quinoa y palta</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_v_gazpacho_huevo'>Gazpacho con huevo y tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_pollo_relleno_quinoa'>Pollo relleno de verduras con ensalada de quinoa</a></td>
+<td><a href='#r_mer_budin_banana'>Budín de banana y avena</a></td>
+<td><a href='#r_v_ensalada_lentejas'>Ensalada fría de lentejas y queso fresco</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1704 kcal · 85 g de proteína · 195 g de carbohidratos · 1065 mg de calcio · 1514 mg de sodio.</p><h2>Verano</h2><p class='meta'>Hemisferio sur: 21 de diciembre al 20 de marzo · Hemisferio norte: 21 de junio al 20 de septiembre</p><h3>Menú A · Sabores de casa</h3>
+<p class='meta'>Ensaladas completas, platos frios y gazpacho. Nada de horno.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_ensalada_pollo_quinoa'>Ensalada de pollo, quinoa y palta</a></td>
+<td><a href='#r_v_ensalada_frutas'>Ensalada de frutas con yogur y avena</a></td>
+<td><a href='#r_v_gazpacho_huevo'>Gazpacho con huevo y tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_ensalada_atun_garbanzos'>Ensalada de garbanzos, atún y pepino</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_caprese'>Ensalada caprese con pan integral</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_v_wrap_pollo'>Wrap integral de pollo y yogur</a></td>
+<td><a href='#r_v_ensalada_frutas'>Ensalada de frutas con yogur y avena</a></td>
+<td><a href='#r_v_ensalada_lentejas'>Ensalada fría de lentejas y queso fresco</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_v_merluza_limon_papa'>Merluza al vapor con ensalada de papa y chaucha</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_tartar_tomate_palta'>Tomate y palta con huevo poché</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_v_pollo_vapor'>Pollo al vapor con verduras y papa</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_v_tortilla_zapallito_plancha'>Tortilla de zapallito a la plancha</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_v_ensalada_arroz_atun'>Ensalada de arroz integral, atún y choclo</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_v_sandwich_pollo'>Sándwich integral de pollo y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_v_ensalada_quinoa_verduras'>Ensalada de quinoa y verduras frescas</a></td>
+<td><a href='#r_v_ensalada_frutas'>Ensalada de frutas con yogur y avena</a></td>
+<td><a href='#r_v_ensalada_papa_huevo'>Ensalada de papa, huevo y arvejas con yogur</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1674 kcal · 85 g de proteína · 197 g de carbohidratos · 1016 mg de calcio · 1502 mg de sodio.</p><h3>Menú B · Cocina mediterránea</h3>
+<p class='meta'>Pescado al vapor, ensaladas y platos frios. Sin horno.</p>
+<div class='tabla-scroll'><table><tr><th>Día</th><th>Desayuno</th><th>Colación</th><th>Almuerzo</th><th>Merienda</th><th>Cena</th></tr>
+<tr>
+<td class='dia'>Lunes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_fruta_nueces'>Fruta de estación con nueces</a></td>
+<td><a href='#r_v_ensalada_atun_garbanzos'>Ensalada de garbanzos, atún y pepino</a></td>
+<td><a href='#r_v_ensalada_frutas'>Ensalada de frutas con yogur y avena</a></td>
+<td><a href='#r_v_caprese'>Ensalada caprese con pan integral</a></td>
+</tr>
+<tr>
+<td class='dia'>Martes</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_pollo_vapor'>Pollo al vapor con verduras y papa</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_gazpacho_huevo'>Gazpacho con huevo y tostadas</a></td>
+</tr>
+<tr>
+<td class='dia'>Miércoles</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_pan_queso'>Pan con queso fresco y tomate</a></td>
+<td><a href='#r_v_ensalada_pollo_quinoa'>Ensalada de pollo, quinoa y palta</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_ensalada_lentejas'>Ensalada fría de lentejas y queso fresco</a></td>
+</tr>
+<tr>
+<td class='dia'>Jueves</td>
+<td><a href='#r_des_huevo_tomate'>Tostadas con huevo revuelto y tomate</a></td>
+<td><a href='#r_col_citrico_almendras'>Cítrico con almendras</a></td>
+<td><a href='#r_v_merluza_limon_papa'>Merluza al vapor con ensalada de papa y chaucha</a></td>
+<td><a href='#r_mer_palta'>Tostada con palta y tomate</a></td>
+<td><a href='#r_v_tartar_tomate_palta'>Tomate y palta con huevo poché</a></td>
+</tr>
+<tr>
+<td class='dia'>Viernes</td>
+<td><a href='#r_des_yogur_fruta'>Yogur con fruta, avena y chía</a></td>
+<td><a href='#r_col_huevo_zanahoria'>Huevo duro con zanahoria</a></td>
+<td><a href='#r_v_wrap_pollo'>Wrap integral de pollo y yogur</a></td>
+<td><a href='#r_mer_leche_vainillas'>Leche tibia con vainillas y banana</a></td>
+<td><a href='#r_v_sopa_melon'>Sopa fría de melón con queso y huevo</a></td>
+</tr>
+<tr>
+<td class='dia'>Sábado</td>
+<td><a href='#r_des_licuado'>Licuado de frutas, leche y avena</a></td>
+<td><a href='#r_col_queso_pera'>Queso fresco con pera</a></td>
+<td><a href='#r_v_ensalada_arroz_atun'>Ensalada de arroz integral, atún y choclo</a></td>
+<td><a href='#r_v_ensalada_frutas'>Ensalada de frutas con yogur y avena</a></td>
+<td><a href='#r_v_sandwich_pollo'>Sándwich integral de pollo y verduras</a></td>
+</tr>
+<tr>
+<td class='dia'>Domingo</td>
+<td><a href='#r_des_avena'>Avena cremosa con leche y pera</a></td>
+<td><a href='#r_col_yogur_avena'>Yogur con avena y frutillas</a></td>
+<td><a href='#r_v_salpicon_pollo'>Salpicón de pollo y verduras</a></td>
+<td><a href='#r_mer_yogur_avena'>Yogur con avena y manzana</a></td>
+<td><a href='#r_v_ensalada_papa_huevo'>Ensalada de papa, huevo y arvejas con yogur</a></td>
+</tr>
+</table></div>
+<p class='meta'>Promedio diario: 1681 kcal · 87 g de proteína · 202 g de carbohidratos · 1018 mg de calcio · 1509 mg de sodio.</p></section><section id='recetas'><h1>Recetas</h1><p class='meta'>66 recetas. Busca por nombre o filtra por tipo.</p><input class='buscador' id='buscar' type='search' placeholder='Buscar una receta… (ej: pollo, lentejas, sopa)'><p class='meta' id='contador'></p><h2 data-tipo>Desayunos</h2><article class='receta' id='r_des_avena'>
+<h2>Avena cremosa con leche y pera</h2>
+<div class='chips'><span class='chip'>Desayuno</span><span class='chip'>10 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Avena</td><td>4 cdas soperas (1/2 taza, 1,6 oz)</td></tr>
+<tr><td>Leche entera</td><td>1 taza (1 taza, 8,8 oz)</td></tr>
+<tr><td>Pera (según estación)</td><td>1 pera chica rallada (2/3 taza, 4,2 oz)</td></tr>
+<tr><td>Nueces</td><td>2 nueces picadas (0,4 oz)</td></tr>
+<tr><td>Canela</td><td>1 pizca</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Calentar la leche con la avena a fuego bajo, revolviendo 5 minutos hasta espesar.</li>
+<li>Agregar la pera rallada y la canela; cocinar 2 minutos más.</li>
+<li>Servir tibio y espolvorear las nueces picadas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La avena aporta fibra soluble, útil para el colesterol y el tránsito intestinal.</p>
+<p>💡 Se puede preparar la noche anterior y recalentar con un chorrito de leche.</p>
+</div>
+<div class='nutri'>Por porción: <strong>462 kcal</strong> · 16,1 g de proteína · 61,9 g de carbohidratos · 355 mg de calcio · 112 mg de sodio · 9,3 g de fibra · 2,5 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_des_licuado'>
+<h2>Licuado de frutas, leche y avena</h2>
+<div class='chips'><span class='chip'>Desayuno</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Leche entera</td><td>1 taza (1 taza, 8,8 oz)</td></tr>
+<tr><td>Banana</td><td>1 banana chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Avena</td><td>3 cdas (1/4 taza, 0,9 oz)</td></tr>
+<tr><td>Canela</td><td>1 pizca</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Licuar la leche con la banana, la avena y la canela hasta que quede cremoso.</li>
+<li>Servir de inmediato. Si está muy espeso, agregar un poco más de leche.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Ideal para personas con poco apetito o dificultad para masticar.</p>
+<p>💡 No colar: la fibra de la avena y la fruta es parte del beneficio.</p>
+</div>
+<div class='nutri'>Por porción: <strong>341 kcal</strong> · 12,6 g de proteína · 52,3 g de carbohidratos · 329 mg de calcio · 112 mg de sodio · 6,0 g de fibra · 1,5 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_des_pan_queso'>
+<h2>Pan integral con queso y fruta</h2>
+<div class='chips'><span class='chip'>Desayuno</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>2 rodajas finas (1,8 oz)</td></tr>
+<tr><td>Queso untable</td><td>1 cda colmada (1,1 oz)</td></tr>
+<tr><td>Leche entera</td><td>1 vaso (200 ml) (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Banana (según estación)</td><td>1 banana chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Infusion</td><td>1 taza de té o café suave (7,1 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Tostar las rodajas de pan hasta que estén firmes pero no duras.</li>
+<li>Untar con el queso y acompañar con la fruta cortada en trozos chicos.</li>
+<li>Servir la leche tibia y la infusion. Evitar el café muy cargado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Si hay dificultad para masticar, humedecer el pan en la leche tibia.</p>
+<p>💡 Usar queso untable bajo en sal si hay hipertensión.</p>
+</div>
+<div class='nutri'>Por porción: <strong>410 kcal</strong> · 14,0 g de proteína · 56,3 g de carbohidratos · 295 mg de calcio · 464 mg de sodio · 6,0 g de fibra · 1,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_des_huevo_tomate'>
+<h2>Tostadas con huevo revuelto y tomate</h2>
+<div class='chips'><span class='chip'>Desayuno</span><span class='chip'>10 min</span><span class='chip'>Fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>2 rodajas (2,1 oz)</td></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate chico en rodajas (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Leche entera</td><td>1 vaso (200 ml) + 2 cdas para el revuelto (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Batir los huevos con 2 cdas de leche y una pizca de sal.</li>
+<li>Cocinar a fuego bajo en una sartén con el aceite, revolviendo hasta que cuajen.</li>
+<li>Servir sobre las tostadas, acompañar con el tomate y beber el vaso de leche.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El huevo es una de las mejores fuentes de proteína para mantener el músculo.</p>
+<p>💡 Cocinar el huevo hasta que quede tierno y húmedo, más fácil de tragar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>476 kcal</strong> · 25,3 g de proteína · 40,4 g de carbohidratos · 328 mg de calcio · 502 mg de sodio · 4,4 g de fibra · 3,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_des_yogur_fruta'>
+<h2>Yogur con fruta, avena y chía</h2>
+<div class='chips'><span class='chip'>Desayuno</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Yogur natural</td><td>1 pote (200 g) (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Manzana (según estación)</td><td>1 manzana chica (1 taza, 4,2 oz)</td></tr>
+<tr><td>Avena</td><td>2 cdas (1/4 taza, 0,7 oz)</td></tr>
+<tr><td>Chía</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Miel</td><td>1 cdta (0,2 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Colocar el yogur en un bol.</li>
+<li>Agregar la manzana rallada, la avena y la chía; mezclar.</li>
+<li>Endulzar con la miel y dejar reposar 5 minutos antes de comer.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La chía hidratada ayuda a la saciedad y al tránsito intestinal.</p>
+<p>💡 Usar yogur sin azúcar agregada; endulzar con fruta madura.</p>
+</div>
+<div class='nutri'>Por porción: <strong>308 kcal</strong> · 10,8 g de proteína · 45,6 g de carbohidratos · 290 mg de calcio · 95 mg de sodio · 6,1 g de fibra · 1,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><h2 data-tipo>Colaciones</h2><article class='receta' id='r_col_citrico_almendras'>
+<h2>Cítrico con almendras</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>3 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Naranja (según estación)</td><td>1 naranja (3/4 taza, 5,3 oz)</td></tr>
+<tr><td>Almendras</td><td>8 almendras (0,5 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Pelar la naranja y separar los gajos, sin piel blanca.</li>
+<li>Acompañar con las almendras.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La vitamina C del cítrico ayuda a absorber el hierro de las comidas.</p>
+<p>💡 Si hay problemas de dentadura, pelar los gajos y quitarles la membrana.</p>
+</div>
+<div class='nutri'>Por porción: <strong>157 kcal</strong> · 4,5 g de proteína · 21,3 g de carbohidratos · 100 mg de calcio · 0 mg de sodio · 5,0 g de fibra · 0,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_col_fruta_nueces'>
+<h2>Fruta de estación con nueces</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>2 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Manzana (según estación)</td><td>1 fruta mediana (1 1/4 taza, 5,3 oz)</td></tr>
+<tr><td>Nueces</td><td>3 nueces (0,5 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Lavar la fruta y cortarla en gajos finos, sin semillas.</li>
+<li>Acompañar con las nueces peladas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cambiar la fruta según la estación: en verano sandía o durazno, en invierno naranja o mandarina.</p>
+<p>💡 Las nueces aportan grasas buenas y vitamina E.</p>
+</div>
+<div class='nutri'>Por porción: <strong>176 kcal</strong> · 2,7 g de proteína · 23,1 g de carbohidratos · 24 mg de calcio · 2 mg de sodio · 4,0 g de fibra · 0,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_col_huevo_zanahoria'>
+<h2>Huevo duro con zanahoria</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>12 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria chica (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta</td></tr>
+<tr><td>Limón</td><td>unas gotas (0,2 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir el huevo 10 minutos, enfriar y pelar.</li>
+<li>Cortar la zanahoria en bastones finos y hervirla 4 minutos (que quede tierna).</li>
+<li>Servir el huevo cortado en cuartos con la zanahoria y un chorrito de aceite y limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Hervir los huevos de a varios y guardarlos en la heladera hasta 5 días.</p>
+<p>💡 La yema bien cocida es más fácil de digerir.</p>
+</div>
+<div class='nutri'>Por porción: <strong>140 kcal</strong> · 7,3 g de proteína · 10,8 g de carbohidratos · 62 mg de calcio · 139 mg de sodio · 3,1 g de fibra · 1,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_col_pan_queso'>
+<h2>Pan con queso fresco y tomate</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>1 rodaja (1,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta fina (1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate chico (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Tostar levemente el pan.</li>
+<li>Colocar el queso y el tomate en rodajas finas.</li>
+<li>Rociar con el aceite de oliva y una pizca de orégano.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El queso fresco suma calcio con menos sal que los quesos duros.</p>
+<p>💡 Cortar el tomate en rodajas bien finas facilita la masticación.</p>
+</div>
+<div class='nutri'>Por porción: <strong>216 kcal</strong> · 10,2 g de proteína · 17,4 g de carbohidratos · 180 mg de calcio · 279 mg de sodio · 2,6 g de fibra · 1,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_col_queso_pera'>
+<h2>Queso fresco con pera</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>3 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,8 oz)</td></tr>
+<tr><td>Pera (según estación)</td><td>1 pera chica (2/3 taza, 4,2 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar el queso en cubos y la pera en gajos finos.</li>
+<li>Servir juntos, con una pizca de canela si se desea.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Combinación dulce-salada que suele gustar cuando hay poco apetito.</p>
+<p>💡 Elegir pera bien madura para que sea tierna.</p>
+</div>
+<div class='nutri'>Por porción: <strong>193 kcal</strong> · 9,0 g de proteína · 19,0 g de carbohidratos · 211 mg de calcio · 176 mg de sodio · 3,6 g de fibra · 0,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_col_yogur_avena'>
+<h2>Yogur con avena y frutillas</h2>
+<div class='chips'><span class='chip'>Colación</span><span class='chip'>3 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Yogur descremado</td><td>1 pote (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Avena</td><td>1 y 1/2 cda (1/4 taza, 0,5 oz)</td></tr>
+<tr><td>Chía</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Frutilla (según estación)</td><td>5 frutillas (1/2 taza, 2,8 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Mezclar el yogur con la avena y la chía.</li>
+<li>Agregar las frutillas cortadas en cuartos.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Preparar en un frasco con tapa: es una colación que viaja bien.</p>
+<p>💡 Dejar reposar 10 minutos para que la avena se ablande.</p>
+</div>
+<div class='nutri'>Por porción: <strong>197 kcal</strong> · 11,4 g de proteína · 30,2 g de carbohidratos · 312 mg de calcio · 102 mg de sodio · 4,8 g de fibra · 1,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><h2 data-tipo>Almuerzos</h2><article class='receta' id='r_albondigas_arroz'>
+<h2>Albóndigas de carne con arroz integral</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>50 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Carne picada magra</td><td>1 taza pequeña (4,2 oz)</td></tr>
+<tr><td>Huevo</td><td>1/2 unidad (0,9 oz)</td></tr>
+<tr><td>Pan rallado</td><td>1 cda (0,5 oz)</td></tr>
+<tr><td>Arroz integral</td><td>3 cdas (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>2 tomates (3/4 taza, 5,3 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1/2 zanahoria (1/3 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Mezclar la carne, el huevo, el pan rallado, sal y pimienta. Formar 4 albóndigas.</li>
+<li>Dorar las albóndigas en una olla con aceite y reservar.</li>
+<li>Rehogar la cebolla y la zanahoria; agregar el tomate picado y cocinar 10 minutos.</li>
+<li>Volver las albóndigas a la salsa y cocinar 15 minutos a fuego bajo.</li>
+<li>Hervir el arroz integral 30-35 minutos y servir con la salsa y el queso.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Humectar las albóndigas con la salsa evita que queden secas.</p>
+<p>💡 VIANDA: arroz y albóndigas juntos, con salsa extra para recalentar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>588 kcal</strong> · 36,4 g de proteína · 56,4 g de carbohidratos · 193 mg de calcio · 584 mg de sodio · 5,5 g de fibra · 5,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_carne_horno_ensalada_papa'>
+<h2>Carne al horno con ensalada de papa y huevo</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>50 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Carne vacuna magra</td><td>1 bistec finito (4,6 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 1/4 taza, 7,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Arvejas</td><td>1/2 taza (1/3 taza, 2,1 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1/2 zanahoria (1/3 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa, la zanahoria y las arvejas; escurrir y dejar enfriar.</li>
+<li>Hervir el huevo 10 minutos y cortar en cuartos.</li>
+<li>Cocinar la carne a la plancha o al horno 3-4 minutos de cada lado.</li>
+<li>Mezclar las verduras con el huevo, aceite, limón y sal; servir con la carne.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cortar la carne en tiras finas y contra la fibra para que sea tierna.</p>
+<p>💡 La ensalada de papa con huevo aporta proteína y potasio.</p>
+<p>💡 VIANDA: carne y ensalada por separado.</p>
+</div>
+<div class='nutri'>Por porción: <strong>537 kcal</strong> · 41,4 g de proteína · 48,6 g de carbohidratos · 102 mg de calcio · 398 mg de sodio · 8,8 g de fibra · 6,9 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_carne_salteada_fideos'>
+<h2>Carne salteada con fideos integrales y verduras</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Carne vacuna magra</td><td>1 bistec en tiras (4,2 oz)</td></tr>
+<tr><td>Fideos integrales</td><td>1 taza cocida (1/2 taza, 2,1 oz)</td></tr>
+<tr><td>Verduras de estación (según estación)</td><td>2 tazas en tiras (7,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Ajo</td><td>1 diente</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir los fideos según indicacion del paquete.</li>
+<li>Saltear la carne en tiras con el aceite y el ajo 4 minutos; retirar.</li>
+<li>Saltear las verduras 6 minutos y volver la carne.</li>
+<li>Mezclar con los fideos y condimentar.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cortar la carne en tiras finas contra la fibra.</p>
+<p>💡 Los fideos integrales aportan más fibra que los blancos.</p>
+<p>💡 VIANDA: recalentar en sartén con una cda de agua.</p>
+</div>
+<div class='nutri'>Por porción: <strong>511 kcal</strong> · 36,8 g de proteína · 56,2 g de carbohidratos · 98 mg de calcio · 317 mg de sodio · 8,7 g de fibra · 6,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_ensalada_garbanzos_atun'>
+<h2>Ensalada completa de garbanzos, atún y huevo</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Garbanzos secos</td><td>1/2 taza (rinde 150 g cocidos) (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Atún al natural</td><td>1 lata chica escurrida (3,5 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 3,5 oz)</td></tr>
+<tr><td>Lechuga</td><td>2 hojas (1 1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/4 de cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,4 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Dejar los garbanzos en remojo la noche anterior y hervirlos 40 minutos (o usar 150 g ya cocidos).</li>
+<li>Hervir el huevo 10 minutos y cortar en cuartos.</li>
+<li>Cortar el tomate, la lechuga y la cebolla en trozos chicos.</li>
+<li>Mezclar todo con el atún escurrido, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Plato fresco, completo y sin cocinar al momento: ideal para verano.</p>
+<p>💡 Los garbanzos aportan fibra y proteína vegetal.</p>
+<p>💡 VIANDA: llevar el aderezo aparte y mezclar al comer.</p>
+</div>
+<div class='nutri'>Por porción: <strong>528 kcal</strong> · 44,5 g de proteína · 46,2 g de carbohidratos · 142 mg de calcio · 558 mg de sodio · 9,7 g de fibra · 6,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_arroz_atun'>
+<h2>Ensalada de arroz integral, atún y choclo</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Arroz integral</td><td>5 cdas (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Atún al natural</td><td>1 lata chica (2,8 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Choclo</td><td>1/2 choclo (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Aceitunas</td><td>4 aceitunas (0,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir el arroz integral 30 minutos, escurrir y enfriar.</li>
+<li>Cortar el morrón y descarozar las aceitunas.</li>
+<li>Mezclar con el atún, el choclo, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Se prepara con arroz del día anterior: más rápido y más firme.</p>
+<p>💡 Descarozar las aceitunas para evitar atragantamientos.</p>
+<p>💡 VIANDA: aguanta bien 2 días en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>449 kcal</strong> · 26,1 g de proteína · 60,2 g de carbohidratos · 33 mg de calcio · 638 mg de sodio · 5,0 g de fibra · 3,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_atun_garbanzos'>
+<h2>Ensalada de garbanzos, atún y pepino</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>15 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Garbanzos secos</td><td>1/2 taza (rinde 170 g cocidos) (1/3 taza, 2,5 oz)</td></tr>
+<tr><td>Atún al natural</td><td>1 lata chica escurrida (3,5 oz)</td></tr>
+<tr><td>Pepino</td><td>1/2 pepino (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate chico (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/4 de cebolla (0,7 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1 limón (0,5 oz)</td></tr>
+<tr><td>Sal</td><td>1 g</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Usar garbanzos ya cocidos (o remojar y hervir 40 minutos el día anterior).</li>
+<li>Cortar el pepino, el tomate y la cebolla en cubos chicos.</li>
+<li>Mezclar con el atún escurrido y los garbanzos.</li>
+<li>Condimentar con el aceite, el jugo de limón y una pizca de sal.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Más liviana que la versión con huevo: ideal para días de mucho calor.</p>
+<p>💡 El pepino aporta agua y el limón realza el sabor sin sal.</p>
+<p>💡 VIANDA: aderezo aparte; se conserva 2 días en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>474 kcal</strong> · 39,8 g de proteína · 52,6 g de carbohidratos · 116 mg de calcio · 674 mg de sodio · 11,1 g de fibra · 5,9 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_pollo_quinoa'>
+<h2>Ensalada de pollo, quinoa y palta</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>25 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete chico (4,2 oz)</td></tr>
+<tr><td>Quinoa</td><td>5 cdas (1/3 taza, 2,1 oz)</td></tr>
+<tr><td>Palta</td><td>1/3 de palta (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 3,5 oz)</td></tr>
+<tr><td>Lechuga</td><td>2 hojas (1 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la quinoa 15 minutos, escurrir y enfriar.</li>
+<li>Cocinar el pollo a la plancha 4 minutos de cada lado y cortarlo en tiras.</li>
+<li>Cortar el tomate, la palta y la lechuga en trozos chicos.</li>
+<li>Mezclar todo con el aceite y el limón. Servir frío.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Plato completo que se come frío: ideal para los días de calor.</p>
+<p>💡 La palta aporta grasas buenas y el pollo, proteína para el músculo.</p>
+<p>💡 VIANDA: llevar el aderezo aparte y mezclar al comer.</p>
+</div>
+<div class='nutri'>Por porción: <strong>545 kcal</strong> · 38,1 g de proteína · 49,1 g de carbohidratos · 86 mg de calcio · 304 mg de sodio · 9,5 g de fibra · 4,8 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_quinoa_verduras'>
+<h2>Ensalada de quinoa y verduras frescas</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Quinoa</td><td>4 cdas (1/4 taza, 1,6 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 3,5 oz)</td></tr>
+<tr><td>Pepino</td><td>1/2 pepino (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta grande (2,5 oz)</td></tr>
+<tr><td>Albahaca</td><td>6 hojas (0,2 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la quinoa 15 minutos, escurrir y enfriar.</li>
+<li>Cortar el tomate, el pepino y el queso en cubos.</li>
+<li>Mezclar con la albahaca, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La quinoa es proteína completa y no necesita horno.</p>
+<p>💡 Se conserva 2 días en heladera.</p>
+<p>💡 VIANDA: plato único fresco y completo.</p>
+</div>
+<div class='nutri'>Por porción: <strong>446 kcal</strong> · 19,9 g de proteína · 38,0 g de carbohidratos · 341 mg de calcio · 454 mg de sodio · 5,3 g de fibra · 3,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_p_esparragos_huevo'>
+<h2>Espárragos con huevo y papa</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>25 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Espárragos</td><td>1 atado chico (7,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,4 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa y los espárragos 6 minutos; escurrir.</li>
+<li>Hervir el huevo y cortarlo en cuartos.</li>
+<li>Servir con el queso, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Los espárragos son diuréticos y aportan folato.</p>
+<p>💡 No hace falta horno: todo al vapor.</p>
+<p>💡 VIANDA: envasar tibio o frío.</p>
+</div>
+<div class='nutri'>Por porción: <strong>362 kcal</strong> · 19,6 g de proteína · 26,9 g de carbohidratos · 251 mg de calcio · 420 mg de sodio · 6,3 g de fibra · 6,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_guiso_garbanzos'>
+<h2>Guiso de garbanzos con carne y calabaza</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>50 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Garbanzos secos</td><td>1/2 taza (1/4 taza, 1,9 oz)</td></tr>
+<tr><td>Carne vacuna magra</td><td>80 g en cubos (2,8 oz)</td></tr>
+<tr><td>Calabaza</td><td>200 g (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Dejar los garbanzos en remojo la noche anterior.</li>
+<li>Rehogar cebolla y zanahoria; agregar la carne y dorar.</li>
+<li>Sumar los garbanzos, la calabaza, el tomate y agua hasta cubrir.</li>
+<li>Cocinar 40 minutos a fuego bajo, hasta que los garbanzos estén tiernos.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Los garbanzos de lata también sirven: enjuagar bien y cocinar 15 minutos.</p>
+<p>💡 Plato completo que se congela muy bien.</p>
+<p>💡 VIANDA: envasar con caldo para que no se seque.</p>
+</div>
+<div class='nutri'>Por porción: <strong>488 kcal</strong> · 31,7 g de proteína · 61,3 g de carbohidratos · 151 mg de calcio · 324 mg de sodio · 14,6 g de fibra · 7,5 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_guiso_lentejas'>
+<h2>Guiso de lentejas con carne y zapallo</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Lentejas secas</td><td>1/2 taza (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Carne vacuna magra</td><td>80 g en cubos (2,8 oz)</td></tr>
+<tr><td>Zapallo</td><td>150 g en cubos (2/3 taza, 5,3 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Caldo de verduras</td><td>1 taza (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar la cebolla, el morrón y la zanahoria en el aceite 5 minutos.</li>
+<li>Agregar la carne en cubos y dorar.</li>
+<li>Sumar las lentejas lavadas, el zapallo, el tomate y el caldo.</li>
+<li>Cocinar a fuego bajo 30-35 minutos, hasta que las lentejas estén tiernas. Agregar agua si se seca.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Las lentejas no necesitan remojo previo; lavarlas bien.</p>
+<p>💡 El limón al servir ayuda a absorber el hierro de las lentejas.</p>
+<p>💡 VIANDA: espesa bien y viaja perfecto; congelar en porciones.</p>
+</div>
+<div class='nutri'>Por porción: <strong>517 kcal</strong> · 36,6 g de proteína · 64,9 g de carbohidratos · 130 mg de calcio · 415 mg de sodio · 14,4 g de fibra · 8,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_merluza_mediterranea'>
+<h2>Merluza a la mediterránea con arroz y brócoli</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>40 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Merluza</td><td>1 filete (5,3 oz)</td></tr>
+<tr><td>Tomate</td><td>2 tomates (3/4 taza, 5,3 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/3 taza, 2,1 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Aceitunas</td><td>5 aceitunas descarozadas (0,7 oz)</td></tr>
+<tr><td>Arroz integral</td><td>4 cdas (1/4 taza, 1,6 oz)</td></tr>
+<tr><td>Brócoli</td><td>1/2 planta (3,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Ajo</td><td>1 diente</td></tr>
+<tr><td>Orégano</td><td>1 cdta</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar la cebolla, el morrón y el ajo en el aceite 5 minutos.</li>
+<li>Agregar el tomate picado y el orégano; cocinar 8 minutos.</li>
+<li>Colocar la merluza sobre la salsa, tapar y cocinar 12 minutos a fuego bajo.</li>
+<li>Hervir el arroz integral 30-35 minutos y el brócoli al vapor 5 minutos.</li>
+<li>Servir el pescado con su salsa, las aceitunas, el arroz y el brócoli.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La dieta mediterránea es una de las más recomendadas para el corazón.</p>
+<p>💡 Descarozar las aceitunas para evitar atragantamientos.</p>
+<p>💡 VIANDA: guardar la salsa aparte para que el arroz no se humedezca de más.</p>
+</div>
+<div class='nutri'>Por porción: <strong>492 kcal</strong> · 36,0 g de proteína · 57,2 g de carbohidratos · 153 mg de calcio · 668 mg de sodio · 8,9 g de fibra · 4,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_merluza_limon_papa'>
+<h2>Merluza al vapor con ensalada de papa y chaucha</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Merluza</td><td>1 filete (5,3 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa grande (1 1/4 taza, 7,1 oz)</td></tr>
+<tr><td>Chaucha</td><td>1 taza (3,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1 limón (0,5 oz)</td></tr>
+<tr><td>Perejil</td><td>1 cda picado (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa en cubos y la chaucha 8 minutos; escurrir y enfriar.</li>
+<li>Cocinar la merluza al vapor 10 minutos con limón y perejil.</li>
+<li>Mezclar la papa y la chaucha con aceite, limón y sal.</li>
+<li>Servir el pescado tibio o frío sobre la ensalada.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El vapor no calienta la cocina como el horno.</p>
+<p>💡 Revisar las espinas antes de envasar.</p>
+<p>💡 VIANDA: pescado y ensalada por separado.</p>
+</div>
+<div class='nutri'>Por porción: <strong>397 kcal</strong> · 33,1 g de proteína · 42,6 g de carbohidratos · 109 mg de calcio · 341 mg de sodio · 7,6 g de fibra · 3,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_merluza_papas_horno'>
+<h2>Merluza con papas y zanahorias al horno</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Merluza</td><td>1 filete (5,3 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 1/4 taza, 7,1 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Perejil</td><td>1 cda picado (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar papa y zanahoria en rodajas de 1 cm y la cebolla en aros.</li>
+<li>Colocar en una placa con aceite, sal y perejil; hornear 20 minutos a 200 °C.</li>
+<li>Agregar la merluza sobre las verduras, con limón y sal.</li>
+<li>Hornear 15 minutos más, hasta que el pescado se separe en escamas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Una sola placa: menos ollas y menos trabajo.</p>
+<p>💡 El pescado blanco es fuente de proteína y yodo, con poca grasa.</p>
+<p>💡 VIANDA: envasar todo junto con su jugo para que no se seque.</p>
+</div>
+<div class='nutri'>Por porción: <strong>421 kcal</strong> · 32,6 g de proteína · 48,8 g de carbohidratos · 113 mg de calcio · 406 mg de sodio · 8,2 g de fibra · 3,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_merluza_pure_espinaca'>
+<h2>Merluza con puré de papa y espinaca</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>40 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Merluza</td><td>1 filete (5,3 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 taza, 5,3 oz)</td></tr>
+<tr><td>Espinaca</td><td>1 atado chico (5,3 oz)</td></tr>
+<tr><td>Leche descremada</td><td>1/2 vaso (1/4 taza, 2,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Ajo</td><td>1 diente</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa y la espinaca; pisar con la leche y la mitad del aceite.</li>
+<li>Cocinar la merluza al horno o a la plancha 12-15 minutos con ajo y sal.</li>
+<li>Servir el puré con el pescado y espolvorear el queso.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El puré con espinaca suma calcio y hierro de forma invisible.</p>
+<p>💡 Revisar las espinas antes de envasar.</p>
+<p>💡 VIANDA: puré y pescado juntos; agregar leche al recalentar si espesa.</p>
+</div>
+<div class='nutri'>Por porción: <strong>428 kcal</strong> · 39,8 g de proteína · 36,1 g de carbohidratos · 419 mg de calcio · 602 mg de sodio · 6,1 g de fibra · 6,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_milanesa_pollo_horno'>
+<h2>Milanesa de pollo al horno con ensalada de remolacha</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>35 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete finito (4,6 oz)</td></tr>
+<tr><td>Pan rallado</td><td>3 cdas (1/4 taza, 0,9 oz)</td></tr>
+<tr><td>Huevo</td><td>1/2 unidad (0,9 oz)</td></tr>
+<tr><td>Remolacha</td><td>1 remolacha (3,5 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (3/4 taza, 4,2 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la remolacha 40 minutos, pelar y cortar en cubos. Hervir la papa y la zanahoria.</li>
+<li>Pasar el pollo por huevo batido y luego por pan rallado.</li>
+<li>Hornear 20 minutos a 200 °C, dando vuelta a mitad de cocción.</li>
+<li>Servir con la ensalada de remolacha, zanahoria y papa, aderezada con aceite y limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Al horno en lugar de frito: menos grasa y más fácil de digerir.</p>
+<p>💡 La remolacha puede tenirse; usar guantes al manipularla.</p>
+<p>💡 VIANDA: milanesa y ensalada por separado. La milanesa se recalienta bien.</p>
+</div>
+<div class='nutri'>Por porción: <strong>521 kcal</strong> · 39,7 g de proteína · 57,5 g de carbohidratos · 100 mg de calcio · 635 mg de sodio · 8,9 g de fibra · 3,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_p_pollo_plancha'>
+<h2>Pollo a la plancha con ensalada de papa</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>25 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete (4,6 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 taza, 5,3 oz)</td></tr>
+<tr><td>Hojas verdes (según estación)</td><td>60 g (2,1 oz)</td></tr>
+<tr><td>Tomate</td><td>1/2 tomate (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa y cortarla en rodajas; enfriar.</li>
+<li>Cocinar el pollo a la plancha 4 minutos de cada lado.</li>
+<li>Servir con la ensalada de hojas, tomate, aceite y limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La plancha cooke rápido y no calienta la cocina.</p>
+<p>💡 Cortar el pollo en tiras para facilitar la masticación.</p>
+<p>💡 VIANDA: pollo y ensalada por separado.</p>
+</div>
+<div class='nutri'>Por porción: <strong>368 kcal</strong> · 34,0 g de proteína · 30,5 g de carbohidratos · 68 mg de calcio · 327 mg de sodio · 5,1 g de fibra · 3,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_pollo_curry'>
+<h2>Pollo al curry suave con batata y arroz</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Muslo de pollo</td><td>1 muslo deshuesado (4,9 oz)</td></tr>
+<tr><td>Curry</td><td>1 cdta</td></tr>
+<tr><td>Batata</td><td>150 g (2/3 taza, 5,3 oz)</td></tr>
+<tr><td>Arroz blanco</td><td>3 cdas (1/4 taza, 1,2 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Leche descremada</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar la cebolla en el aceite y agregar el pollo en cubos; dorar 5 minutos.</li>
+<li>Agregar el curry y la batata en cubos; cubrir con agua y cocinar 20 minutos.</li>
+<li>Agregar la leche y cocinar 5 minutos más, hasta espesar.</li>
+<li>Hervir el arroz y servir con el pollo y su salsa.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Usar poco curry: el objetivo es dar sabor, no picante.</p>
+<p>💡 El muslo es más jugoso que la pechuga y más fácil de masticar.</p>
+<p>💡 VIANDA: la salsa protege la carne al recalentar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>578 kcal</strong> · 34,0 g de proteína · 65,8 g de carbohidratos · 151 mg de calcio · 420 mg de sodio · 6,6 g de fibra · 3,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_pollo_horno_batata'>
+<h2>Pollo al horno con batata y zapallo</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>50 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete chico (130 g) (4,6 oz)</td></tr>
+<tr><td>Batata</td><td>150 g (2/3 taza, 5,3 oz)</td></tr>
+<tr><td>Zapallo</td><td>150 g (2/3 taza, 5,3 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Hojas verdes (según estación)</td><td>60 g (2,1 oz)</td></tr>
+<tr><td>Tomate</td><td>1/2 tomate (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Orégano</td><td>1 cdta</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar la batata y el zapallo en cubos de 2 cm; la cebolla en gajos.</li>
+<li>Colocar las verduras en una placa con la mitad del aceite, sal y orégano. Hornear 15 minutos a 200 °C.</li>
+<li>Condimentar el pollo con limón, sal y orégano y sumarlo a la placa.</li>
+<li>Hornear 20-25 minutos más, hasta que el pollo esté cocido y las verduras tiernas.</li>
+<li>Servir con la ensalada de hojas y tomate aderezada con el resto del aceite y limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cocinar el pollo hasta que esté jugoso pero sin partes rosadas.</p>
+<p>💡 La batata y el zapallo aportan vitamina A y fibra; si hay diabetes, mantener la porción de batata medida.</p>
+<p>💡 VIANDA: envasar el pollo y las verduras juntos; la ensalada aparte.</p>
+</div>
+<div class='nutri'>Por porción: <strong>441 kcal</strong> · 35,3 g de proteína · 48,2 g de carbohidratos · 148 mg de calcio · 403 mg de sodio · 10,6 g de fibra · 4,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_pollo_vapor'>
+<h2>Pollo al vapor con verduras y papa</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete (4,2 oz)</td></tr>
+<tr><td>Brócoli</td><td>1/2 planta (3,5 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa grande (1 1/4 taza, 6,3 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cocinar el pollo al vapor 15 minutos con limón y sal.</li>
+<li>Cocinar la papa, la zanahoria y el brócoli al vapor 8 minutos.</li>
+<li>Servir con el aceite de oliva crudo.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El vapor cocina sin calentar la cocina y conserva los nutrientes.</p>
+<p>💡 Cortar las verduras en trozos parejos para que se cocinen igual.</p>
+<p>💡 VIANDA: envasar todo junto; se come tibio o frío.</p>
+</div>
+<div class='nutri'>Por porción: <strong>431 kcal</strong> · 34,4 g de proteína · 48,5 g de carbohidratos · 117 mg de calcio · 391 mg de sodio · 9,9 g de fibra · 3,3 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_pollo_relleno_quinoa'>
+<h2>Pollo relleno de verduras con ensalada de quinoa</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>55 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 pechuga chica (4,9 oz)</td></tr>
+<tr><td>Quinoa</td><td>4 cdas (1/4 taza, 1,6 oz)</td></tr>
+<tr><td>Verduras de estación (según estación)</td><td>1 y 1/2 tazas (5,3 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta chica (1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la quinoa 15 minutos, escurrir y enfriar.</li>
+<li>Abrir la pechuga en mariposa y rellenar con queso y verduras salteadas.</li>
+<li>Cerrar con palillos, condimentar y hornear 25 minutos a 200 °C.</li>
+<li>Mezclar la quinoa con el resto de las verduras, aceite y limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La quinoa es un pseudocereal completo, con proteína de buena calidad.</p>
+<p>💡 Cortar el pollo en medallones para facilitar la masticación.</p>
+<p>💡 VIANDA: pollo y ensalada de quinoa por separado.</p>
+</div>
+<div class='nutri'>Por porción: <strong>536 kcal</strong> · 45,7 g de proteína · 39,3 g de carbohidratos · 210 mg de calcio · 428 mg de sodio · 7,2 g de fibra · 4,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_tarta_acelga_ricota'>
+<h2>Tarta de acelga y ricota</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>55 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Masa para tarta</td><td>1/2 tapa (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Acelga</td><td>1 atado chico (7,1 oz)</td></tr>
+<tr><td>Ricota</td><td>1/2 taza (3,5 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 y 1/2 cda (0,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Lavar y hervir la acelga 3 minutos; escurrir muy bien y picar.</li>
+<li>Rehogar la cebolla en el aceite, agregar la acelga y cocinar 5 minutos.</li>
+<li>Mezclar con la ricota, el huevo y el queso rallado.</li>
+<li>Forrar un molde con la masa, volcar el relleno y hornear 30 minutos a 180 °C.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Escurrir bien la acelga evita que la tarta quede húmeda.</p>
+<p>💡 La ricota aporta calcio y proteína con poca sal.</p>
+<p>💡 VIANDA: cortar en porciones, enfriar y envasar. Se come tibia o fría.</p>
+</div>
+<div class='nutri'>Por porción: <strong>570 kcal</strong> · 29,1 g de proteína · 37,1 g de carbohidratos · 519 mg de calcio · 1248 mg de sodio · 5,8 g de fibra · 5,8 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_wrap_pollo'>
+<h2>Wrap integral de pollo y yogur</h2>
+<div class='chips'><span class='chip'>Almuerzo</span><span class='chip'>15 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Tortilla integral</td><td>1 unidad grande (2,1 oz)</td></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete chico (3,5 oz)</td></tr>
+<tr><td>Lechuga</td><td>2 hojas (3/4 taza, 1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>1/2 tomate (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Yogur natural</td><td>2 cdas (1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cocinar el pollo a la plancha y cortarlo en tiras.</li>
+<li>Mezclar el yogur con el aceite, sal y limón para hacer la salsa.</li>
+<li>Calentar la tortilla 30 segundos y rellenar con pollo, lechuga y tomate.</li>
+<li>Enrollar y cortar al medio.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Se come frío o tibio, sin horno.</p>
+<p>💡 El yogur reemplaza la mayonesa con menos grasa y más calcio.</p>
+<p>💡 VIANDA: envolver en papel film y llevar aparte.</p>
+</div>
+<div class='nutri'>Por porción: <strong>380 kcal</strong> · 29,4 g de proteína · 34,9 g de carbohidratos · 91 mg de calcio · 593 mg de sodio · 3,4 g de fibra · 2,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><h2 data-tipo>Meriendas</h2><article class='receta' id='r_mer_budin_banana'>
+<h2>Budín de banana y avena</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>2 porciónes</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Banana</td><td>1 banana madura (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Avena</td><td>4 cdas (1/2 taza, 1,4 oz)</td></tr>
+<tr><td>Leche entera</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Nueces</td><td>2 nueces picadas (0,4 oz)</td></tr>
+<tr><td>Canela</td><td>1 pizca</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Pisar la banana y mezclar con el huevo y la leche.</li>
+<li>Agregar la avena, la canela y las nueces; mezclar hasta integrar.</li>
+<li>Colocar en un molde pequeño aceitado y hornear 25-30 minutos a 180 °C.</li>
+<li>Dejar enfriar y cortar en porciones. Rinde 2 porciones.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Sin azúcar agregada: el dulce viene de la banana madura.</p>
+<p>💡 Se conserva 3 días en la heladera o se congela en porciones.</p>
+</div>
+<div class='nutri'>Por porción: <strong>206 kcal</strong> · 7,9 g de proteína · 27,2 g de carbohidratos · 67 mg de calcio · 47 mg de sodio · 4,1 g de fibra · 1,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_frutas'>
+<h2>Ensalada de frutas con yogur y avena</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Sandía</td><td>150 g (1 taza, 5,3 oz)</td></tr>
+<tr><td>Melón</td><td>100 g (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Yogur natural</td><td>1/2 pote (1/3 taza, 3,5 oz)</td></tr>
+<tr><td>Avena</td><td>1 y 1/2 cda (1/4 taza, 0,5 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar la sandía y el melón en cubos chicos, sin semillas.</li>
+<li>Mezclar con el yogur y la avena.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Merienda fresca y muy hidratante para el verano.</p>
+<p>💡 La avena suma fibra y saciedad.</p>
+<p>💡 VIANDA: llevar en frasco con tapa; consumir el mismo día.</p>
+</div>
+<div class='nutri'>Por porción: <strong>201 kcal</strong> · 7,2 g de proteína · 34,0 g de carbohidratos · 148 mg de calcio · 64 mg de sodio · 2,5 g de fibra · 1,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_mer_leche_vainillas'>
+<h2>Leche tibia con vainillas y banana</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>3 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Leche entera</td><td>1 vaso (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Vainillas</td><td>3 vainillas (1/2 taza, 0,9 oz)</td></tr>
+<tr><td>Banana</td><td>1/2 banana (1/2 taza, 2,8 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Calentar la leche sin que llegue a hervir.</li>
+<li>Agregar la banana en rodajas y las vainillas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Una merienda blanda y fácil de tragar, útil en días de poco apetito.</p>
+<p>💡 No endulzar: la banana y las vainillas ya aportan azúcar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>295 kcal</strong> · 9,2 g de proteína · 46,8 g de carbohidratos · 252 mg de calcio · 164 mg de sodio · 2,6 g de fibra · 0,8 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_mer_palta'>
+<h2>Tostada con palta y tomate</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,8 oz)</td></tr>
+<tr><td>Palta</td><td>1/4 de palta (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Tomate</td><td>1/2 tomate (1/4 taza, 2,1 oz)</td></tr>
+<tr><td>Limón</td><td>unas gotas (0,2 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Pisar la palta con el limón y una pizca de sal.</li>
+<li>Untar sobre el pan y cubrir con el tomate en rodajas finas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La palta aporta grasas buenas para el corazón y vitamina E.</p>
+<p>💡 Es una merienda blanda, ideal si hay molestias al masticar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>201 kcal</strong> · 5,9 g de proteína · 28,9 g de carbohidratos · 32 mg de calcio · 231 mg de sodio · 6,5 g de fibra · 1,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_mer_tostadas_queso'>
+<h2>Tostadas con queso untable y mermelada</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,8 oz)</td></tr>
+<tr><td>Queso untable</td><td>1 cda (1,1 oz)</td></tr>
+<tr><td>Mermelada</td><td>1 cda (0,5 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Tostar el pan.</li>
+<li>Untar el queso y luego la mermelada.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Elegir mermelada sin azúcar agregada o con menos azúcar.</p>
+<p>💡 Acompañar con una infusion sin azúcar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>234 kcal</strong> · 6,4 g de proteína · 33,5 g de carbohidratos · 53 mg de calcio · 380 mg de sodio · 3,1 g de fibra · 1,3 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_mer_yogur_avena'>
+<h2>Yogur con avena y manzana</h2>
+<div class='chips'><span class='chip'>Merienda</span><span class='chip'>5 min</span><span class='chip'>Muy fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Yogur natural</td><td>1 pote (3/4 taza, 7,1 oz)</td></tr>
+<tr><td>Avena</td><td>2 cdas (1/4 taza, 0,7 oz)</td></tr>
+<tr><td>Manzana (según estación)</td><td>1 manzana chica (3/4 taza, 3,5 oz)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Mezclar el yogur con la avena.</li>
+<li>Agregar la manzana rallada y servir.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La merienda ayuda a llegar a la cena sin hambre y a completar el calcio del día.</p>
+<p>💡 Evitar galletitas dulces: no aportan nutrientes y quitan hambre.</p>
+</div>
+<div class='nutri'>Por porción: <strong>258 kcal</strong> · 9,9 g de proteína · 36,6 g de carbohidratos · 257 mg de calcio · 93 mg de sodio · 4,0 g de fibra · 1,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><h2 data-tipo>Cenas</h2><article class='receta' id='r_arroz_pollo_wok'>
+<h2>Arroz integral con pollo y verduras al wok</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete en tiras (3,9 oz)</td></tr>
+<tr><td>Arroz integral</td><td>4 cdas (1/4 taza, 1,6 oz)</td></tr>
+<tr><td>Verduras de estación (según estación)</td><td>2 tazas en tiras (7,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1/2 unidad (0,9 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir el arroz integral 30-35 minutos.</li>
+<li>Saltear el pollo en tiras 5 minutos y retirar.</li>
+<li>Saltear las verduras 5 minutos, agregar el huevo batido y revolver.</li>
+<li>Sumar el pollo y el arroz; mezclar y condimentar.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El wok o sartén grande permite cocinar rápido con poco aceite.</p>
+<p>💡 Cortar todo del mismo tamaño para que se cocine parejo.</p>
+<p>💡 VIANDA: plato único completo, fácil de recalentar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>466 kcal</strong> · 34,9 g de proteína · 46,8 g de carbohidratos · 93 mg de calcio · 350 mg de sodio · 6,3 g de fibra · 3,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_p_arvejas_huevo'>
+<h2>Arvejas frescas con huevo y menta</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Arvejas</td><td>1 taza (1 taza, 5,3 oz)</td></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Menta</td><td>unas hojas</td></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir las arvejas 8 minutos (o usar congeladas).</li>
+<li>Rehogar con el aceite y agregar la menta picada.</li>
+<li>Servir con el huevo duro en cuartos y el pan.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Las arvejas de primavera son dulces y tiernas.</p>
+<p>💡 Plato económico y muy nutritivo.</p>
+<p>💡 VIANDA: se come tibio o frío.</p>
+</div>
+<div class='nutri'>Por porción: <strong>410 kcal</strong> · 24,4 g de proteína · 39,9 g de carbohidratos · 116 mg de calcio · 528 mg de sodio · 10,1 g de fibra · 5,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_budin_verduras'>
+<h2>Budín de verduras con ensalada</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>55 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Zapallito</td><td>1 zapallito (1 1/4 taza, 5,3 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Huevo</td><td>1 y 1/2 unidades (2,6 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,8 oz)</td></tr>
+<tr><td>Harina integral</td><td>3 cdas (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Leche entera</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Hojas verdes (según estación)</td><td>60 g (2,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rallar el zapallito y la zanahoria; escurrir el zapallito.</li>
+<li>Mezclar con los huevos, la harina, la leche y el queso en cubos.</li>
+<li>Colocar en un molde aceitado y hornear 35-40 minutos a 180 °C.</li>
+<li>Servir una porción con la ensalada de hojas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Se come tibio o frío: muy práctico para vianda.</p>
+<p>💡 Agregar hierbas frescas para dar sabor sin sal.</p>
+<p>💡 VIANDA: cortar en porciones y conservar 3 días en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>488 kcal</strong> · 27,3 g de proteína · 42,0 g de carbohidratos · 396 mg de calcio · 614 mg de sodio · 8,7 g de fibra · 4,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_caprese'>
+<h2>Ensalada caprese con pan integral</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>10 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Mozzarella</td><td>1 bola chica (3,5 oz)</td></tr>
+<tr><td>Tomate</td><td>2 tomates (3/4 taza, 5,3 oz)</td></tr>
+<tr><td>Albahaca</td><td>6 hojas (0,2 oz)</td></tr>
+<tr><td>Pan integral</td><td>3 rodajas (2,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar la mozzarella y el tomate en rodajas.</li>
+<li>Alternar en un plato y agregar la albahaca.</li>
+<li>Rociar con aceite de oliva y servir con el pan.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La mozzarella aporta calcio; el tomate, vitamina C.</p>
+<p>💡 No necesita cocción: ideal para días de mucho calor.</p>
+<p>💡 VIANDA: llevar en envase hermético y mantener frío.</p>
+</div>
+<div class='nutri'>Por porción: <strong>579 kcal</strong> · 26,7 g de proteína · 44,2 g de carbohidratos · 556 mg de calcio · 1168 mg de sodio · 6,4 g de fibra · 3,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_papa_huevo'>
+<h2>Ensalada de papa, huevo y arvejas con yogur</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Papa</td><td>1 papa grande (1 1/4 taza, 7,1 oz)</td></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Arvejas</td><td>1/2 taza (1/3 taza, 1,8 oz)</td></tr>
+<tr><td>Yogur natural</td><td>3 cdas (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa en cubos y las arvejas 8 minutos; escurrir y enfriar.</li>
+<li>Hervir el huevo 10 minutos y cortarlo en cuartos.</li>
+<li>Mezclar con el yogur, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Ensalada completa y económica.</p>
+<p>💡 El yogur reemplaza la mayonesa con menos grasa.</p>
+<p>💡 VIANDA: conservar fría y comer dentro de 2 días.</p>
+</div>
+<div class='nutri'>Por porción: <strong>411 kcal</strong> · 20,8 g de proteína · 44,5 g de carbohidratos · 143 mg de calcio · 373 mg de sodio · 6,8 g de fibra · 4,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_ensalada_lentejas'>
+<h2>Ensalada fría de lentejas y queso fresco</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>35 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Lentejas secas</td><td>4 cdas (1/4 taza, 2,3 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 3,5 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/4 de cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,4 oz)</td></tr>
+<tr><td>Menta</td><td>unas hojas</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir las lentejas 25 minutos, escurrir y enfriar.</li>
+<li>Cortar el tomate, la cebolla y el queso en cubos.</li>
+<li>Mezclar con la menta picada, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Las lentejas frías son más digestivas y aportan hierro.</p>
+<p>💡 El limón ayuda a absorber el hierro vegetal.</p>
+<p>💡 VIANDA: se conserva 2 días en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>432 kcal</strong> · 24,5 g de proteína · 47,5 g de carbohidratos · 222 mg de calcio · 351 mg de sodio · 9,2 g de fibra · 5,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_gazpacho_huevo'>
+<h2>Gazpacho con huevo y tostadas</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>15 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Tomate</td><td>3 tomates maduros (10,6 oz)</td></tr>
+<tr><td>Pepino</td><td>1/2 pepino (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/4 de cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Vinagre</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Pan integral</td><td>3 rodajas finas (2,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Licuar el tomate, el pepino, el morrón, la cebolla, el aceite y el vinagre.</li>
+<li>Enfriar en la heladera al menos 30 minutos.</li>
+<li>Servir con el huevo duro picado y las tostadas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Sopa fría: hidrata y no requiere encender el horno.</p>
+<p>💡 Si hay dificultad para masticar, colar el gazpacho.</p>
+<p>💡 VIANDA: llevar en termo frío o botella térmica.</p>
+</div>
+<div class='nutri'>Por porción: <strong>387 kcal</strong> · 15,9 g de proteína · 48,4 g de carbohidratos · 109 mg de calcio · 560 mg de sodio · 9,2 g de fibra · 3,9 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_merluza_pure_calabaza'>
+<h2>Merluza al horno con puré de calabaza y brócoli</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>40 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Merluza</td><td>1 filete (5,3 oz)</td></tr>
+<tr><td>Calabaza</td><td>250 g (1 taza, 8,8 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Brócoli</td><td>1/2 planta (3,5 oz)</td></tr>
+<tr><td>Leche descremada</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Ajo</td><td>1 diente</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la calabaza y la papa hasta que estén tiernas; pisar con la leche y un chorrito de aceite.</li>
+<li>Cocinar el brócoli al vapor 5 minutos.</li>
+<li>Colocar la merluza en una placa con aceite, ajo picado y sal; hornear 15 minutos a 200 °C.</li>
+<li>Servir el puré, el brócoli y el pescado. Rociar con el resto del aceite.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La merluza es económica, sin espinas grandes y muy fácil de digerir.</p>
+<p>💡 Revisar bien que no queden espinas antes de envasar.</p>
+<p>💡 VIANDA: puré y pescado en el mismo envase; brócoli aparte para que no se pase.</p>
+</div>
+<div class='nutri'>Por porción: <strong>404 kcal</strong> · 36,2 g de proteína · 43,7 g de carbohidratos · 214 mg de calcio · 383 mg de sodio · 10,1 g de fibra · 4,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_revuelto_zapallitos'>
+<h2>Revuelto de zapallitos y huevo</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Zapallito</td><td>2 zapallitos (7,1 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,4 oz)</td></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar los zapallitos en cubos y saltearlos con la cebolla en el aceite 8 minutos.</li>
+<li>Batir los huevos y agregarlos; revolver a fuego bajo hasta que cuajen.</li>
+<li>Agregar el queso en cubos y apagar el fuego.</li>
+<li>Servir con el pan tostado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El zapallito es muy digestivo y aporta agua.</p>
+<p>💡 No cocinar de más el huevo: queda más tierno.</p>
+<p>💡 VIANDA: envasar el revuelto solo; el pan aparte.</p>
+</div>
+<div class='nutri'>Por porción: <strong>489 kcal</strong> · 26,7 g de proteína · 33,8 g de carbohidratos · 277 mg de calcio · 723 mg de sodio · 5,8 g de fibra · 4,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_salpicon_pollo'>
+<h2>Salpicón de pollo y verduras</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>25 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete chico (3,9 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1/2 zanahoria (1/2 taza, 2,1 oz)</td></tr>
+<tr><td>Arvejas</td><td>1/2 taza (1/3 taza, 1,8 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 taza, 5,3 oz)</td></tr>
+<tr><td>Yogur natural</td><td>3 cdas (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa, la zanahoria y las arvejas; escurrir y enfriar.</li>
+<li>Cocinar el pollo a la plancha y desmenuzarlo.</li>
+<li>Mezclar con el morrón picado, el yogur, el aceite y el limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Se come frío y se prepara con anticipación.</p>
+<p>💡 El yogur aporta calcio y reemplaza la mayonesa.</p>
+<p>💡 VIANDA: ideal para el verano; conservar bien frío.</p>
+</div>
+<div class='nutri'>Por porción: <strong>396 kcal</strong> · 32,9 g de proteína · 43,7 g de carbohidratos · 116 mg de calcio · 344 mg de sodio · 8,4 g de fibra · 3,1 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_salteado_pollo_arroz'>
+<h2>Salteado de pollo con arroz y verduras</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete en tiras (3,9 oz)</td></tr>
+<tr><td>Arroz integral</td><td>4 cdas (1/4 taza, 1,6 oz)</td></tr>
+<tr><td>Verduras de estación (según estación)</td><td>2 tazas de verduras en tiras (7,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Ajo</td><td>1 diente</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir el arroz integral 30-35 minutos.</li>
+<li>Saltear el pollo en tiras con el aceite y el ajo 5 minutos; retirar.</li>
+<li>Saltear las verduras 5-6 minutos, que queden tiernas pero firmes.</li>
+<li>Volver el pollo, mezclar con el arroz y condimentar con limón.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cortar todo en tiras finas facilita la masticación.</p>
+<p>💡 Usar verduras de estación para mejor sabor y precio.</p>
+<p>💡 VIANDA: ideal para recalentar en sartén o microondas.</p>
+</div>
+<div class='nutri'>Por porción: <strong>438 kcal</strong> · 32,0 g de proteína · 48,5 g de carbohidratos · 87 mg de calcio · 315 mg de sodio · 6,7 g de fibra · 3,4 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_sopa_zapallo'>
+<h2>Sopa crema de zapallo con tostadas</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>35 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Zapallo</td><td>300 g (1 1/4 taza, 10,6 oz)</td></tr>
+<tr><td>Puerro</td><td>1 puerro (2/3 taza, 2,1 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Leche entera</td><td>1/2 vaso (1/3 taza, 3,5 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar el puerro en el aceite; agregar el zapallo y la papa en cubos.</li>
+<li>Cubrir con agua o caldo y cocinar 20 minutos hasta que todo esté tierno.</li>
+<li>Licuar, volver al fuego y agregar la leche. Calentar sin hervir.</li>
+<li>Servir con el queso y las tostadas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Textura cremosa ideal para personas con dificultad para masticar.</p>
+<p>💡 Agregar una cda de avena al licuar para sumar fibra.</p>
+<p>💡 VIANDA: congelar en porciones; recalentar suavemente.</p>
+</div>
+<div class='nutri'>Por porción: <strong>438 kcal</strong> · 15,3 g de proteína · 67,9 g de carbohidratos · 353 mg de calcio · 560 mg de sodio · 11,6 g de fibra · 5,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_sopa_calabaza'>
+<h2>Sopa de calabaza, jengibre y naranja</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>30 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Calabaza</td><td>300 g (1 1/4 taza, 10,6 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (1/2 taza, 2,8 oz)</td></tr>
+<tr><td>Puerro</td><td>1/2 puerro (1/2 taza, 1,8 oz)</td></tr>
+<tr><td>Jengibre</td><td>1 cdta rallado (0,2 oz)</td></tr>
+<tr><td>Naranja</td><td>jugo de 1/2 naranja (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Leche entera</td><td>1/2 vaso (1/3 taza, 3,5 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>1 g</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar el puerro y el jengibre en el aceite, sin que se doren.</li>
+<li>Agregar la calabaza y la papa en cubos; cubrir con agua y cocinar 20 minutos.</li>
+<li>Licuar, volver al fuego y sumar la leche sin hervir.</li>
+<li>Apagar, agregar el jugo de naranja y servir.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El jengibre y la naranja dan sabor sin necesidad de sal.</p>
+<p>💡 Textura cremosa ideal para personas con dificultad para masticar.</p>
+<p>💡 VIANDA: congelar en porciones; recalentar suavemente.</p>
+</div>
+<div class='nutri'>Por porción: <strong>299 kcal</strong> · 9,1 g de proteína · 50,6 g de carbohidratos · 236 mg de calcio · 458 mg de sodio · 9,5 g de fibra · 4,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_sopa_lentejas'>
+<h2>Sopa de lentejas y verduras</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>40 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Lentejas secas</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Calabaza</td><td>150 g (2/3 taza, 5,3 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Puerro</td><td>1 puerro (1/2 taza, 1,8 oz)</td></tr>
+<tr><td>Morrón</td><td>1/2 morrón (1/4 taza, 1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Pan integral</td><td>1 rodaja (1,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar el puerro, la zanahoria y el morrón en el aceite 5 minutos.</li>
+<li>Agregar las lentejas, la calabaza y 500 ml de agua o caldo.</li>
+<li>Cocinar 30 minutos a fuego bajo hasta que todo esté tierno.</li>
+<li>Servir con el pan tostado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Sopa espesa: ayuda a la hidratación y a la saciedad.</p>
+<p>💡 Se puede licuar parcialmente si hay dificultad para masticar.</p>
+<p>💡 VIANDA: congelar en porciones individuales.</p>
+</div>
+<div class='nutri'>Por porción: <strong>407 kcal</strong> · 18,6 g de proteína · 70,7 g de carbohidratos · 129 mg de calcio · 402 mg de sodio · 14,5 g de fibra · 7,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_sopa_verduras_huevo'>
+<h2>Sopa de verduras con fideos y huevo</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>30 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Papa</td><td>1 papa chica (3/4 taza, 4,2 oz)</td></tr>
+<tr><td>Zanahoria</td><td>1 zanahoria (2/3 taza, 2,8 oz)</td></tr>
+<tr><td>Zapallito</td><td>1 zapallito (3/4 taza, 3,5 oz)</td></tr>
+<tr><td>Puerro</td><td>1 puerro (2/3 taza, 2,1 oz)</td></tr>
+<tr><td>Fideos secos</td><td>1/2 taza (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Caldo de verduras</td><td>1 y 1/2 tazas (1 1/4 taza, 10,6 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar las verduras en cubos chicos y rehogar el puerro en el aceite.</li>
+<li>Agregar el caldo y las verduras; cocinar 15 minutos.</li>
+<li>Sumar los fideos y cocinar 5 minutos más.</li>
+<li>Agregar el huevo batido en hilo, revolviendo, y apagar el fuego.</li>
+<li>Servir con el queso rallado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Sopa tibia y con fideos finos: fácil de tragar y muy hidratante.</p>
+<p>💡 Se puede espesar con 1 cda de avena para más fibra.</p>
+<p>💡 VIANDA: llevar el caldo por separado y agregar los fideos al recalentar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>472 kcal</strong> · 19,1 g de proteína · 66,0 g de carbohidratos · 251 mg de calcio · 619 mg de sodio · 7,6 g de fibra · 4,6 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_sopa_melon'>
+<h2>Sopa fría de melón con queso y huevo</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>10 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Melón</td><td>1/4 de melón (1 1/2 taza, 8,8 oz)</td></tr>
+<tr><td>Yogur natural</td><td>1/2 pote (1/3 taza, 3,5 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (2,1 oz)</td></tr>
+<tr><td>Pan integral</td><td>3 rodajas finas (2,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Menta</td><td>unas hojas</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Licuar el melón con el yogur y la menta. Enfriar.</li>
+<li>Hervir el huevo y cortarlo en cuartos.</li>
+<li>Servir la sopa fría con el queso, el huevo y el pan tostado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Entrada fresca y muy hidratante.</p>
+<p>💡 El melón es diurético y aporta potasio.</p>
+<p>💡 VIANDA: llevar la sopa en botella térmica fría.</p>
+</div>
+<div class='nutri'>Por porción: <strong>523 kcal</strong> · 27,5 g de proteína · 53,5 g de carbohidratos · 440 mg de calcio · 837 mg de sodio · 6,3 g de fibra · 3,3 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_p_sopa_arvejas'>
+<h2>Sopa tibia de arvejas y menta</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>25 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Arvejas</td><td>1 taza (1 taza, 5,3 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa chica (2/3 taza, 3,5 oz)</td></tr>
+<tr><td>Puerro</td><td>1 puerro (1/2 taza, 1,8 oz)</td></tr>
+<tr><td>Menta</td><td>unas hojas</td></tr>
+<tr><td>Pan integral</td><td>1 rodaja (1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rehogar el puerro en el aceite; agregar la papa y las arvejas.</li>
+<li>Cubrir con agua y cocinar 15 minutos.</li>
+<li>Licuar, agregar la menta y servir con el pan.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Sopa de primavera, liviana y llena de fibra.</p>
+<p>💡 Se puede comer tibia o fría.</p>
+<p>💡 VIANDA: congelar en porciones.</p>
+</div>
+<div class='nutri'>Por porción: <strong>350 kcal</strong> · 13,6 g de proteína · 58,7 g de carbohidratos · 97 mg de calcio · 355 mg de sodio · 12,5 g de fibra · 5,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_sandwich_pollo'>
+<h2>Sándwich integral de pollo y verduras</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>10 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Pan integral</td><td>3 rodajas (2,8 oz)</td></tr>
+<tr><td>Pechuga de pollo</td><td>1 filete chico (3,2 oz)</td></tr>
+<tr><td>Lechuga</td><td>1 hoja (2/3 taza, 1,1 oz)</td></tr>
+<tr><td>Tomate</td><td>1/2 tomate (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Yogur natural</td><td>1 cda (0,7 oz)</td></tr>
+<tr><td>Mostaza</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cocinar el pollo a la plancha y cortarlo en fetas finas.</li>
+<li>Mezclar el yogur con la mostaza.</li>
+<li>Armar el sándwich con el pan, el pollo, la lechuga y el tomate.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Cena rápida y sin cocción el día que se come.</p>
+<p>💡 Usar pan integral para sumar fibra.</p>
+<p>💡 VIANDA: envolver en papel film; llevar la lechuga aparte.</p>
+</div>
+<div class='nutri'>Por porción: <strong>338 kcal</strong> · 29,2 g de proteína · 40,0 g de carbohidratos · 85 mg de calcio · 694 mg de sodio · 5,8 g de fibra · 3,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_tarta_puerro'>
+<h2>Tarta de puerro y queso</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>55 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Masa para tarta</td><td>1/2 tapa (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Puerro</td><td>2 puerros (7,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (2,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Leche entera</td><td>3 cdas (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Hojas verdes (según estación)</td><td>60 g (2,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Lavar y picar los puerros; rehogarlos en el aceite 10 minutos a fuego bajo.</li>
+<li>Batir el huevo con la leche y mezclar con el puerro y el queso en cubos.</li>
+<li>Forrar el molde con la masa, volcar el relleno y hornear 30-35 minutos a 180 °C.</li>
+<li>Servir con la ensalada de hojas.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 El puerro es tierno, aromático y muy digestivo.</p>
+<p>💡 Se puede usar masa integral para sumar fibra.</p>
+<p>💡 VIANDA: cortar en porciones y conservar en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>596 kcal</strong> · 26,2 g de proteína · 56,2 g de carbohidratos · 488 mg de calcio · 806 mg de sodio · 6,2 g de fibra · 7,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_p_tarta_zapallito_fria'>
+<h2>Tarta fría de zapallito y queso</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Masa para tarta</td><td>1/2 tapa (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Zapallito</td><td>2 zapallitos (7,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (2,1 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Lechuga</td><td>2 hojas (1 taza, 1,8 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rallar los zapallitos y escurrir.</li>
+<li>Mezclar con el huevo y el queso; volcar sobre la masa.</li>
+<li>Hornear 30 minutos a 180 °C y dejar enfriar.</li>
+<li>Servir fría con la ensalada.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Se hornea una sola vez y se come fría durante la semana.</p>
+<p>💡 Ideal para vianda de primavera.</p>
+<p>💡 VIANDA: cortar en porciones y conservar en heladera.</p>
+</div>
+<div class='nutri'>Por porción: <strong>472 kcal</strong> · 23,6 g de proteína · 31,7 g de carbohidratos · 333 mg de calcio · 760 mg de sodio · 3,5 g de fibra · 3,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_tartar_tomate_palta'>
+<h2>Tomate y palta con huevo poché</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>15 min</span><span class='chip'>Fácil</span><span class='chip'>Para servir</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Tomate</td><td>2 tomates (3/4 taza, 5,3 oz)</td></tr>
+<tr><td>Palta</td><td>1/3 de palta (1/4 taza, 1,8 oz)</td></tr>
+<tr><td>Huevo</td><td>1 unidad (1,8 oz)</td></tr>
+<tr><td>Pan integral</td><td>3 rodajas finas (2,1 oz)</td></tr>
+<tr><td>Limón</td><td>1/2 limón (0,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar el tomate y la palta en cubos; condimentar con limón y sal.</li>
+<li>Hacer el huevo poché en agua caliente con un chorrito de vinagre, 3 minutos.</li>
+<li>Servir sobre el tomate y la palta, con el pan tostado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Plato fresco y blando, fácil de comer.</p>
+<p>💡 El huevo poché debe quedar con la yema tibia, no cruda.</p>
+<p>💡 Se come en el momento; no es ideal para vianda.</p>
+</div>
+<div class='nutri'>Por porción: <strong>376 kcal</strong> · 14,2 g de proteína · 38,6 g de carbohidratos · 76 mg de calcio · 551 mg de sodio · 8,9 g de fibra · 3,2 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_tortilla_acelga'>
+<h2>Tortilla de acelga y papa</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>35 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Acelga</td><td>1 atado chico (7,1 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 taza, 5,3 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa en cubos 8 minutos y escurrir.</li>
+<li>Lavar la acelga, hervirla 3 minutos, escurrir y picar. Saltear la cebolla en una sartén con aceite.</li>
+<li>Batir los huevos, agregar la papa, la acelga, la cebolla y el queso.</li>
+<li>Cocinar en sartén a fuego bajo 5 minutos de cada lado, o terminar en el horno.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La acelga aporta hierro y calcio; el huevo, proteína de alta calidad.</p>
+<p>💡 Cortar en porciones y enfriar antes de envasar.</p>
+<p>💡 VIANDA: se come fría o tibia; llevar la ensalada aparte.</p>
+</div>
+<div class='nutri'>Por porción: <strong>419 kcal</strong> · 22,0 g de proteína · 36,5 g de carbohidratos · 293 mg de calcio · 896 mg de sodio · 7,6 g de fibra · 6,7 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_tortilla_espinaca'>
+<h2>Tortilla de espinaca y queso</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>25 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Espinaca</td><td>1 atado chico (5,3 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,4 oz)</td></tr>
+<tr><td>Pan integral</td><td>2 rodajas finas (1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Lavar la espinaca, hervirla 2 minutos, escurrir y picar.</li>
+<li>Rehogar la cebolla en el aceite y agregar la espinaca.</li>
+<li>Batir los huevos, sumar la espinaca y el queso en cubos.</li>
+<li>Cocinar a fuego bajo 5 minutos de cada lado.</li>
+<li>Servir con el pan tostado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 La espinaca es rica en calcio, hierro y vitamina K (importante para los huesos).</p>
+<p>💡 Escurrir bien para que la tortilla no quede aguada.</p>
+<p>💡 VIANDA: cortar en porciones y conservar en la heladera hasta 3 días.</p>
+</div>
+<div class='nutri'>Por porción: <strong>460 kcal</strong> · 27,7 g de proteína · 27,6 g de carbohidratos · 387 mg de calcio · 780 mg de sodio · 6,0 g de fibra · 7,0 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_tortilla_papa_horno'>
+<h2>Tortilla de papa y cebolla al horno</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>45 min</span><span class='chip'>Fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Papa</td><td>1 papa mediana (1 1/4 taza, 7,1 oz)</td></tr>
+<tr><td>Cebolla</td><td>1 cebolla chica (1/3 taza, 2,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta chica (1,1 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Hojas verdes (según estación)</td><td>60 g (2,1 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Hervir la papa en rodajas finas 8 minutos y escurrir.</li>
+<li>Rehogar la cebolla en el aceite hasta que esté tierna.</li>
+<li>Batir los huevos y mezclar con papa, cebolla y queso.</li>
+<li>Cocinar en sartén 3 minutos y terminar en horno 15 minutos a 180 °C.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Al horno se usa menos aceite que frita y queda más liviana.</p>
+<p>💡 Acompañar con ensalada de hojas para sumar fibra y vitamina K.</p>
+<p>💡 VIANDA: cortar en porciones, enfriar bien antes de tapar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>479 kcal</strong> · 23,4 g de proteína · 42,5 g de carbohidratos · 241 mg de calcio · 489 mg de sodio · 6,4 g de fibra · 4,5 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_v_tortilla_zapallito_plancha'>
+<h2>Tortilla de zapallito a la plancha</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>20 min</span><span class='chip'>Muy fácil</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Huevo</td><td>2 unidades (3,5 oz)</td></tr>
+<tr><td>Zapallito</td><td>2 zapallitos (7,1 oz)</td></tr>
+<tr><td>Cebolla</td><td>1/2 cebolla (1/4 taza, 1,1 oz)</td></tr>
+<tr><td>Queso fresco</td><td>1 feta (1,8 oz)</td></tr>
+<tr><td>Pan integral</td><td>2 rodajas (1,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>2 cdtas (0,3 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Rallar los zapallitos y escurrir bien.</li>
+<li>Rehogar la cebolla en una sartén y agregar los zapallitos 5 minutos.</li>
+<li>Batir los huevos, mezclar y cocinar a fuego bajo 4 minutos de cada lado.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 A la plancha, sin horno: no calienta la casa.</p>
+<p>💡 Escurrir el zapallito evita que la tortilla quede aguada.</p>
+<p>💡 VIANDA: cortar en porciones y enfriar antes de envasar.</p>
+</div>
+<div class='nutri'>Por porción: <strong>485 kcal</strong> · 27,4 g de proteína · 28,6 g de carbohidratos · 311 mg de calcio · 712 mg de sodio · 5,0 g de fibra · 3,8 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article><article class='receta' id='r_zapallitos_rellenos'>
+<h2>Zapallitos rellenos de carne y ricota</h2>
+<div class='chips'><span class='chip'>Cena</span><span class='chip'>45 min</span><span class='chip'>Media</span><span class='chip'>Apta para vianda</span><span class='chip'>1 porción</span></div>
+<table><tr><th>Ingrediente</th><th>Cantidad</th></tr>
+<tr><td>Zapallito</td><td>2 zapallitos (2 taza, 8,8 oz)</td></tr>
+<tr><td>Carne picada magra</td><td>1/2 taza (2,8 oz)</td></tr>
+<tr><td>Ricota</td><td>1/4 taza (1,8 oz)</td></tr>
+<tr><td>Huevo</td><td>1/2 unidad (0,9 oz)</td></tr>
+<tr><td>Tomate</td><td>1 tomate (1/2 taza, 3,5 oz)</td></tr>
+<tr><td>Queso rallado</td><td>1 cda (0,4 oz)</td></tr>
+<tr><td>Aceite de oliva</td><td>1 cdta (0,2 oz)</td></tr>
+<tr><td>Sal</td><td>0,5 g (una pizca)</td></tr>
+</table><h3>Preparación</h3><ol>
+<li>Cortar los zapallitos al medio, ahuecarlos y picar la pulpa.</li>
+<li>Rehogar la pulpa con la carne y el tomate 8 minutos; mezclar con la ricota y el huevo.</li>
+<li>Rellenar las mitades, espolvorear queso y hornear 25 minutos a 180 °C.</li>
+</ol>
+<div class='box'><strong>Consejos</strong>
+<p>💡 Plato completo y blando, con proteína y verdura en un mismo bocado.</p>
+<p>💡 VIANDA: envasar 2 mitades por porción; se recalienta muy bien.</p>
+</div>
+<div class='nutri'>Por porción: <strong>392 kcal</strong> · 31,0 g de proteína · 13,5 g de carbohidratos · 284 mg de calcio · 492 mg de sodio · 3,5 g de fibra · 3,9 mg de hierro.</div>
+<a class='volver' href='#menus'>↑ Volver a los menús</a></article></section><section id='compras'><h1>Listas de compras</h1><p class='meta'>Calculadas para una persona y una semana.</p><h2>Invierno</h2><h3>Menú A</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: kiwi o mandarina</td><td>560 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: naranja y mandarina</td><td>630 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: repollo y espinaca</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para salteado: repollo, zanahoria y puerro</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>acelga</td><td>400 g</td><td>Verdulería y frutería</td></tr><tr><td>ajo</td><td>6 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>calabaza</td><td>400 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>260 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>80 g</td><td>Verdulería y frutería</td></tr><tr><td>naranja</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>40 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>890 g</td><td>Verdulería y frutería</td></tr><tr><td>perejil</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>110 g</td><td>Verdulería y frutería</td></tr><tr><td>remolacha</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>610 g</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>620 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>550 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallo</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>carne picada magra</td><td>200 g</td><td>Carnicería y pescadería</td></tr><tr><td>carne vacuna magra</td><td>210 g</td><td>Carnicería y pescadería</td></tr><tr><td>merluza</td><td>300 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>370 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>13 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche descremada</td><td>50 g</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,6 kg</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>130 g</td><td>Lácteos y huevos</td></tr><tr><td>queso rallado</td><td>55 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>120 g</td><td>Lácteos y huevos</td></tr><tr><td>ricota</td><td>150 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>400 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>600 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>420 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>111 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>85 g</td><td>Almacén</td></tr><tr><td>avena</td><td>245 g</td><td>Almacén</td></tr><tr><td>caldo de verduras</td><td>500 g</td><td>Almacén</td></tr><tr><td>canela</td><td>4 g</td><td>Almacén</td></tr><tr><td>chía</td><td>15 g</td><td>Almacén</td></tr><tr><td>fideos secos</td><td>30 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>110 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>30 g</td><td>Almacén</td></tr><tr><td>miel</td><td>5 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>45 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>pan rallado</td><td>40 g</td><td>Almacén</td></tr><tr><td>sal</td><td>7 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr></table></div><h3>Menú B</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: kiwi o mandarina</td><td>460 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: naranja y mandarina</td><td>720 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: repollo colorado</td><td>120 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: repollo y espinaca</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para horno: calabaza y puerro</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para salteado: repollo, zanahoria y puerro</td><td>400 g</td><td>Verdulería y frutería</td></tr><tr><td>ajo</td><td>9 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>380 g</td><td>Verdulería y frutería</td></tr><tr><td>batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>calabaza</td><td>500 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>240 g</td><td>Verdulería y frutería</td></tr><tr><td>espinaca</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>jengibre</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>35 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>naranja</td><td>190 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>80 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>530 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>310 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>610 g</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallo</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>carne vacuna magra</td><td>200 g</td><td>Carnicería y pescadería</td></tr><tr><td>merluza</td><td>300 g</td><td>Carnicería y pescadería</td></tr><tr><td>muslo de pollo</td><td>140 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>250 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>13 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche descremada</td><td>130 g</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,8 kg</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>300 g</td><td>Lácteos y huevos</td></tr><tr><td>queso rallado</td><td>20 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>60 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>200 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>600 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>370 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>113 g</td><td>Almacén</td></tr><tr><td>aceitunas</td><td>20 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz blanco</td><td>35 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>90 g</td><td>Almacén</td></tr><tr><td>atún al natural</td><td>100 g</td><td>Almacén</td></tr><tr><td>avena</td><td>270 g</td><td>Almacén</td></tr><tr><td>canela</td><td>5 g</td><td>Almacén</td></tr><tr><td>chía</td><td>15 g</td><td>Almacén</td></tr><tr><td>curry</td><td>3 g</td><td>Almacén</td></tr><tr><td>fideos integrales</td><td>60 g</td><td>Almacén</td></tr><tr><td>garbanzos secos</td><td>115 g</td><td>Almacén</td></tr><tr><td>harina integral</td><td>30 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>15 g</td><td>Almacén</td></tr><tr><td>miel</td><td>10 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>70 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>45 g</td><td>Almacén</td></tr><tr><td>sal</td><td>8 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr></table></div><h2>Otoño</h2><h3>Menú A</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: manzana y pera</td><td>630 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: pera o uva</td><td>560 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: espinaca y acelga</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para salteado: brócoli, zanahoria y cebolla</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>acelga</td><td>400 g</td><td>Verdulería y frutería</td></tr><tr><td>ajo</td><td>3 g</td><td>Verdulería y frutería</td></tr><tr><td>albahaca</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>calabaza</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>250 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>70 g</td><td>Verdulería y frutería</td></tr><tr><td>menta</td><td>3 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>80 g</td><td>Verdulería y frutería</td></tr><tr><td>naranja</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>40 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>790 g</td><td>Verdulería y frutería</td></tr><tr><td>perejil</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>110 g</td><td>Verdulería y frutería</td></tr><tr><td>remolacha</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>860 g</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>620 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>350 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallo</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>carne picada magra</td><td>200 g</td><td>Carnicería y pescadería</td></tr><tr><td>carne vacuna magra</td><td>210 g</td><td>Carnicería y pescadería</td></tr><tr><td>merluza</td><td>150 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>370 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>11 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,6 kg</td><td>Lácteos y huevos</td></tr><tr><td>mozzarella</td><td>100 g</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>130 g</td><td>Lácteos y huevos</td></tr><tr><td>queso rallado</td><td>55 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>120 g</td><td>Lácteos y huevos</td></tr><tr><td>ricota</td><td>150 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>400 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>600 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>450 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>111 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>85 g</td><td>Almacén</td></tr><tr><td>avena</td><td>245 g</td><td>Almacén</td></tr><tr><td>caldo de verduras</td><td>500 g</td><td>Almacén</td></tr><tr><td>canela</td><td>4 g</td><td>Almacén</td></tr><tr><td>chía</td><td>15 g</td><td>Almacén</td></tr><tr><td>fideos secos</td><td>30 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>175 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>30 g</td><td>Almacén</td></tr><tr><td>miel</td><td>5 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>45 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>pan rallado</td><td>40 g</td><td>Almacén</td></tr><tr><td>sal</td><td>7 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr></table></div><h3>Menú B</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: manzana y pera</td><td>720 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: pera o uva</td><td>460 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: acelga</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: espinaca y acelga</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para horno: zapallo y batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para salteado: brócoli, zanahoria y cebolla</td><td>400 g</td><td>Verdulería y frutería</td></tr><tr><td>ajo</td><td>9 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>380 g</td><td>Verdulería y frutería</td></tr><tr><td>batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>calabaza</td><td>500 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>180 g</td><td>Verdulería y frutería</td></tr><tr><td>espinaca</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>jengibre</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>45 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>naranja</td><td>190 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>80 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>530 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>310 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>610 g</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallo</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>carne vacuna magra</td><td>200 g</td><td>Carnicería y pescadería</td></tr><tr><td>merluza</td><td>300 g</td><td>Carnicería y pescadería</td></tr><tr><td>muslo de pollo</td><td>140 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>250 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>13 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche descremada</td><td>130 g</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,8 kg</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>270 g</td><td>Lácteos y huevos</td></tr><tr><td>queso rallado</td><td>20 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>60 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>200 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>640 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>370 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>110 g</td><td>Almacén</td></tr><tr><td>aceitunas</td><td>20 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz blanco</td><td>35 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>90 g</td><td>Almacén</td></tr><tr><td>atún al natural</td><td>100 g</td><td>Almacén</td></tr><tr><td>avena</td><td>270 g</td><td>Almacén</td></tr><tr><td>canela</td><td>5 g</td><td>Almacén</td></tr><tr><td>chía</td><td>15 g</td><td>Almacén</td></tr><tr><td>curry</td><td>3 g</td><td>Almacén</td></tr><tr><td>fideos integrales</td><td>60 g</td><td>Almacén</td></tr><tr><td>garbanzos secos</td><td>115 g</td><td>Almacén</td></tr><tr><td>harina integral</td><td>30 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>15 g</td><td>Almacén</td></tr><tr><td>miel</td><td>10 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>70 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>45 g</td><td>Almacén</td></tr><tr><td>sal</td><td>8 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr></table></div><h2>Primavera</h2><h3>Menú A</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: banana o frutillas</td><td>560 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: frutillas y durazno</td><td>810 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: lechuga, radicheta y rúcula</td><td>120 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>batata</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>180 g</td><td>Verdulería y frutería</td></tr><tr><td>espárragos</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>130 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>230 g</td><td>Verdulería y frutería</td></tr><tr><td>menta</td><td>9 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>670 g</td><td>Verdulería y frutería</td></tr><tr><td>pepino</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>perejil</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>110 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>830 g</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>500 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallo</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>merluza</td><td>150 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>470 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>12 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,6 kg</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>240 g</td><td>Lácteos y huevos</td></tr><tr><td>queso rallado</td><td>10 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>120 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>600 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>820 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>510 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>100 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>atún al natural</td><td>100 g</td><td>Almacén</td></tr><tr><td>avena</td><td>280 g</td><td>Almacén</td></tr><tr><td>caldo de verduras</td><td>300 g</td><td>Almacén</td></tr><tr><td>canela</td><td>4 g</td><td>Almacén</td></tr><tr><td>chía</td><td>20 g</td><td>Almacén</td></tr><tr><td>fideos secos</td><td>30 g</td><td>Almacén</td></tr><tr><td>garbanzos secos</td><td>70 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>65 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>30 g</td><td>Almacén</td></tr><tr><td>miel</td><td>5 g</td><td>Almacén</td></tr><tr><td>mostaza</td><td>5 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>45 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>60 g</td><td>Almacén</td></tr><tr><td>sal</td><td>8 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr><tr><td>vinagre</td><td>5 g</td><td>Almacén</td></tr></table></div><h3>Menú B</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: banana o frutillas</td><td>460 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: frutillas y durazno</td><td>830 g</td><td>Verdulería y frutería</td></tr><tr><td>Hojas verdes: lechuga, radicheta y rúcula</td><td>60 g</td><td>Verdulería y frutería</td></tr><tr><td>Verduras para horno: zapallito y zanahoria</td><td>150 g</td><td>Verdulería y frutería</td></tr><tr><td>ajo</td><td>3 g</td><td>Verdulería y frutería</td></tr><tr><td>albahaca</td><td>10 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>350 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>380 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>espárragos</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>140 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>225 g</td><td>Verdulería y frutería</td></tr><tr><td>menta</td><td>9 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>110 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>90 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>550 g</td><td>Verdulería y frutería</td></tr><tr><td>pepino</td><td>180 g</td><td>Verdulería y frutería</td></tr><tr><td>puerro</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>1,2 kg</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>merluza</td><td>150 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>490 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>11 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,4 kg</td><td>Lácteos y huevos</td></tr><tr><td>mozzarella</td><td>100 g</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>330 g</td><td>Lácteos y huevos</td></tr><tr><td>queso untable</td><td>60 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>600 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>870 g</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>450 g</td><td>Panadería</td></tr><tr><td>tortilla integral</td><td>60 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>105 g</td><td>Almacén</td></tr><tr><td>aceitunas</td><td>20 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>45 g</td><td>Almacén</td></tr><tr><td>avena</td><td>320 g</td><td>Almacén</td></tr><tr><td>canela</td><td>5 g</td><td>Almacén</td></tr><tr><td>chía</td><td>25 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>65 g</td><td>Almacén</td></tr><tr><td>masa para tarta</td><td>50 g</td><td>Almacén</td></tr><tr><td>mermelada</td><td>15 g</td><td>Almacén</td></tr><tr><td>miel</td><td>10 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>55 g</td><td>Almacén</td></tr><tr><td>orégano</td><td>1 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>150 g</td><td>Almacén</td></tr><tr><td>sal</td><td>7 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr><tr><td>vinagre</td><td>5 g</td><td>Almacén</td></tr></table></div><h2>Verano</h2><h3>Menú A</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: durazno y sandía</td><td>750 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: melón o ciruela</td><td>360 g</td><td>Verdulería y frutería</td></tr><tr><td>albahaca</td><td>10 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>110 g</td><td>Verdulería y frutería</td></tr><tr><td>chaucha</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>choclo</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>120 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>260 g</td><td>Verdulería y frutería</td></tr><tr><td>melón</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>menta</td><td>3 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>140 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>580 g</td><td>Verdulería y frutería</td></tr><tr><td>pepino</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>perejil</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>sandía</td><td>450 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>1,3 kg</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>zapallito</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>merluza</td><td>150 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>430 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>9 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,4 kg</td><td>Lácteos y huevos</td></tr><tr><td>mozzarella</td><td>100 g</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>250 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>400 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>1,2 kg</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>460 g</td><td>Panadería</td></tr><tr><td>tortilla integral</td><td>60 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>106 g</td><td>Almacén</td></tr><tr><td>aceitunas</td><td>15 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>60 g</td><td>Almacén</td></tr><tr><td>atún al natural</td><td>180 g</td><td>Almacén</td></tr><tr><td>avena</td><td>295 g</td><td>Almacén</td></tr><tr><td>canela</td><td>4 g</td><td>Almacén</td></tr><tr><td>chía</td><td>20 g</td><td>Almacén</td></tr><tr><td>garbanzos secos</td><td>70 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>65 g</td><td>Almacén</td></tr><tr><td>miel</td><td>10 g</td><td>Almacén</td></tr><tr><td>mostaza</td><td>5 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>35 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>105 g</td><td>Almacén</td></tr><tr><td>sal</td><td>8 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr><tr><td>vinagre</td><td>5 g</td><td>Almacén</td></tr></table></div><h3>Menú B</h3><div class='tabla-scroll'><table><tr><th>Producto</th><th>Cantidad</th><th>Rubro</th></tr><tr><td>Fruta de estación: durazno y sandía</td><td>850 g</td><td>Verdulería y frutería</td></tr><tr><td>Fruta de estación: melón o ciruela</td><td>360 g</td><td>Verdulería y frutería</td></tr><tr><td>albahaca</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>arvejas</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>banana</td><td>280 g</td><td>Verdulería y frutería</td></tr><tr><td>brócoli</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>cebolla</td><td>80 g</td><td>Verdulería y frutería</td></tr><tr><td>chaucha</td><td>100 g</td><td>Verdulería y frutería</td></tr><tr><td>choclo</td><td>50 g</td><td>Verdulería y frutería</td></tr><tr><td>lechuga</td><td>120 g</td><td>Verdulería y frutería</td></tr><tr><td>limón</td><td>260 g</td><td>Verdulería y frutería</td></tr><tr><td>melón</td><td>450 g</td><td>Verdulería y frutería</td></tr><tr><td>menta</td><td>6 g</td><td>Verdulería y frutería</td></tr><tr><td>morrón</td><td>140 g</td><td>Verdulería y frutería</td></tr><tr><td>palta</td><td>140 g</td><td>Verdulería y frutería</td></tr><tr><td>papa</td><td>730 g</td><td>Verdulería y frutería</td></tr><tr><td>pepino</td><td>200 g</td><td>Verdulería y frutería</td></tr><tr><td>perejil</td><td>5 g</td><td>Verdulería y frutería</td></tr><tr><td>sandía</td><td>300 g</td><td>Verdulería y frutería</td></tr><tr><td>tomate</td><td>1,2 kg</td><td>Verdulería y frutería</td></tr><tr><td>zanahoria</td><td>260 g</td><td>Verdulería y frutería</td></tr><tr><td>merluza</td><td>150 g</td><td>Carnicería y pescadería</td></tr><tr><td>pechuga de pollo</td><td>540 g</td><td>Carnicería y pescadería</td></tr><tr><td>huevo</td><td>8 unidades</td><td>Lácteos y huevos</td></tr><tr><td>leche entera</td><td>1,4 kg</td><td>Lácteos y huevos</td></tr><tr><td>mozzarella</td><td>100 g</td><td>Lácteos y huevos</td></tr><tr><td>queso fresco</td><td>190 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur descremado</td><td>400 g</td><td>Lácteos y huevos</td></tr><tr><td>yogur natural</td><td>1,4 kg</td><td>Lácteos y huevos</td></tr><tr><td>pan integral</td><td>480 g</td><td>Panadería</td></tr><tr><td>tortilla integral</td><td>60 g</td><td>Panadería</td></tr><tr><td>aceite de oliva</td><td>95 g</td><td>Almacén</td></tr><tr><td>aceitunas</td><td>15 g</td><td>Almacén</td></tr><tr><td>almendras</td><td>15 g</td><td>Almacén</td></tr><tr><td>arroz integral</td><td>60 g</td><td>Almacén</td></tr><tr><td>atún al natural</td><td>180 g</td><td>Almacén</td></tr><tr><td>avena</td><td>300 g</td><td>Almacén</td></tr><tr><td>canela</td><td>4 g</td><td>Almacén</td></tr><tr><td>chía</td><td>20 g</td><td>Almacén</td></tr><tr><td>garbanzos secos</td><td>70 g</td><td>Almacén</td></tr><tr><td>lentejas secas</td><td>65 g</td><td>Almacén</td></tr><tr><td>miel</td><td>10 g</td><td>Almacén</td></tr><tr><td>mostaza</td><td>5 g</td><td>Almacén</td></tr><tr><td>nueces</td><td>35 g</td><td>Almacén</td></tr><tr><td>quinoa</td><td>60 g</td><td>Almacén</td></tr><tr><td>sal</td><td>8 g</td><td>Almacén</td></tr><tr><td>vainillas</td><td>25 g</td><td>Almacén</td></tr><tr><td>vinagre</td><td>5 g</td><td>Almacén</td></tr></table></div></section><section id='viandas'><h1>Guía de viandas</h1><h2>1. Organizar la semana</h2><ul><li>Elegir el menú y calcular porciones: 1 envase = 1 porción de adulto.</li><li>Cocinar 2 o 3 preparaciones base el domingo (pollo, guiso, tarta) y completar el resto fresco.</li><li>Lavar y cortar verduras el mismo día que se compran; guardarlas secas y tapadas.</li><li>Rotular cada envase con el nombre del plato y la fecha de elaboración.</li></ul><h2>2. Envases seguros</h2><ul><li>Usar envases de vidrio templado o plásticos libres de BPA, con cierre hermético.</li><li>Preferir porciones individuales: se descongela solo lo que se va a comer.</li><li>Evitar envases descartables finos para recalentar: pueden deformarse o liberar sustancias.</li><li>Dejar 2 cm libres si se va a congelar: el alimento se expande.</li><li>Separar los componentes húmedos (salsa, ensalada) de los secos (arroz, pan).</li></ul><h2>3. Cadena de frío</h2><ul><li>Enfriar la comida a temperatura ambiente como máximo 2 horas antes de tapar y refrigerar.</li><li>Guardar en heladera a 4 °C o menos; en el freezer a -18 °C.</li><li>Consumir las viandas refrigeradas dentro de 3 días.</li><li>Descongelar siempre en la heladera, nunca a temperatura ambiente.</li><li>No recalentar dos veces el mismo plato.</li></ul><h2>4. Recalentar bien</h2><ul><li>Microondas: destapar, agregar 1 cda de agua, calentar 2-3 minutos y revolver a mitad.</li><li>Olla o sartén: fuego bajo con un chorrito de agua, revolviendo, hasta que esté bien caliente.</li><li>Horno: 15 minutos a 180 °C para tartas, milanesas y platos gratinados.</li><li>Verificar que el centro esté bien caliente (vapor), no solo la superficie.</li><li>Dejar reposar 1 minuto antes de comer para evitar quemaduras.</li></ul><h2>5. Texturas seguras</h2><ul><li>Cortar carnes en tiras finas contra la fibra y eliminar huesos, espinas y cartílagos.</li><li>Ofrecer verduras cocidas o ralladas si hay dificultad para masticar.</li><li>Humedecer con salsa, caldo o leche los platos que quedan secos.</li><li>Evitar frutos secos enteros y uvas enteras si hay riesgo de atragantamiento: picar o rallar.</li><li>Cuchillo y tenedor con mango grueso, vasos livianos y platos con borde alto.</li></ul><h2>6. Seguridad alimentaria</h2><ul><li>Lavarse las manos antes y después de manipular alimentos.</li><li>Cocinar completamente pollo, huevo y pescado.</li><li>No descongelar y volver a congelar un plato ya descongelado.</li><li>Revisar olor, color y textura antes de consumir: ante la duda, descartar.</li><li>Mantener la heladera limpia y separar carnes crudas de alimentos cocidos.</li></ul><h2>Cuánto dura en el freezer</h2><table><tr><th>Preparación</th><th>Duración</th><th>Consejo</th></tr><tr><td>Guisos y sopas</td><td>3 meses</td><td>En porciones; descongelar en heladera.</td></tr><tr><td>Pollo cocido</td><td>2 meses</td><td>En su jugo o salsa para que no se seque.</td></tr><tr><td>Tartas y budines</td><td>2 meses</td><td>Cortados en porciones individuales.</td></tr><tr><td>Albóndigas</td><td>2 meses</td><td>Con salsa; recalentar a fuego bajo.</td></tr><tr><td>Pescado cocido</td><td>1 mes</td><td>Mejor consumirlo fresco; no recalentar dos veces.</td></tr><tr><td>Puré de papa</td><td>1 mes</td><td>Agregar leche al recalentar.</td></tr></table></section><section id='nutricion'><h1>Nutrición</h1><p>Con los años cambian la masa muscular, la densidad ósea, la sed, el gusto y la digestión. El plan cubre los nutrientes críticos con platos cotidianos, texturas tiernas y porciones realistas.</p><h3>Proteínas <span class='meta'>· 75 - 95 g por día (1,0 a 1,2 g/kg)</span></h3><p>Frenar la pérdida de masa muscular (sarcopenia) y sostener las defensas.</p><p class='meta'>Dónde: Huevo, pollo, carne magra, pescado, leche, yogur, queso, legumbres, quinoa.</p><p>Repartir proteína en las 5 tomas: no sirve concentrarla toda en el almuerzo. Cada comida principal lleva 20-30 g.</p><h3>Calcio <span class='meta'>· 1.000 - 1.200 mg por día</span></h3><p>Mantener la densidad ósea y prevenir osteoporosis y fracturas.</p><p class='meta'>Dónde: Leche, yogur, quesos, ricota, sardinas, hojas verdes, almendras, chía.</p><p>2 a 3 lácteos por día + verduras de hoja. La vitamina D (sol) es necesaria para absorberlo: consultar al médico si hay indicacion de suplemento.</p><h3>Vitamina D <span class='meta'>· Según indicacion médica (habitualmente 800-1.000 UI)</span></h3><p>Absorción de calcio, fuerza muscular y prevención de caídas.</p><p class='meta'>Dónde: Sol (15-20 min al día), pescados grasos, huevo, lácteos fortificados.</p><p>En muchos países, las personas mayores tienen déficit: conviene controlar en sangre una vez al año y suplementar solo con indicacion profesional.</p><h3>Fibra <span class='meta'>· 25 - 30 g por día</span></h3><p>Regular el intestino, controlar el colesterol y la glucemia.</p><p class='meta'>Dónde: Verduras, frutas con cáscara, legumbres, cereales integrales, avena, ciruelas.</p><p>Aumentar de a poco y acompañar con agua, para evitar hinchazón.</p><h3>Hierro <span class='meta'>· 8 - 10 mg por día</span></h3><p>Evitar anemia y cansancio. El hierro vegetal se absorbe mejor con vitamina C.</p><p class='meta'>Dónde: Carne magra, hígado (ocasional), legumbres, espinaca, acelga.</p><p>Legumbres con cítricos o tomate en la misma comida. Evitar té y café justo después de comer: dificultan la absorción.</p><h3>Vitamina B12 <span class='meta'>· 2,4 microgramos por día</span></h3><p>Función neurológica y formación de glóbulos rojos.</p><p class='meta'>Dónde: Carnes, pescado, huevo, lácteos.</p><p>Quienes comen poca carne o tienen problemas de absorción pueden necesitar control y suplemento indicado por el médico.</p><h3>Omega 3 <span class='meta'>· 2 porciones de pescado por semana</span></h3><p>Proteger el corazón, las articulaciones y el cerebro.</p><p class='meta'>Dónde: Merluza, caballa, sardinas, atún, nueces, chía, lino.</p><p>El plan incluye pescado 2-3 veces por semana y frutos secos en colaciones.</p><h3>Agua <span class='meta'>· 1,5 a 2 litros por día (6-8 vasos)</span></h3><p>Evitar deshidratación: con la edad disminuye la sensación de sed.</p><p class='meta'>Dónde: Agua, infusiones, sopas, frutas, verduras.</p><p>Ofrecer agua cada 2 horas, aunque no pida. En verano, más. Evitar bebidas azucaradas y limitar el alcohol.</p><h3>Carbohidratos <span class='meta'>· 45 - 55 % de la energía (190 - 230 g por día)</span></h3><p>Aportar energía al cerebro y a los músculos, y sostener la glucemia.</p><p class='meta'>Dónde: Arroz, fideos, papa, batata, pan, avena, quinoa, legumbres, frutas.</p><p>Preferir integrales y repartirlos en las 5 tomas. Si hay diabetes, contar las porciones con la tabla de intercambios de este libro.</p><h3>Sodio (sal) <span class='meta'>· Menos de 5 g de sal por día</span></h3><p>Controlar la presión arterial y cuidar el riñón y el corazón.</p><p class='meta'>Dónde: Sal de mesa, embutidos, quesos duros, caldos, enlatados, pan.</p><p>Condimentar con limón, ajo, perejil, orégano y comino. Leer las etiquetas.</p><h3>Potasio <span class='meta'>· 3.500 mg por día (si el riñón lo permite)</span></h3><p>Presión arterial y función muscular.</p><p class='meta'>Dónde: Banana, papa, batata, zapallo, tomate, palta, naranja, hojas verdes.</p><p>Si hay enfermedad renal, consultar por las porciones de estos alimentos.</p><h2>Cobertura por estación</h2><div class='tabla-scroll'><table><tr><th>Menú</th><th>Estación</th><th>kcal</th><th>Proteína</th><th>Carbohidratos</th><th>Calcio</th><th>Sodio</th></tr><tr><td>A</td><td>Invierno</td><td>1778</td><td>94 g</td><td>206 g</td><td>1037 mg</td><td>1710 mg</td></tr><tr><td>A</td><td>Otoño</td><td>1795</td><td>92 g</td><td>208 g</td><td>1078 mg</td><td>1769 mg</td></tr><tr><td>A</td><td>Primavera</td><td>1689</td><td>86 g</td><td>201 g</td><td>1012 mg</td><td>1550 mg</td></tr><tr><td>A</td><td>Verano</td><td>1674</td><td>85 g</td><td>197 g</td><td>1016 mg</td><td>1502 mg</td></tr><tr><td>B</td><td>Invierno</td><td>1773</td><td>91 g</td><td>205 g</td><td>1062 mg</td><td>1537 mg</td></tr><tr><td>B</td><td>Otoño</td><td>1763</td><td>91 g</td><td>205 g</td><td>1048 mg</td><td>1520 mg</td></tr><tr><td>B</td><td>Primavera</td><td>1704</td><td>85 g</td><td>195 g</td><td>1065 mg</td><td>1514 mg</td></tr><tr><td>B</td><td>Verano</td><td>1681</td><td>87 g</td><td>202 g</td><td>1018 mg</td><td>1509 mg</td></tr></table></div></section><section id='diabetes'><h1>Diabetes: cómo usar este plan</h1><p>Este plan no es un tratamiento para la diabetes: es una base de comida casera con porciones controladas. Cada receta indica los carbohidratos por porción para que puedas contar las raciones con tu equipo de salud.</p><h2>Reglas prácticas</h2><ul><li>Una porción de carbohidratos equivale a 15 g. La mayoria de las personas necesitan 3 a 5 porciones por comida principal, según la indicacion médica.</li><li>Reparte los carbohidratos en las 5 tomas: no los concentres en el almuerzo.</li><li>Prefiere integrales (arroz integral, pan integral, avena, quinoa) y legumbres: suben la glucemia más despacio.</li><li>Acompana siempre con proteína y verdura: la misma cantidad de carbohidratos sube menos la glucemia si va con proteína y fibra.</li><li>Evita jugos y frutas en almibar. La fruta entera, con cáscara, es mejor opcion.</li><li>No saltees comidas: el ayuno prolongado puede provocar bajones de glucemia.</li><li>Controla la glucemia antes y después de probar un plato nuevo, sobre todo si cambias las porciones.</li></ul><h2>Una porción = 15 g de carbohidratos</h2><div class='tabla-scroll'><table><tr><th>Porción</th><th>Equivale a</th><th>Carbohidratos</th></tr><tr><td>1 porción</td><td>1/2 taza de arroz, fideos o quinoa cocidos</td><td>15 g</td></tr><tr><td>1 porción</td><td>1 rodaja de pan integral</td><td>15 g</td></tr><tr><td>1 porción</td><td>1 papa o batata chica (150 g)</td><td>15 g</td></tr><tr><td>1 porción</td><td>1 fruta chica (manzana, naranja, pera)</td><td>15 g</td></tr><tr><td>1 porción</td><td>1/2 taza de legumbres cocidas</td><td>15 g</td></tr><tr><td>1 porción</td><td>1 taza de leche o yogur</td><td>12 g</td></tr><tr><td>1 porción</td><td>3 cdas de avena cruda</td><td>15 g</td></tr></table></div><div class='alerta'>Si tienes diabetes, ajusta las porciones y la medicacion con tu médico o nutricionista. Este libro no reemplaza ese control.</div></section><section id='hipertension'><h1>Hipertensión: sabor con poca sal</h1><p>La sal sube la presión arterial. El plan ya trae poca sal agregada, pero el sodio también viene escondido en quesos, pan, caldos y enlatados. Cada receta indica el sodio por porción para que puedas elegir.</p><div class='box'>El plan promedia <strong>1576 mg de sodio por día</strong> (menos de 2.000 mg).</div><h2>Reglas prácticas</h2><ul><li>Menos de 5 g de sal por día (2.000 mg de sodio). Una cucharadita de sal ya tiene 5 g.</li><li>No agregues sal en la mesa: prueba primero y condimenta con limón, ajo, perejil, orégano, comino, pimentón o vinagre.</li><li>Lee las etiquetas: busca &#x27;sodio&#x27; y compara productos. Menos de 120 mg por 100 g es bajo.</li><li>Enjuaga los enlatados (atún, garbanzos, aceitunas) antes de usarlos: baja hasta 40% el sodio.</li><li>Evita caldos en cubo, embutidos, quesos duros y snacks: concentran mucho sodio.</li><li>Cocina con hierbas y especias: el sabor no depende solo de la sal.</li><li>Si tomas medicacion para la presión, no la suspendas ni la cambies por este plan.</li></ul><h2>En vez de… usa…</h2><table><tr><th>En vez de</th><th>Usa</th></tr><tr><td>Sal de mesa</td><td>Limón, vinagre, ajo y perejil</td></tr><tr><td>Caldo en cubo</td><td>Caldo de verduras casero sin sal</td></tr><tr><td>Queso port salut</td><td>Queso fresco o ricota</td></tr><tr><td>Atún en salmuera</td><td>Atún al natural, enjuagado</td></tr><tr><td>Sal en el agua de cocción</td><td>Cocinar en agua con laurel y cebolla</td></tr><tr><td>Snacks salados</td><td>Frutos secos sin sal o zanahoria en bastones</td></tr></table><div class='alerta'>Si tienes hipertensión o enfermedad renal, consulta las metas de sodio con tu médico. Este plan es una guía y no reemplaza el tratamiento.</div></section><section id='texturas'><h1>Texturas seguras y disfagia</h1><p>Masticar y tragar cambian con la edad. Si hay tos al comer, sensación de que la comida se queda en la garganta o pérdida de peso, conviene una evaluacion profesional. Estos son los niveles de textura que usa el plan.</p><h2>Niveles de textura</h2><div class='tabla-scroll'><table><tr><th>Nivel</th><th>Qué es</th><th>Ejemplos</th></tr><tr><td><strong>Normal</strong></td><td>Todos los alimentos, cortados en trozos chicos.</td><td>Cualquier receta del libro.</td></tr><tr><td><strong>Blanda</strong></td><td>Alimentos tiernos, húmedos, que se aplastan con el tenedor.</td><td>Sopas, purés, guisos, huevo, pescado al vapor, fruta madura.</td></tr><tr><td><strong>Picada</strong></td><td>Trozos de 5 mm, sin piel, huesos ni semillas.</td><td>Carnes picadas, verduras ralladas, arroz bien cocido.</td></tr><tr><td><strong>Puré</strong></td><td>Sin grumos, textura homogenea y espesa (como miel o yogurt espeso).</td><td>Puré de papa, sopas licuadas, compota, mousse de fruta.</td></tr></table></div><h2>Señales de alerta</h2><ul><li>Tos o carraspera al comer o beber.</li><li>Voz húmeda después de tragar.</li><li>Sensación de comida atascada en la garganta.</li><li>Comer muy lento, cansarse o evitar ciertos alimentos.</li><li>Pérdida de peso o deshidratación sin causa clara.</li></ul><h2>Cómo adaptar los platos</h2><ul><li>Humedecer con salsa, caldo o leche los platos que quedan secos.</li><li>Cortar la carne en tiras finas contra la fibra y eliminar huesos y cartílagos.</li><li>Evitar frutos secos enteros, uvas enteras y pan fresco si hay riesgo de atragantamiento.</li><li>No mezclar liquidos y solidos en la misma cucharada si hay disfagia.</li><li>Ofrecer cucharadas pequenas y esperar a que trague antes de la siguiente.</li><li>Mantener la cabeza erguida y no acostar inmediatamente después de comer.</li></ul><div class='alerta'>La disfagia puede tener causas serias. Consulta con el médico y con un fonoaudiologo antes de cambiar la textura de la dieta.</div></section><section id='alergias'><h1>Alergias e intolerancias</h1><p>El plan usa lácteos, trigo, huevo y pescado. Si hay alergia o intolerancia, estas son las sustituciones para no perder proteína ni calcio.</p><h2>Sin lactosa</h2><ul><li>Leche sin lactosa o bebida de soja fortificada en calcio (120 mg por 100 ml).</li><li>Yogur sin lactosa o yogur de coco fortificado.</li><li>Quesos curados y ricota tienen menos lactosa que la leche.</li><li>Si se quita el lacteo, sumar calcio con almendras, chía, sesamo y hojas verdes.</li></ul><h2>Sin gluten</h2><ul><li>Pan y fideos sin gluten (maiz, arroz, quinoa, trigo sarraceno).</li><li>Revisar etiquetas: &#x27;sin TACC&#x27; o &#x27;gluten free&#x27;.</li><li>Cuidado con la contaminacion cruzada en la tostadora y la tabla.</li><li>La quinoa, el arroz y la papa son naturalmente sin gluten.</li></ul><h2>Otras alergias</h2><table><tr><th>Alergia</th><th>Sustitución</th></tr><tr><td>Huevo</td><td>Reemplazar por legumbres, pollo o pescado en la misma comida.</td></tr><tr><td>Pescado</td><td>Usar pollo, carne magra o legumbres; sumar omega 3 con nueces y chía.</td></tr><tr><td>Frutos secos</td><td>Sustituir por semillas de girasol o calabaza, sin sal.</td></tr><tr><td>Soja</td><td>Usar bebidas de arroz o avena fortificadas en calcio.</td></tr></table><div class='alerta'>Ante una alergia diagnosticada, sigue las indicaciones de tu alergista. Este libro no reemplaza esa consulta.</div></section><section id='equivalencias'><h1>Equivalencias y medidas</h1><h2>Ingredientes</h2><table><tr><th>En Argentina</th><th>En otros países</th><th>Nota</th></tr><tr><td>Zapallo</td><td>Calabaza (Mexico, España), ahuyama (Colombia, Venezuela)</td><td>Misma preparación.</td></tr><tr><td>Calabaza</td><td>Zapallo (Argentina), pumpkin (EE. UU.)</td><td>Las dos variedades sirven.</td></tr><tr><td>Frutilla</td><td>Fresa</td><td>Misma cantidad.</td></tr><tr><td>Palta</td><td>Aguacate</td><td>Misma cantidad.</td></tr><tr><td>Choclo</td><td>Elote, maíz dulce</td><td>1 choclo = 1 elote.</td></tr><tr><td>Batata</td><td>Camote, boniato</td><td>Misma cantidad.</td></tr><tr><td>Morrón</td><td>Pimiento, ají dulce</td><td>Misma cantidad.</td></tr><tr><td>Zapallito</td><td>Calabacín, zucchini</td><td>Misma cantidad.</td></tr><tr><td>Ricota</td><td>Requesón</td><td>Misma cantidad.</td></tr><tr><td>Queso port salut</td><td>Queso semiduro tipo gouda</td><td>Misma cantidad.</td></tr><tr><td>Arvejas</td><td>Guisantes, chícharos</td><td>Misma cantidad.</td></tr><tr><td>Porotos</td><td>Frijoles, caraotas</td><td>Misma cantidad.</td></tr><tr><td>Durazno</td><td>Melocotón</td><td>Misma cantidad.</td></tr><tr><td>Ananá</td><td>Piña</td><td>Misma cantidad.</td></tr><tr><td>Maní</td><td>Cacahuate</td><td>Misma cantidad.</td></tr></table><h2>Medidas</h2><table><tr><th>Medida</th><th>Equivalencia</th><th>Detalle</th></tr><tr><td>1 taza</td><td>240 ml</td><td>16 cucharadas</td></tr><tr><td>1 cucharada (cda)</td><td>15 ml</td><td>3 cucharaditas</td></tr><tr><td>1 cucharadita (cdta)</td><td>5 ml</td><td>—</td></tr><tr><td>1 onza (oz)</td><td>28,35 g</td><td>—</td></tr><tr><td>1 libra (lb)</td><td>454 g</td><td>16 onzas</td></tr><tr><td>1 vaso</td><td>200-250 ml</td><td>—</td></tr></table><h2>Estaciones según el hemisferio</h2><table><tr><th>Hemisferio sur</th><th>Hemisferio norte</th><th>Qué menú usar</th></tr><tr><td>Invierno (sur)</td><td>Verano (norte)</td><td>Usa el menú de verano.</td></tr><tr><td>Primavera (sur)</td><td>Otoño (norte)</td><td>Usa el menú de otoño.</td></tr><tr><td>Verano (sur)</td><td>Invierno (norte)</td><td>Usa el menú de invierno.</td></tr><tr><td>Otoño (sur)</td><td>Primavera (norte)</td><td>Usa el menú de primavera.</td></tr></table></section><section id='autoria'><h1>Autoría y fuentes</h1><p><strong>Autor:</strong> Equipo editorial de Viandas Mayores</p><p><strong>Revisión:</strong> Contenido elaborado con criterios de las Guias Alimentarias para la Poblacion Argentina (GAPA) y recomendaciones de la OMS para adultos mayores. Pendiente de revision final por nutricionista matriculado.</p><h2>Fuentes</h2><ul><li>Guias Alimentarias para la Poblacion Argentina (GAPA), Ministerio de Salud de la Nacion.</li><li>Organizacion Mundial de la Salud: envejecimiento saludable y nutricion en el adulto mayor.</li><li>Sociedad Argentina de Nutricion: recomendaciones de proteína y calcio en mayores de 65.</li><li>Tablas de composicion quimica de alimentos (ARGENFOODS y USDA FoodData Central).</li></ul><div class='alerta'>Este plan es una guía educativa y no reemplaza la consulta médica ni la indicacion de un nutricionista. Si hay diabetes, enfermedad renal, hipertensión o dificultades para tragar, consulta con el equipo de salud.</div><p class='meta'>Versión 2.0 · diciembre de 2026.</p></section>
+</main>
+<footer>Guía educativa. No reemplaza la consulta médica ni la indicación de un nutricionista.<br>
+Viandas Mayores · 2026 · Edición revisada</footer>
+
+<script>
+const input = document.getElementById('buscar');
+const contador = document.getElementById('contador');
+const recetas = [...document.querySelectorAll('.receta')];
+const titulos = [...document.querySelectorAll('h2[data-tipo]')];
+const total = recetas.length;
+function filtrar() {
+  const q = input.value.trim().toLowerCase();
+  let visibles = 0;
+  recetas.forEach(r => {
+    const ok = !q || r.textContent.toLowerCase().includes(q);
+    r.style.display = ok ? '' : 'none';
+    if (ok) visibles++;
+  });
+  titulos.forEach(h => {
+    let n = h.nextElementSibling, hay = false;
+    while (n && !n.hasAttribute('data-tipo')) {
+      if (n.classList && n.classList.contains('receta') && n.style.display !== 'none') { hay = true; break; }
+      n = n.nextElementSibling;
+    }
+    h.style.display = hay ? '' : 'none';
+  });
+  contador.textContent = q ? visibles + ' de ' + total + ' recetas' : total + ' recetas';
+}
+input.addEventListener('input', filtrar);
+filtrar();
+</script>
+
+</body>
+</html>
