@@ -31,3 +31,6 @@ qa-fotos/
 # Intermedios
 epub-build/
 anuncios-fotos/
+
+# Visor local
+web-ebook/

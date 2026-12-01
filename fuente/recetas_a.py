@@ -296,10 +296,10 @@ RECETAS = [
          beneficios=["musculo", "huesos", "inmune"],
          ingredientes=[
              I("pechuga de pollo", 130, "1 filete chico (130 g)"),
-             I("batata", 150, "1 batata chica"),
-             I("zapallo", 150, "1 trozo"),
+             I("batata", 150, "150 g"),
+             I("zapallo", 150, "150 g"),
              I("cebolla", 30, "1/2 cebolla"),
-             I("hojas verdes", 60, "1 plato chico de hojas", "hojas"),
+             I("hojas verdes", 60, "60 g", "hojas"),
              I("tomate", 60, "1/2 tomate"),
              I("aceite de oliva", 8, "2 cdtas"),
              I("limon", 10, "1/2 limon"),
@@ -343,8 +343,8 @@ RECETAS = [
          beneficios=["musculo", "hierro", "digestivo", "corazon"],
          ingredientes=[
              I("lentejas secas", 60, "1/2 taza"),
-             I("carne vacuna magra", 80, "1 trozo pequeño en cubos"),
-             I("zapallo", 150, "1 trozo en cubos"),
+             I("carne vacuna magra", 80, "80 g en cubos"),
+             I("zapallo", 150, "150 g en cubos"),
              I("zanahoria", 80, "1 zanahoria"),
              I("cebolla", 40, "1/2 cebolla"),
              I("morron", 40, "1/2 morron"),
@@ -368,7 +368,7 @@ RECETAS = [
          beneficios=["musculo", "huesos", "corazon"],
          ingredientes=[
              I("merluza", 150, "1 filete"),
-             I("calabaza", 250, "1 trozo"),
+             I("calabaza", 250, "250 g"),
              I("papa", 100, "1 papa chica"),
              I("brocoli", 100, "1/2 planta"),
              I("leche descremada", 50, "3 cdas"),
@@ -548,7 +548,7 @@ RECETAS = [
          beneficios=["hierro", "digestivo", "musculo"],
          ingredientes=[
              I("lentejas secas", 50, "3 cdas"),
-             I("calabaza", 150, "1 trozo"),
+             I("calabaza", 150, "150 g"),
              I("zanahoria", 80, "1 zanahoria"),
              I("puerro", 50, "1 puerro"),
              I("morron", 40, "1/2 morron"),

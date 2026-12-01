@@ -30,17 +30,17 @@ h1 { color: #2b4d38; font-size: 1.55em; border-bottom: 2px solid #bd6239;
 h2 { color: #3d6b50; font-size: 1.2em; margin-top: 1.4em; }
 h3 { color: #bd6239; font-size: 1.02em; margin-bottom: 0.2em; }
 p { margin: 0.55em 0; }
+ul, ol { padding-left: 1.3em; }
+li { margin: 0.3em 0; }
 a { color: #8f4626; text-decoration: none; }
 .meta { color: #6d6a5e; font-size: 0.85em; font-style: italic; }
-.etiqueta { display: inline-block; background: #e7efe4; color: #2b4d38; font-size: 0.72em;
-            text-transform: uppercase; letter-spacing: 0.06em; padding: 0.12em 0.6em;
-            border-radius: 0.6em; }
-table { width: 100%; border-collapse: collapse; font-size: 0.82em; margin: 0.8em 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.8em; margin: 0.8em 0; }
 th { background: #3d6b50; color: #fffdf9; text-align: left; padding: 0.4em; }
 td { border: 1px solid #e2d8c8; padding: 0.35em; vertical-align: top; }
 tr:nth-child(even) td { background: #fdfaf4; }
 .box { background: #fffdf9; border: 1px solid #e2d8c8; border-left: 5px solid #bd6239;
        padding: 0.8em 1em; margin: 1em 0; }
+.alerta { background: #fdf0e8; border-left: 5px solid #b23b2e; padding: 0.8em 1em; margin: 1em 0; }
 .dia { font-weight: bold; color: #2b4d38; }
 .volver { margin-top: 2em; font-size: 0.85em; }
 .nutri { background: #e7efe4; padding: 0.6em; border-radius: 0.4em; font-size: 0.85em; }
@@ -68,22 +68,23 @@ def pagina(titulo, cuerpo, extra=""):
 def portada():
     img = Image.new("RGB", (1600, 2400), (43, 77, 56))
     d = ImageDraw.Draw(img)
-    for y in range(0, 2400, 8):
+    for y in range(0, 2400, 4):
         c = int(43 + (77 - 43) * y / 2400)
         d.line((0, y, 1600, y), fill=(c, int(77 + (107 - 77) * y / 2400), int(56 + (80 - 56) * y / 2400)))
     d.rectangle((0, 0, 1600, 16), fill=(243, 200, 119))
     f1 = ImageFont.truetype(os.path.join(FONT, "segoeuib.ttf"), 34)
-    f2 = ImageFont.truetype(os.path.join(FONT, "segoeuib.ttf"), 104)
+    f2 = ImageFont.truetype(os.path.join(FONT, "segoeuib.ttf"), 100)
     f3 = ImageFont.truetype(os.path.join(FONT, "segoeui.ttf"), 40)
-    f4 = ImageFont.truetype(os.path.join(FONT, "segoeuib.ttf"), 30)
-    d.text((110, 250), "PLAN DE VIANDAS  ·  ARGENTINA", font=f1, fill=(243, 200, 119))
-    d.text((110, 340), "Comer bien", font=f2, fill=(255, 253, 249))
-    d.text((110, 460), "después de", font=f2, fill=(255, 253, 249))
-    d.text((110, 580), "los 65", font=f2, fill=(255, 253, 249))
-    d.text((110, 780), "8 semanas de menús, 66 recetas y lista", font=f3, fill=(219, 229, 211))
-    d.text((110, 835), "de compras para cada estación.", font=f3, fill=(219, 229, 211))
-    d.line((110, 960, 700, 960), fill=(243, 200, 119), width=5)
-    d.text((110, 1010), "2 MENÚS  ·  4 ESTACIONES  ·  66 RECETAS", font=f4, fill=(243, 200, 119))
+    f4 = ImageFont.truetype(os.path.join(FONT, "segoeuib.ttf"), 28)
+    d.text((110, 230), "PLAN DE VIANDAS  ·  EDICIÓN REVISADA", font=f1, fill=(243, 200, 119))
+    d.text((110, 320), "Comer bien", font=f2, fill=(255, 253, 249))
+    d.text((110, 435), "después de", font=f2, fill=(255, 253, 249))
+    d.text((110, 550), "los 65", font=f2, fill=(255, 253, 249))
+    d.text((110, 740), "8 semanas de menús, 66 recetas, lista", font=f3, fill=(219, 229, 211))
+    d.text((110, 795), "de compras y carbohidratos y sodio", font=f3, fill=(219, 229, 211))
+    d.text((110, 850), "por porción.", font=f3, fill=(219, 229, 211))
+    d.line((110, 960, 760, 960), fill=(243, 200, 119), width=5)
+    d.text((110, 1005), "DIABETES  ·  HIPERTENSIÓN  ·  TEXTURAS  ·  ALERGIAS", font=f4, fill=(243, 200, 119))
     d.text((110, 2190), "Viandas Mayores · 2026", font=f3, fill=(230, 225, 210))
     os.makedirs("epub-build", exist_ok=True)
     img.save("epub-build/cover.jpg", "JPEG", quality=90)
@@ -96,21 +97,26 @@ def link_receta(rid):
 def seccion_intro():
     c = ["<h1>Cómo usar este libro</h1>",
          "<p>Este ebook es el plan de viandas para personas mayores, pensado para cocinar una vez "
-         "y comer bien toda la semana. Todo está enlazado: desde el menú podés ir a cada receta y "
+         "y comer bien toda la semana. Todo está enlazado: desde el menú puedes ir a cada receta y "
          "desde la receta volver al menú.</p>",
-         "<h2>Qué vas a encontrar</h2>",
-         "<ul>",
+         "<h2>Qué vas a encontrar</h2><ul>",
          "<li><strong>Cuatro estaciones</strong>, cada una con dos menús semanales (A y B).</li>",
-         "<li><strong>66 recetas</strong> con ingredientes, cantidades, preparación y consejos.</li>",
+         "<li><strong>66 recetas</strong> con ingredientes en gramos, tazas y onzas, preparación y consejos.</li>",
+         "<li><strong>Calorías, proteína, carbohidratos, calcio, sodio, fibra y hierro</strong> por porción.</li>",
          "<li><strong>Listas de compras</strong> por estación y por menú.</li>",
          "<li><strong>Guía de viandas</strong>: envases, frío, recalentado y texturas.</li>",
-         "<li><strong>Nutrición</strong>: qué necesita el cuerpo después de los 65.</li>",
+         "<li><strong>Capítulos para diabetes, hipertensión, disfagia y alergias.</strong></li>",
+         "<li><strong>Tabla de equivalencias</strong> de ingredientes y medidas para otros países.</li>",
          "</ul>",
+         "<h2>Hemisferio norte y hemisferio sur</h2>",
+         "<p>Los meses y las estaciones están escritos para el hemisferio sur (Argentina). Si vives "
+         "en el hemisferio norte, usa el menú de la estación opuesta: en enero te corresponde el "
+         "menú de invierno, y así. La tabla está en el capítulo de equivalencias.</p>",
          "<div class='box'><strong>Importante.</strong> Este plan es una guía educativa y no "
          "reemplaza la consulta médica ni la indicación de un nutricionista. Si hay diabetes, "
-         "enfermedad renal, hipertensión o dificultades para tragar, consultá con el equipo de salud.</div>",
+         "enfermedad renal, hipertensión o dificultades para tragar, consulta con el equipo de salud.</div>",
          "<h2>Cómo navegar</h2>",
-         "<p>Usá el índice del lector o tocá los nombres de los platos en los menús. Cada receta "
+         "<p>Usa el índice del lector o toca los nombres de los platos en los menús. Cada receta "
          "tiene un enlace para volver al menú de donde salió.</p>"]
     return pagina("Cómo usar este libro", "\n".join(c))
 
@@ -118,11 +124,13 @@ def seccion_intro():
 def seccion_menus():
     c = ["<h1>Menús por estación</h1>",
          "<p>Cada estación tiene dos semanas completas. Los platos cambian según el clima: en verano "
-         "no se usa el horno, en invierno sí. Tocá un plato para ver la receta.</p>"]
+         "no se usa el horno, en invierno sí. Toca un plato para ver la receta.</p>"]
     for est in ESTACIONES:
         e_ = D["estaciones"][est]
         c.append(f"<h2 id='{est}'>{e(e_['nombre'])}</h2>")
-        c.append(f"<p class='meta'>{e(e_['meses'])}. Lo mejor: {e(', '.join(e_['destacados']))}.</p>")
+        c.append(f"<p class='meta'>Hemisferio sur: {e(e_['meses'])}. "
+                 f"Hemisferio norte: {e(e_.get('meses_norte',''))}. "
+                 f"Lo mejor: {e(', '.join(e_['destacados']))}.</p>")
         for sem in ["A", "B"]:
             menu = D["menus"][sem]
             temp = menu["temporadas"][est]
@@ -141,14 +149,15 @@ def seccion_menus():
             filas = D["resumen"][sem][est]
             prom = lambda k: sum(x[k] for x in filas) / len(filas)
             c.append(f"<p class='meta'>Promedio por día: {prom('kcal'):.0f} kcal · "
-                     f"{prom('prot'):.0f} g de proteína · {prom('calcio'):.0f} mg de calcio · "
+                     f"{prom('prot'):.0f} g de proteína · {prom('carb'):.0f} g de carbohidratos · "
+                     f"{prom('calcio'):.0f} mg de calcio · {prom('sodio'):.0f} mg de sodio · "
                      f"{prom('fibra'):.0f} g de fibra.</p>")
     return pagina("Menús por estación", "\n".join(c))
 
 
 def seccion_indice_recetas():
     c = ["<h1>Índice de recetas</h1>",
-         "<p>66 recetas agrupadas por tipo de comida.</p>"]
+         "<p>66 recetas agrupadas por tipo de comida. Cada una indica carbohidratos y sodio por porción.</p>"]
     for tipo, nombre in TIPOS:
         recs = [r for r in D["recetas"] if r["tipo"] == tipo]
         if not recs:
@@ -156,9 +165,19 @@ def seccion_indice_recetas():
         c.append(f"<h2>{e(nombre)}</h2><ul>")
         for r in sorted(recs, key=lambda x: x["nombre"]):
             c.append(f"<li><a href='{link_receta(r['id'])}'>{e(r['nombre'])}</a> "
-                     f"<span class='meta'>· {r['nutricion']['kcal']} kcal</span></li>")
+                     f"<span class='meta'>· {r['nutricion']['kcal']} kcal · "
+                     f"{r['nutricion']['carb']} g de carbohidratos</span></li>")
         c.append("</ul>")
     return pagina("Índice de recetas", "\n".join(c))
+
+
+def cantidad(ing):
+    partes = [ing["t"]]
+    if ing.get("taza"):
+        partes.append(f"{ing['taza']} taza")
+    if ing.get("oz"):
+        partes.append(f"{ing['oz']} oz".replace(".", ","))
+    return " · ".join(partes)
 
 
 def pagina_receta(r):
@@ -174,7 +193,7 @@ def pagina_receta(r):
         nombre = i["n"]
         if i.get("est"):
             nombre += " (según estación)"
-        c.append(f"<tr><td>{e(nombre.capitalize())}</td><td>{e(i['t'])}</td></tr>")
+        c.append(f"<tr><td>{e(nombre.capitalize())}</td><td>{e(cantidad(i))}</td></tr>")
     c.append("</table>")
     c.append("<h2>Preparación</h2><ol>")
     for p in r["pasos"]:
@@ -186,8 +205,8 @@ def pagina_receta(r):
             c.append(f"<p>💡 {e(t)}</p>")
         c.append("</div>")
     c.append(f"<p class='nutri'>Por porción: {n['kcal']} kcal · {n['prot']} g de proteína · "
-             f"{n['calcio']} mg de calcio · {n['fibra']} g de fibra · {n['hierro']} mg de hierro.</p>")
-    # enlaces de vuelta
+             f"{n['carb']} g de carbohidratos · {n['calcio']} mg de calcio · "
+             f"{n['sodio']} mg de sodio · {n['fibra']} g de fibra · {n['hierro']} mg de hierro.</p>")
     estaciones = []
     for est in ESTACIONES:
         for sem in ["A", "B"]:
@@ -243,7 +262,7 @@ def fmt_g(q):
 
 def seccion_compras():
     c = ["<h1>Listas de compras</h1>",
-         "<p>Calculadas para una persona y una semana. Multiplicá por el número de comensales.</p>"]
+         "<p>Calculadas para una persona y una semana. Multiplica por el número de comensales.</p>"]
     for est in ESTACIONES:
         e_ = D["estaciones"][est]
         c.append(f"<h2>{e(e_['nombre'])}</h2>")
@@ -297,20 +316,126 @@ def seccion_nutricion():
         c.append(f"<tr><td>{e(it[0])}</td><td>{e(it[1])}</td><td>{e(it[2])}</td></tr>")
     c.append("</table>")
     c.append("<h2>Cobertura por estación</h2><table><tr><th>Menú</th><th>Estación</th>"
-             "<th>kcal</th><th>Proteína</th><th>Calcio</th></tr>")
+             "<th>kcal</th><th>Proteína</th><th>Carbohidratos</th><th>Calcio</th><th>Sodio</th></tr>")
     for sem in ["A", "B"]:
         for est in ESTACIONES:
             filas = D["resumen"][sem][est]
             prom = lambda k: sum(x[k] for x in filas) / len(filas)
             c.append(f"<tr><td>{sem}</td><td>{e(D['estaciones'][est]['nombre'])}</td>"
                      f"<td>{prom('kcal'):.0f}</td><td>{prom('prot'):.0f} g</td>"
-                     f"<td>{prom('calcio'):.0f} mg</td></tr>")
+                     f"<td>{prom('carb'):.0f} g</td><td>{prom('calcio'):.0f} mg</td>"
+                     f"<td>{prom('sodio'):.0f} mg</td></tr>")
     c.append("</table>")
     c.append("<h2>Las 10 recomendaciones</h2><ol>")
     for g in D["gapa"]:
         c.append(f"<li>{e(g)}</li>")
     c.append("</ol>")
     return pagina("Nutrición", "\n".join(c))
+
+
+def seccion_diabetes():
+    d = D["diabetes"]
+    c = [f"<h1>{e(d['titulo'])}</h1>", f"<p>{e(d['intro'])}</p>"]
+    c.append("<h2>Reglas prácticas</h2><ul>")
+    for p in d["puntos"]:
+        c.append(f"<li>{e(p)}</li>")
+    c.append("</ul>")
+    c.append("<h2>Una porción de carbohidratos = 15 g</h2><table><tr><th>Porción</th>"
+             "<th>Equivale a</th><th>Carbohidratos</th></tr>")
+    for it in d["intercambios"]:
+        c.append(f"<tr><td>{e(it[0])}</td><td>{e(it[1])}</td><td>{e(it[2])}</td></tr>")
+    c.append("</table>")
+    c.append(f"<div class='alerta'>{e(d['advertencia'])}</div>")
+    return pagina(d["titulo"], "\n".join(c))
+
+
+def seccion_hipertension():
+    h = D["hipertension"]
+    filas = [x for sem in ("A", "B") for est in ESTACIONES for x in D["resumen"][sem][est]]
+    prom_sodio = sum(x["sodio"] for x in filas) / len(filas)
+    c = [f"<h1>{e(h['titulo'])}</h1>", f"<p>{e(h['intro'])}</p>"]
+    c.append(f"<div class='box'>El plan promedia <strong>{prom_sodio:.0f} mg de sodio por día</strong> "
+             f"(menos de 2.000 mg), y cada receta indica su sodio por porción.</div>")
+    c.append("<h2>Reglas prácticas</h2><ul>")
+    for p in h["reglas"]:
+        c.append(f"<li>{e(p)}</li>")
+    c.append("</ul>")
+    c.append("<h2>En vez de… usá…</h2><table><tr><th>En vez de</th><th>Usa</th></tr>")
+    for a, b in h["sustituciones"]:
+        c.append(f"<tr><td>{e(a)}</td><td>{e(b)}</td></tr>")
+    c.append("</table>")
+    c.append(f"<div class='alerta'>{e(h['advertencia'])}</div>")
+    return pagina(h["titulo"], "\n".join(c))
+
+
+def seccion_texturas():
+    t = D["texturas"]
+    c = [f"<h1>{e(t['titulo'])}</h1>", f"<p>{e(t['intro'])}</p>"]
+    c.append("<h2>Niveles de textura</h2><table><tr><th>Nivel</th><th>Qué es</th><th>Ejemplos</th></tr>")
+    for n, d, ej in t["niveles"]:
+        c.append(f"<tr><td><strong>{e(n)}</strong></td><td>{e(d)}</td><td>{e(ej)}</td></tr>")
+    c.append("</table>")
+    c.append("<h2>Señales de alerta</h2><ul>")
+    for s in t["senales"]:
+        c.append(f"<li>{e(s)}</li>")
+    c.append("</ul>")
+    c.append("<h2>Cómo adaptar los platos</h2><ul>")
+    for a in t["adaptaciones"]:
+        c.append(f"<li>{e(a)}</li>")
+    c.append("</ul>")
+    c.append(f"<div class='alerta'>{e(t['advertencia'])}</div>")
+    return pagina(t["titulo"], "\n".join(c))
+
+
+def seccion_alergias():
+    a = D["alergias"]
+    c = [f"<h1>{e(a['titulo'])}</h1>", f"<p>{e(a['intro'])}</p>"]
+    c.append("<h2>Sin lactosa</h2><ul>")
+    for x in a["lactosa"]:
+        c.append(f"<li>{e(x)}</li>")
+    c.append("</ul><h2>Sin gluten</h2><ul>")
+    for x in a["gluten"]:
+        c.append(f"<li>{e(x)}</li>")
+    c.append("</ul><h2>Otras alergias</h2><table><tr><th>Alergia</th><th>Sustitución</th></tr>")
+    for k, v in a["otras"]:
+        c.append(f"<tr><td>{e(k)}</td><td>{e(v)}</td></tr>")
+    c.append("</table>")
+    c.append(f"<div class='alerta'>{e(a['advertencia'])}</div>")
+    return pagina(a["titulo"], "\n".join(c))
+
+
+def seccion_equivalencias():
+    c = ["<h1>Equivalencias y medidas</h1>",
+         "<h2>Ingredientes</h2>",
+         "<table><tr><th>En Argentina</th><th>En otros países</th><th>Nota</th></tr>"]
+    for a, b, n in D["equivalencias"]:
+        c.append(f"<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(n)}</td></tr>")
+    c.append("</table>")
+    c.append("<h2>Medidas</h2><table><tr><th>Medida</th><th>Equivalencia</th><th>Detalle</th></tr>")
+    for a, b, n in D["glosario"]:
+        c.append(f"<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(n)}</td></tr>")
+    c.append("</table>")
+    c.append("<h2>Estaciones según el hemisferio</h2><table><tr><th>Hemisferio sur</th>"
+             "<th>Hemisferio norte</th><th>Qué menú usar</th></tr>")
+    for a, b, n in D["inversion"]:
+        c.append(f"<tr><td>{e(a)}</td><td>{e(b)}</td><td>{e(n)}</td></tr>")
+    c.append("</table>")
+    c.append("<p class='meta'>Las onzas se calculan como 1 oz = 28,35 g. Las tazas son de 240 ml.</p>")
+    return pagina("Equivalencias y medidas", "\n".join(c))
+
+
+def seccion_autoria():
+    m = D["meta"]
+    c = ["<h1>Autoría y fuentes</h1>",
+         f"<p><strong>Autor:</strong> {e(m.get('autor',''))}</p>",
+         f"<p><strong>Revisión:</strong> {e(m.get('revision',''))}</p>",
+         "<h2>Fuentes consultadas</h2><ul>"]
+    for f in m.get("fuentes", []):
+        c.append(f"<li>{e(f)}</li>")
+    c.append("</ul>")
+    c.append(f"<div class='alerta'>{e(m.get('aviso',''))}</div>")
+    c.append("<p class='meta'>Versión 2.0 · diciembre de 2026.</p>")
+    return pagina("Autoría y fuentes", "\n".join(c))
 
 
 def construir():
@@ -322,6 +447,12 @@ def construir():
         "compras.xhtml": seccion_compras(),
         "viandas.xhtml": seccion_viandas(),
         "nutricion.xhtml": seccion_nutricion(),
+        "diabetes.xhtml": seccion_diabetes(),
+        "hipertension.xhtml": seccion_hipertension(),
+        "texturas.xhtml": seccion_texturas(),
+        "alergias.xhtml": seccion_alergias(),
+        "equivalencias.xhtml": seccion_equivalencias(),
+        "autoria.xhtml": seccion_autoria(),
     }
     for r in D["recetas"]:
         docs[f"receta_{r['id']}.xhtml"] = pagina_receta(r)
@@ -344,6 +475,12 @@ def construir():
 <li><a href="text/compras.xhtml">Listas de compras</a></li>
 <li><a href="text/viandas.xhtml">Guía de viandas</a></li>
 <li><a href="text/nutricion.xhtml">Nutrición</a></li>
+<li><a href="text/diabetes.xhtml">Diabetes</a></li>
+<li><a href="text/hipertension.xhtml">Hipertensión</a></li>
+<li><a href="text/texturas.xhtml">Texturas y disfagia</a></li>
+<li><a href="text/alergias.xhtml">Alergias e intolerancias</a></li>
+<li><a href="text/equivalencias.xhtml">Equivalencias y medidas</a></li>
+<li><a href="text/autoria.xhtml">Autoría y fuentes</a></li>
 </ol></nav>
 </body></html>"""
 
@@ -359,13 +496,13 @@ def construir():
     opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="es">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
-<dc:identifier id="uid">urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'viandas-mayores')}</dc:identifier>
+<dc:identifier id="uid">urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'viandas-mayores-v2')}</dc:identifier>
 <dc:title>Viandas Mayores · Plan de comidas para personas mayores</dc:title>
 <dc:creator>Viandas Mayores</dc:creator>
 <dc:language>es</dc:language>
 <dc:date>{date.today().isoformat()}</dc:date>
-<dc:description>8 semanas de menús, 66 recetas, listas de compras y guía de viandas para personas mayores.</dc:description>
-<meta property="dcterms:modified">2026-11-28T00:00:00Z</meta>
+<dc:description>8 semanas de menús, 66 recetas, listas de compras, carbohidratos y sodio por porción, y capítulos para diabetes, hipertensión, disfagia y alergias.</dc:description>
+<meta property="dcterms:modified">2026-12-01T00:00:00Z</meta>
 <meta name="cover" content="cover"/>
 </metadata>
 <manifest>

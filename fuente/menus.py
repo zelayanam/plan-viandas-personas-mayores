@@ -20,7 +20,7 @@ MENUS = {
             "invierno": {
                 "descripcion": "Platos de olla y horno, con legumbres y carnes magras. Rinde para varios dias.",
                 "dias": [
-                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_fruta_nueces",
+                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_yogur_avena",
                          almuerzo="pollo_horno_batata", merienda="mer_yogur_avena", cena="tortilla_acelga"),
                     dict(dia="Martes", desayuno="des_avena", colacion="col_yogur_avena",
                          almuerzo="guiso_lentejas", merienda="mer_tostadas_queso", cena="merluza_pure_calabaza"),
@@ -39,7 +39,7 @@ MENUS = {
             "otono": {
                 "descripcion": "Horno moderado y guisos livianos, con zapallo y manzana de la temporada.",
                 "dias": [
-                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_fruta_nueces",
+                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_yogur_avena",
                          almuerzo="pollo_horno_batata", merienda="mer_yogur_avena", cena="tortilla_acelga"),
                     dict(dia="Martes", desayuno="des_avena", colacion="col_yogur_avena",
                          almuerzo="guiso_lentejas", merienda="mer_tostadas_queso", cena="v_caprese"),
@@ -58,16 +58,16 @@ MENUS = {
             "primavera": {
                 "descripcion": "Arvejas, esparragos y hojas tiernas, con coccion al vapor o plancha.",
                 "dias": [
-                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_fruta_nueces",
+                    dict(dia="Lunes", desayuno="des_pan_queso", colacion="col_yogur_avena",
                          almuerzo="p_pollo_plancha", merienda="mer_yogur_avena", cena="p_arvejas_huevo"),
                     dict(dia="Martes", desayuno="des_avena", colacion="col_yogur_avena",
-                         almuerzo="p_esparragos_huevo", merienda="mer_palta", cena="sopa_verduras_huevo"),
-                    dict(dia="Miercoles", desayuno="des_yogur_fruta", colacion="col_pan_queso",
+                         almuerzo="p_esparragos_huevo", merienda="mer_yogur_avena", cena="sopa_verduras_huevo"),
+                    dict(dia="Miercoles", desayuno="des_yogur_fruta", colacion="col_yogur_avena",
                          almuerzo="v_ensalada_pollo_quinoa", merienda="mer_tostadas_queso", cena="p_sopa_arvejas"),
                     dict(dia="Jueves", desayuno="des_huevo_tomate", colacion="col_huevo_zanahoria",
                          almuerzo="p_tarta_zapallito_fria", merienda="mer_budin_banana", cena="v_ensalada_lentejas"),
                     dict(dia="Viernes", desayuno="des_licuado", colacion="col_citrico_almendras",
-                         almuerzo="v_ensalada_atun_garbanzos", merienda="mer_palta", cena="v_tortilla_zapallito_plancha"),
+                         almuerzo="v_ensalada_atun_garbanzos", merienda="mer_yogur_avena", cena="v_tortilla_zapallito_plancha"),
                     dict(dia="Sabado", desayuno="des_pan_queso", colacion="col_queso_pera",
                          almuerzo="merluza_papas_horno", merienda="mer_leche_vainillas", cena="v_gazpacho_huevo"),
                     dict(dia="Domingo", desayuno="des_avena", colacion="col_fruta_nueces",
@@ -77,10 +77,10 @@ MENUS = {
             "verano": {
                 "descripcion": "Ensaladas completas, platos frios y gazpacho. Nada de horno.",
                 "dias": [
-                    dict(dia="Lunes", desayuno="des_yogur_fruta", colacion="col_fruta_nueces",
+                    dict(dia="Lunes", desayuno="des_yogur_fruta", colacion="col_yogur_avena",
                          almuerzo="v_ensalada_pollo_quinoa", merienda="v_ensalada_frutas", cena="v_gazpacho_huevo"),
                     dict(dia="Martes", desayuno="des_licuado", colacion="col_yogur_avena",
-                         almuerzo="v_ensalada_atun_garbanzos", merienda="mer_palta", cena="v_caprese"),
+                         almuerzo="v_ensalada_atun_garbanzos", merienda="mer_yogur_avena", cena="v_caprese"),
                     dict(dia="Miercoles", desayuno="des_avena", colacion="col_pan_queso",
                          almuerzo="v_wrap_pollo", merienda="v_ensalada_frutas", cena="v_ensalada_lentejas"),
                     dict(dia="Jueves", desayuno="des_huevo_tomate", colacion="col_huevo_zanahoria",
@@ -142,8 +142,8 @@ MENUS = {
             "primavera": {
                 "descripcion": "Pescado, esparragos y ensaladas completas. Coccion al vapor y plancha.",
                 "dias": [
-                    dict(dia="Lunes", desayuno="des_yogur_fruta", colacion="col_fruta_nueces",
-                         almuerzo="p_esparragos_huevo", merienda="mer_palta", cena="p_arvejas_huevo"),
+                    dict(dia="Lunes", desayuno="des_yogur_fruta", colacion="col_yogur_avena",
+                         almuerzo="p_esparragos_huevo", merienda="mer_yogur_avena", cena="p_arvejas_huevo"),
                     dict(dia="Martes", desayuno="des_huevo_tomate", colacion="col_citrico_almendras",
                          almuerzo="v_ensalada_quinoa_verduras", merienda="mer_yogur_avena", cena="p_sopa_arvejas"),
                     dict(dia="Miercoles", desayuno="des_avena", colacion="col_pan_queso",
@@ -152,7 +152,7 @@ MENUS = {
                          almuerzo="v_wrap_pollo", merienda="mer_tostadas_queso", cena="p_tarta_zapallito_fria"),
                     dict(dia="Viernes", desayuno="des_pan_queso", colacion="col_yogur_avena",
                          almuerzo="merluza_mediterranea", merienda="mer_palta", cena="v_ensalada_papa_huevo"),
-                    dict(dia="Sabado", desayuno="des_yogur_fruta", colacion="col_huevo_zanahoria",
+                    dict(dia="Sabado", desayuno="des_yogur_fruta", colacion="col_yogur_avena",
                          almuerzo="v_ensalada_pollo_quinoa", merienda="mer_leche_vainillas", cena="v_gazpacho_huevo"),
                     dict(dia="Domingo", desayuno="des_avena", colacion="col_fruta_nueces",
                          almuerzo="pollo_relleno_quinoa", merienda="mer_budin_banana", cena="v_ensalada_lentejas"),
@@ -164,7 +164,7 @@ MENUS = {
                     dict(dia="Lunes", desayuno="des_yogur_fruta", colacion="col_fruta_nueces",
                          almuerzo="v_ensalada_atun_garbanzos", merienda="v_ensalada_frutas", cena="v_caprese"),
                     dict(dia="Martes", desayuno="des_licuado", colacion="col_yogur_avena",
-                         almuerzo="v_pollo_vapor", merienda="mer_palta", cena="v_gazpacho_huevo"),
+                         almuerzo="v_pollo_vapor", merienda="mer_yogur_avena", cena="v_gazpacho_huevo"),
                     dict(dia="Miercoles", desayuno="des_avena", colacion="col_pan_queso",
                          almuerzo="v_ensalada_pollo_quinoa", merienda="mer_yogur_avena", cena="v_ensalada_lentejas"),
                     dict(dia="Jueves", desayuno="des_huevo_tomate", colacion="col_citrico_almendras",
@@ -173,7 +173,7 @@ MENUS = {
                          almuerzo="v_wrap_pollo", merienda="mer_leche_vainillas", cena="v_sopa_melon"),
                     dict(dia="Sabado", desayuno="des_licuado", colacion="col_queso_pera",
                          almuerzo="v_ensalada_arroz_atun", merienda="v_ensalada_frutas", cena="v_sandwich_pollo"),
-                    dict(dia="Domingo", desayuno="des_avena", colacion="col_fruta_nueces",
+                    dict(dia="Domingo", desayuno="des_avena", colacion="col_yogur_avena",
                          almuerzo="v_salpicon_pollo", merienda="mer_yogur_avena", cena="v_ensalada_papa_huevo"),
                 ],
             },
@@ -228,6 +228,11 @@ NUTRICION = {
              fuentes="Agua, infusiones, sopas, frutas, verduras.",
              como="Ofrecer agua cada 2 horas, aunque no pida. En verano, mas. Evitar bebidas "
                    "azucaradas y limitar el alcohol."),
+        dict(nutriente="Carbohidratos", meta="45 - 55 % de la energia (190 - 230 g por dia)",
+             para="Aportar energia al cerebro y a los musculos, y sostener la glucemia.",
+             fuentes="Arroz, fideos, papa, batata, pan, avena, quinoa, legumbres, frutas.",
+             como="Preferir integrales y repartirlos en las 5 tomas. Si hay diabetes, contar "
+                   "las porciones con la tabla de intercambios de este libro."),
         dict(nutriente="Sodio (sal)", meta="Menos de 5 g de sal por dia",
              para="Controlar la presion arterial y cuidar el rinon y el corazon.",
              fuentes="Sal de mesa, embutidos, quesos duros, caldos, enlatados, pan.",
@@ -331,3 +336,132 @@ TIPS_VIANDA = [
     dict(titulo="Postre con fruta", texto="Terminar con fruta de estacion o un yogur: suma "
          "calcio, fibra y agua sin azucar agregada."),
 ]
+
+# ---------------------------------------------------------------------------
+# DIABETES
+# ---------------------------------------------------------------------------
+DIABETES = {
+    "titulo": "Diabetes: cómo usar este plan",
+    "intro": "Este plan no es un tratamiento para la diabetes: es una base de comida casera con "
+             "porciones controladas. Cada receta indica los carbohidratos por porcion para que "
+             "puedas contar las raciones con tu equipo de salud.",
+    "puntos": [
+        "Una porcion de carbohidratos equivale a 15 g. La mayoria de las personas necesitan "
+        "3 a 5 porciones por comida principal, segun la indicacion medica.",
+        "Reparte los carbohidratos en las 5 tomas: no los concentres en el almuerzo.",
+        "Prefiere integrales (arroz integral, pan integral, avena, quinoa) y legumbres: suben "
+        "la glucemia mas despacio.",
+        "Acompana siempre con proteina y verdura: la misma cantidad de carbohidratos sube menos "
+        "la glucemia si va con proteina y fibra.",
+        "Evita jugos y frutas en almibar. La fruta entera, con cascara, es mejor opcion.",
+        "No saltees comidas: el ayuno prolongado puede provocar bajones de glucemia.",
+        "Controla la glucemia antes y despues de probar un plato nuevo, sobre todo si cambias "
+        "las porciones.",
+    ],
+    "intercambios": [
+        ("1 porcion", "1/2 taza de arroz, fideos o quinoa cocidos", "15 g"),
+        ("1 porcion", "1 rodaja de pan integral", "15 g"),
+        ("1 porcion", "1 papa o batata chica (150 g)", "15 g"),
+        ("1 porcion", "1 fruta chica (manzana, naranja, pera)", "15 g"),
+        ("1 porcion", "1/2 taza de legumbres cocidas", "15 g"),
+        ("1 porcion", "1 taza de leche o yogur", "12 g"),
+        ("1 porcion", "3 cdas de avena cruda", "15 g"),
+    ],
+    "advertencia": "Si tienes diabetes, ajusta las porciones y la medicacion con tu medico o "
+                   "nutricionista. Este libro no reemplaza ese control.",
+}
+
+# ---------------------------------------------------------------------------
+# HIPERTENSION
+# ---------------------------------------------------------------------------
+HIPERTENSION = {
+    "titulo": "Hipertension: sabor con poca sal",
+    "intro": "La sal sube la presion arterial. El plan ya trae poca sal agregada, pero el sodio "
+             "tambien viene escondido en quesos, pan, caldos y enlatados. Cada receta indica el "
+             "sodio por porcion para que puedas elegir.",
+    "reglas": [
+        "Menos de 5 g de sal por dia (2.000 mg de sodio). Una cucharadita de sal ya tiene 5 g.",
+        "No agregues sal en la mesa: prueba primero y condimenta con limon, ajo, perejil, "
+        "oregano, comino, pimenton o vinagre.",
+        "Lee las etiquetas: busca 'sodio' y compara productos. Menos de 120 mg por 100 g es bajo.",
+        "Enjuaga los enlatados (atun, garbanzos, aceitunas) antes de usarlos: baja hasta 40% el sodio.",
+        "Evita caldos en cubo, embutidos, quesos duros y snacks: concentran mucho sodio.",
+        "Cocina con hierbas y especias: el sabor no depende solo de la sal.",
+        "Si tomas medicacion para la presion, no la suspendas ni la cambies por este plan.",
+    ],
+    "sustituciones": [
+        ("Sal de mesa", "Limon, vinagre, ajo y perejil"),
+        ("Caldo en cubo", "Caldo de verduras casero sin sal"),
+        ("Queso port salut", "Queso fresco o ricota"),
+        ("Atun en salmuera", "Atun al natural, enjuagado"),
+        ("Sal en el agua de coccion", "Cocinar en agua con laurel y cebolla"),
+        ("Snacks salados", "Frutos secos sin sal o zanahoria en bastones"),
+    ],
+    "advertencia": "Si tienes hipertension o enfermedad renal, consulta las metas de sodio con "
+                   "tu medico. Este plan es una guia y no reemplaza el tratamiento.",
+}
+
+# ---------------------------------------------------------------------------
+# TEXTURAS Y DISFAGIA
+# ---------------------------------------------------------------------------
+TEXTURAS = {
+    "titulo": "Texturas seguras y disfagia",
+    "intro": "Masticar y tragar cambian con la edad. Si hay tos al comer, sensacion de que la "
+             "comida se queda en la garganta o perdida de peso, conviene una evaluacion profesional. "
+             "Estos son los niveles de textura que usa el plan.",
+    "niveles": [
+        ("Normal", "Todos los alimentos, cortados en trozos chicos.", "Cualquier receta del libro."),
+        ("Blanda", "Alimentos tiernos, humedos, que se aplastan con el tenedor.",
+         "Sopas, purees, guisos, huevo, pescado al vapor, fruta madura."),
+        ("Picada", "Trozos de 5 mm, sin piel, huesos ni semillas.",
+         "Carnes picadas, verduras ralladas, arroz bien cocido."),
+        ("Pure", "Sin grumos, textura homogenea y espesa (como miel o yogurt espeso).",
+         "Pure de papa, sopas licuadas, compota, mousse de fruta."),
+    ],
+    "senales": [
+        "Tos o carraspera al comer o beber.",
+        "Voz humeda despues de tragar.",
+        "Sensacion de comida atascada en la garganta.",
+        "Comer muy lento, cansarse o evitar ciertos alimentos.",
+        "Perdida de peso o deshidratacion sin causa clara.",
+    ],
+    "adaptaciones": [
+        "Humedecer con salsa, caldo o leche los platos que quedan secos.",
+        "Cortar la carne en tiras finas contra la fibra y eliminar huesos y cartilagos.",
+        "Evitar frutos secos enteros, uvas enteras y pan fresco si hay riesgo de atragantamiento.",
+        "No mezclar liquidos y solidos en la misma cucharada si hay disfagia.",
+        "Ofrecer cucharadas pequenas y esperar a que trague antes de la siguiente.",
+        "Mantener la cabeza erguida y no acostar inmediatamente despues de comer.",
+    ],
+    "advertencia": "La disfagia puede tener causas serias. Consulta con el medico y con un "
+                   "fonoaudiologo antes de cambiar la textura de la dieta.",
+}
+
+# ---------------------------------------------------------------------------
+# ALERGIAS E INTOLERANCIAS
+# ---------------------------------------------------------------------------
+ALERGIAS = {
+    "titulo": "Alergias e intolerancias",
+    "intro": "El plan usa lacteos, trigo, huevo y pescado. Si hay alergia o intolerancia, "
+             "estas son las sustituciones para no perder proteina ni calcio.",
+    "lactosa": [
+        "Leche sin lactosa o bebida de soja fortificada en calcio (120 mg por 100 ml).",
+        "Yogur sin lactosa o yogur de coco fortificado.",
+        "Quesos curados y ricota tienen menos lactosa que la leche.",
+        "Si se quita el lacteo, sumar calcio con almendras, chia, sesamo y hojas verdes.",
+    ],
+    "gluten": [
+        "Pan y fideos sin gluten (maiz, arroz, quinoa, trigo sarraceno).",
+        "Revisar etiquetas: 'sin TACC' o 'gluten free'.",
+        "Cuidado con la contaminacion cruzada en la tostadora y la tabla.",
+        "La quinoa, el arroz y la papa son naturalmente sin gluten.",
+    ],
+    "otras": [
+        ("Huevo", "Reemplazar por legumbres, pollo o pescado en la misma comida."),
+        ("Pescado", "Usar pollo, carne magra o legumbres; sumar omega 3 con nueces y chia."),
+        ("Frutos secos", "Sustituir por semillas de girasol o calabaza, sin sal."),
+        ("Soja", "Usar bebidas de arroz o avena fortificadas en calcio."),
+    ],
+    "advertencia": "Ante una alergia diagnosticada, sigue las indicaciones de tu alergista. "
+                   "Este libro no reemplaza esa consulta.",
+}

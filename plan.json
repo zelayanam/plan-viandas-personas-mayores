@@ -10,12 +10,24 @@
   "proteina_objetivo": "75 - 95 g/día (1,0 a 1,2 g por kg de peso)",
   "calcio_objetivo": "1.000 - 1.200 mg/día",
   "fibra_objetivo": "25 - 30 g/día",
-  "agua_objetivo": "6 a 8 vasos (1,5 a 2 litros) por día, aunque no tenga sed"
+  "agua_objetivo": "6 a 8 vasos (1,5 a 2 litros) por día, aunque no tenga sed",
+  "carbohidratos_objetivo": "45 - 55 % de la energía diaria (aproximadamente 190 - 230 g)",
+  "sodio_objetivo": "Menos de 2.000 mg de sodio por día (equivalente a 5 g de sal)",
+  "autor": "Equipo editorial de Viandas Mayores",
+  "revision": "Contenido elaborado con criterios de las Guias Alimentarias para la Poblacion Argentina (GAPA) y recomendaciones de la OMS para adultos mayores. Pendiente de revision final por nutricionista matriculado.",
+  "fuentes": [
+   "Guias Alimentarias para la Poblacion Argentina (GAPA), Ministerio de Salud de la Nacion.",
+   "Organizacion Mundial de la Salud: envejecimiento saludable y nutricion en el adulto mayor.",
+   "Sociedad Argentina de Nutricion: recomendaciones de proteína y calcio en mayores de 65.",
+   "Tablas de composicion quimica de alimentos (ARGENFOODS y USDA FoodData Central)."
+  ],
+  "aviso": "Este plan es una guía educativa y no reemplaza la consulta médica ni la indicacion de un nutricionista. Si hay diabetes, enfermedad renal, hipertensión o dificultades para tragar, consulta con el equipo de salud."
  },
  "estaciones": {
   "primavera": {
    "nombre": "Primavera",
    "meses": "21 de septiembre al 20 de diciembre",
+   "meses_norte": "21 de marzo al 20 de junio",
    "emoji": "🌱",
    "frutas": [
     "frutilla",
@@ -62,6 +74,7 @@
   "verano": {
    "nombre": "Verano",
    "meses": "21 de diciembre al 20 de marzo",
+   "meses_norte": "21 de junio al 20 de septiembre",
    "emoji": "☀️",
    "frutas": [
     "durazno",
@@ -106,6 +119,7 @@
   "otono": {
    "nombre": "Otoño",
    "meses": "21 de marzo al 20 de junio",
+   "meses_norte": "21 de septiembre al 20 de diciembre",
    "emoji": "🍂",
    "frutas": [
     "manzana",
@@ -152,6 +166,7 @@
   "invierno": {
    "nombre": "Invierno",
    "meses": "21 de junio al 20 de septiembre",
+   "meses_norte": "21 de diciembre al 20 de marzo",
    "emoji": "❄️",
    "frutas": [
     "naranja",
@@ -288,7 +303,7 @@
       {
        "dia": "Lunes",
        "desayuno": "des_pan_queso",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "pollo_horno_batata",
        "merienda": "mer_yogur_avena",
        "cena": "tortilla_acelga"
@@ -349,7 +364,7 @@
       {
        "dia": "Lunes",
        "desayuno": "des_pan_queso",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "pollo_horno_batata",
        "merienda": "mer_yogur_avena",
        "cena": "tortilla_acelga"
@@ -410,7 +425,7 @@
       {
        "dia": "Lunes",
        "desayuno": "des_pan_queso",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "p_pollo_plancha",
        "merienda": "mer_yogur_avena",
        "cena": "p_arvejas_huevo"
@@ -420,13 +435,13 @@
        "desayuno": "des_avena",
        "colacion": "col_yogur_avena",
        "almuerzo": "p_esparragos_huevo",
-       "merienda": "mer_palta",
+       "merienda": "mer_yogur_avena",
        "cena": "sopa_verduras_huevo"
       },
       {
        "dia": "Miércoles",
        "desayuno": "des_yogur_fruta",
-       "colacion": "col_pan_queso",
+       "colacion": "col_yogur_avena",
        "almuerzo": "v_ensalada_pollo_quinoa",
        "merienda": "mer_tostadas_queso",
        "cena": "p_sopa_arvejas"
@@ -444,7 +459,7 @@
        "desayuno": "des_licuado",
        "colacion": "col_citrico_almendras",
        "almuerzo": "v_ensalada_atun_garbanzos",
-       "merienda": "mer_palta",
+       "merienda": "mer_yogur_avena",
        "cena": "v_tortilla_zapallito_plancha"
       },
       {
@@ -471,7 +486,7 @@
       {
        "dia": "Lunes",
        "desayuno": "des_yogur_fruta",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "v_ensalada_pollo_quinoa",
        "merienda": "v_ensalada_frutas",
        "cena": "v_gazpacho_huevo"
@@ -481,7 +496,7 @@
        "desayuno": "des_licuado",
        "colacion": "col_yogur_avena",
        "almuerzo": "v_ensalada_atun_garbanzos",
-       "merienda": "mer_palta",
+       "merienda": "mer_yogur_avena",
        "cena": "v_caprese"
       },
       {
@@ -661,9 +676,9 @@
       {
        "dia": "Lunes",
        "desayuno": "des_yogur_fruta",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "p_esparragos_huevo",
-       "merienda": "mer_palta",
+       "merienda": "mer_yogur_avena",
        "cena": "p_arvejas_huevo"
       },
       {
@@ -701,7 +716,7 @@
       {
        "dia": "Sábado",
        "desayuno": "des_yogur_fruta",
-       "colacion": "col_huevo_zanahoria",
+       "colacion": "col_yogur_avena",
        "almuerzo": "v_ensalada_pollo_quinoa",
        "merienda": "mer_leche_vainillas",
        "cena": "v_gazpacho_huevo"
@@ -732,7 +747,7 @@
        "desayuno": "des_licuado",
        "colacion": "col_yogur_avena",
        "almuerzo": "v_pollo_vapor",
-       "merienda": "mer_palta",
+       "merienda": "mer_yogur_avena",
        "cena": "v_gazpacho_huevo"
       },
       {
@@ -770,7 +785,7 @@
       {
        "dia": "Domingo",
        "desayuno": "des_avena",
-       "colacion": "col_fruta_nueces",
+       "colacion": "col_yogur_avena",
        "almuerzo": "v_salpicon_pollo",
        "merienda": "mer_yogur_avena",
        "cena": "v_ensalada_papa_huevo"
@@ -798,35 +813,45 @@
      "q": 50,
      "t": "2 rodajas finas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "queso untable",
      "q": 30,
      "t": "1 cda colmada",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "leche entera",
      "q": 200,
      "t": "1 vaso (200 ml)",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "banana",
      "q": 100,
      "t": "1 banana chica",
      "est": "fruta2",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "infusion",
      "q": 200,
      "t": "1 taza de té o café suave",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 7.1,
+     "taza": null
     }
    ],
    "pasos": [
@@ -844,7 +869,9 @@
     "prot": 14.0,
     "calcio": 295,
     "fibra": 6.0,
-    "hierro": 1.7
+    "hierro": 1.7,
+    "carb": 56.3,
+    "sodio": 464
    }
   },
   {
@@ -865,35 +892,45 @@
      "q": 45,
      "t": "4 cdas soperas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/2"
     },
     {
      "n": "leche entera",
      "q": 250,
      "t": "1 taza",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 8.8,
+     "taza": "1"
     },
     {
      "n": "pera",
      "q": 120,
      "t": "1 pera chica rallada",
      "est": "fruta2",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 4.2,
+     "taza": "2/3"
     },
     {
      "n": "nueces",
      "q": 10,
      "t": "2 nueces picadas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "canela",
      "q": 1,
      "t": "1 pizca",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -911,7 +948,9 @@
     "prot": 16.1,
     "calcio": 355,
     "fibra": 9.3,
-    "hierro": 2.5
+    "hierro": 2.5,
+    "carb": 61.9,
+    "sodio": 112
    }
   },
   {
@@ -932,35 +971,45 @@
      "q": 200,
      "t": "1 pote (200 g)",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "manzana",
      "q": 120,
      "t": "1 manzana chica",
      "est": "fruta",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 4.2,
+     "taza": "1"
     },
     {
      "n": "avena",
      "q": 20,
      "t": "2 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.7,
+     "taza": "1/4"
     },
     {
      "n": "chía",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "miel",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     }
    ],
    "pasos": [
@@ -978,7 +1027,9 @@
     "prot": 10.8,
     "calcio": 290,
     "fibra": 6.1,
-    "hierro": 1.4
+    "hierro": 1.4,
+    "carb": 45.6,
+    "sodio": 95
    }
   },
   {
@@ -999,35 +1050,45 @@
      "q": 60,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 80,
      "t": "1 tomate chico en rodajas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "leche entera",
      "q": 200,
      "t": "1 vaso (200 ml) + 2 cdas para el revuelto",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1045,7 +1106,9 @@
     "prot": 25.3,
     "calcio": 328,
     "fibra": 4.4,
-    "hierro": 3.6
+    "hierro": 3.6,
+    "carb": 40.4,
+    "sodio": 502
    }
   },
   {
@@ -1066,28 +1129,36 @@
      "q": 250,
      "t": "1 taza",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 8.8,
+     "taza": "1"
     },
     {
      "n": "banana",
      "q": 100,
      "t": "1 banana chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "avena",
      "q": 25,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.9,
+     "taza": "1/4"
     },
     {
      "n": "canela",
      "q": 1,
      "t": "1 pizca",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1104,7 +1175,9 @@
     "prot": 12.6,
     "calcio": 329,
     "fibra": 6.0,
-    "hierro": 1.5
+    "hierro": 1.5,
+    "carb": 52.3,
+    "sodio": 112
    }
   },
   {
@@ -1124,14 +1197,18 @@
      "q": 150,
      "t": "1 fruta mediana",
      "est": "fruta",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1 1/4"
     },
     {
      "n": "nueces",
      "q": 15,
      "t": "3 nueces",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1148,7 +1225,9 @@
     "prot": 2.7,
     "calcio": 24,
     "fibra": 4.0,
-    "hierro": 0.6
+    "hierro": 0.6,
+    "carb": 23.1,
+    "sodio": 2
    }
   },
   {
@@ -1168,28 +1247,36 @@
      "q": 200,
      "t": "1 pote",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "avena",
      "q": 15,
      "t": "1 y 1/2 cda",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": "1/4"
     },
     {
      "n": "chía",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "frutilla",
      "q": 80,
      "t": "5 frutillas",
      "est": "fruta",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     }
    ],
    "pasos": [
@@ -1206,7 +1293,9 @@
     "prot": 11.4,
     "calcio": 312,
     "fibra": 4.8,
-    "hierro": 1.4
+    "hierro": 1.4,
+    "carb": 30.2,
+    "sodio": 102
    }
   },
   {
@@ -1226,28 +1315,36 @@
      "q": 30,
      "t": "1 rodaja",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 40,
      "t": "1 feta fina",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 80,
      "t": "1 tomate chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "aceite de oliva",
      "q": 3,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1265,7 +1362,9 @@
     "prot": 10.2,
     "calcio": 180,
     "fibra": 2.6,
-    "hierro": 1.1
+    "hierro": 1.1,
+    "carb": 17.4,
+    "sodio": 279
    }
   },
   {
@@ -1286,28 +1385,36 @@
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "zanahoria",
      "q": 100,
      "t": "1 zanahoria chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "aceite de oliva",
      "q": 3,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 5,
      "t": "unas gotas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1325,7 +1432,9 @@
     "prot": 7.3,
     "calcio": 62,
     "fibra": 3.1,
-    "hierro": 1.2
+    "hierro": 1.2,
+    "carb": 10.8,
+    "sodio": 139
    }
   },
   {
@@ -1346,14 +1455,18 @@
      "q": 150,
      "t": "1 naranja",
      "est": "citrico",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "3/4"
     },
     {
      "n": "almendras",
      "q": 15,
      "t": "8 almendras",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1370,7 +1483,9 @@
     "prot": 4.5,
     "calcio": 100,
     "fibra": 5.0,
-    "hierro": 0.7
+    "hierro": 0.7,
+    "carb": 21.3,
+    "sodio": 0
    }
   },
   {
@@ -1390,14 +1505,18 @@
      "q": 50,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "pera",
      "q": 120,
      "t": "1 pera chica",
      "est": "fruta2",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 4.2,
+     "taza": "2/3"
     }
    ],
    "pasos": [
@@ -1414,7 +1533,9 @@
     "prot": 9.0,
     "calcio": 211,
     "fibra": 3.6,
-    "hierro": 0.4
+    "hierro": 0.4,
+    "carb": 19.0,
+    "sodio": 176
    }
   },
   {
@@ -1434,21 +1555,27 @@
      "q": 200,
      "t": "1 pote",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "avena",
      "q": 20,
      "t": "2 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.7,
+     "taza": "1/4"
     },
     {
      "n": "manzana",
      "q": 100,
      "t": "1 manzana chica",
      "est": "fruta",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     }
    ],
    "pasos": [
@@ -1465,7 +1592,9 @@
     "prot": 9.9,
     "calcio": 257,
     "fibra": 4.0,
-    "hierro": 1.0
+    "hierro": 1.0,
+    "carb": 36.6,
+    "sodio": 93
    }
   },
   {
@@ -1485,21 +1614,27 @@
      "q": 50,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "queso untable",
      "q": 30,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "mermelada",
      "q": 15,
      "t": "1 cda",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1516,7 +1651,9 @@
     "prot": 6.4,
     "calcio": 53,
     "fibra": 3.1,
-    "hierro": 1.3
+    "hierro": 1.3,
+    "carb": 33.5,
+    "sodio": 380
    }
   },
   {
@@ -1536,28 +1673,36 @@
      "q": 50,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "palta",
      "q": 40,
      "t": "1/4 de palta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 60,
      "t": "1/2 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "limón",
      "q": 5,
      "t": "unas gotas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1574,7 +1719,9 @@
     "prot": 5.9,
     "calcio": 32,
     "fibra": 6.5,
-    "hierro": 1.7
+    "hierro": 1.7,
+    "carb": 28.9,
+    "sodio": 231
    }
   },
   {
@@ -1596,42 +1743,54 @@
      "q": 100,
      "t": "1 banana madura",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "avena",
      "q": 40,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.4,
+     "taza": "1/2"
     },
     {
      "n": "leche entera",
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "nueces",
      "q": 10,
      "t": "2 nueces picadas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "canela",
      "q": 1,
      "t": "1 pizca",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1649,7 +1808,9 @@
     "prot": 7.9,
     "calcio": 67,
     "fibra": 4.1,
-    "hierro": 1.6
+    "hierro": 1.6,
+    "carb": 27.2,
+    "sodio": 47
    }
   },
   {
@@ -1669,21 +1830,27 @@
      "q": 200,
      "t": "1 vaso",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "vainillas",
      "q": 25,
      "t": "3 vainillas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.9,
+     "taza": "1/2"
     },
     {
      "n": "banana",
      "q": 80,
      "t": "1/2 banana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     }
    ],
    "pasos": [
@@ -1700,7 +1867,9 @@
     "prot": 9.2,
     "calcio": 252,
     "fibra": 2.6,
-    "hierro": 0.8
+    "hierro": 0.8,
+    "carb": 46.8,
+    "sodio": 164
    }
   },
   {
@@ -1721,63 +1890,90 @@
      "q": 130,
      "t": "1 filete chico (130 g)",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.6,
+     "taza": null
     },
     {
      "n": "batata",
      "q": 150,
-     "t": "1 batata chica",
+     "t": "150 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "2/3"
     },
     {
      "n": "zapallo",
      "q": 150,
-     "t": "1 trozo",
+     "t": "150 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "2/3"
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "hojas verdes",
      "q": 60,
-     "t": "1 plato chico de hojas",
+     "t": "60 g",
      "est": "hojas",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 60,
      "t": "1/2 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "orégano",
      "q": 1,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1798,7 +1994,9 @@
     "prot": 35.3,
     "calcio": 148,
     "fibra": 10.6,
-    "hierro": 4.6
+    "hierro": 4.6,
+    "carb": 48.2,
+    "sodio": 403
    }
   },
   {
@@ -1819,42 +2017,63 @@
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "acelga",
      "q": 200,
      "t": "1 atado chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 150,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1874,7 +2093,9 @@
     "prot": 22.0,
     "calcio": 293,
     "fibra": 7.6,
-    "hierro": 6.7
+    "hierro": 6.7,
+    "carb": 36.5,
+    "sodio": 896
    }
   },
   {
@@ -1896,63 +2117,90 @@
      "q": 60,
      "t": "1/2 taza",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "carne vacuna magra",
      "q": 80,
-     "t": "1 trozo pequeño en cubos",
+     "t": "80 g en cubos",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "zapallo",
      "q": 150,
-     "t": "1 trozo en cubos",
+     "t": "150 g en cubos",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "2/3"
     },
     {
      "n": "zanahoria",
      "q": 80,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "morrón",
      "q": 40,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 80,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "caldo de verduras",
      "q": 200,
      "t": "1 taza",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 7.1,
+     "taza": "3/4"
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -1972,7 +2220,9 @@
     "prot": 36.6,
     "calcio": 130,
     "fibra": 14.4,
-    "hierro": 8.6
+    "hierro": 8.6,
+    "carb": 64.9,
+    "sodio": 415
    }
   },
   {
@@ -1993,49 +2243,72 @@
      "q": 150,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "calabaza",
      "q": 250,
-     "t": "1 trozo",
+     "t": "250 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 8.8,
+     "taza": "1"
     },
     {
      "n": "papa",
      "q": 100,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "brócoli",
      "q": 100,
      "t": "1/2 planta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "leche descremada",
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "ajo",
      "q": 3,
      "t": "1 diente",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2055,7 +2328,9 @@
     "prot": 36.2,
     "calcio": 214,
     "fibra": 10.1,
-    "hierro": 4.2
+    "hierro": 4.2,
+    "carb": 43.7,
+    "sodio": 383
    }
   },
   {
@@ -2076,63 +2351,90 @@
      "q": 120,
      "t": "1 taza pequeña",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.2,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 25,
      "t": "1/2 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.9,
+     "taza": null
     },
     {
      "n": "pan rallado",
      "q": 15,
      "t": "1 cda",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": null
     },
     {
      "n": "arroz integral",
      "q": 40,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 150,
      "t": "2 tomates",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "3/4"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "zanahoria",
      "q": 50,
      "t": "1/2 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/3"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2152,7 +2454,9 @@
     "prot": 36.4,
     "calcio": 193,
     "fibra": 5.5,
-    "hierro": 5.1
+    "hierro": 5.1,
+    "carb": 56.4,
+    "sodio": 584
    }
   },
   {
@@ -2173,63 +2477,90 @@
      "q": 120,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 4.2,
+     "taza": "3/4"
     },
     {
      "n": "zanahoria",
      "q": 80,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "zapallito",
      "q": 100,
      "t": "1 zapallito",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "puerro",
      "q": 60,
      "t": "1 puerro",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "2/3"
     },
     {
      "n": "fideos secos",
      "q": 30,
      "t": "1/2 taza",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "caldo de verduras",
      "q": 300,
      "t": "1 y 1/2 tazas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 10.6,
+     "taza": "1 1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2250,7 +2581,9 @@
     "prot": 19.1,
     "calcio": 251,
     "fibra": 7.6,
-    "hierro": 4.6
+    "hierro": 4.6,
+    "carb": 66.0,
+    "sodio": 619
    }
   },
   {
@@ -2271,56 +2604,81 @@
      "q": 130,
      "t": "1 filete finito",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.6,
+     "taza": null
     },
     {
      "n": "pan rallado",
      "q": 25,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.9,
+     "taza": "1/4"
     },
     {
      "n": "huevo",
      "q": 25,
      "t": "1/2 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.9,
+     "taza": null
     },
     {
      "n": "remolacha",
      "q": 100,
      "t": "1 remolacha",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "zanahoria",
      "q": 80,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "papa",
      "q": 120,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 4.2,
+     "taza": "3/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2340,7 +2698,9 @@
     "prot": 39.7,
     "calcio": 100,
     "fibra": 8.9,
-    "hierro": 3.7
+    "hierro": 3.7,
+    "carb": 57.5,
+    "sodio": 635
    }
   },
   {
@@ -2360,42 +2720,63 @@
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "zapallito",
      "q": 200,
      "t": "2 zapallitos",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "queso fresco",
      "q": 40,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 50,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2415,7 +2796,9 @@
     "prot": 26.7,
     "calcio": 277,
     "fibra": 5.8,
-    "hierro": 4.1
+    "hierro": 4.1,
+    "carb": 33.8,
+    "sodio": 723
    }
   },
   {
@@ -2436,49 +2819,72 @@
      "q": 50,
      "t": "1/2 tapa",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "acelga",
      "q": 200,
      "t": "1 atado chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "ricota",
      "q": 100,
      "t": "1/2 taza",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "queso rallado",
      "q": 15,
      "t": "1 y 1/2 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.5,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2498,7 +2904,9 @@
     "prot": 29.1,
     "calcio": 519,
     "fibra": 5.8,
-    "hierro": 5.8
+    "hierro": 5.8,
+    "carb": 37.1,
+    "sodio": 1248
    }
   },
   {
@@ -2519,42 +2927,63 @@
      "q": 110,
      "t": "1 filete en tiras",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 3.9,
+     "taza": null
     },
     {
      "n": "arroz integral",
      "q": 45,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/4"
     },
     {
      "n": "verduras de estación",
      "q": 200,
      "t": "2 tazas de verduras en tiras",
      "est": "verdura_salteado",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "ajo",
      "q": 3,
      "t": "1 diente",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2574,7 +3003,9 @@
     "prot": 32.0,
     "calcio": 87,
     "fibra": 6.7,
-    "hierro": 3.4
+    "hierro": 3.4,
+    "carb": 48.5,
+    "sodio": 315
    }
   },
   {
@@ -2595,49 +3026,72 @@
      "q": 150,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 200,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "1 1/4"
     },
     {
      "n": "zanahoria",
      "q": 100,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "perejil",
      "q": 5,
      "t": "1 cda picado",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2657,7 +3111,9 @@
     "prot": 32.6,
     "calcio": 113,
     "fibra": 8.2,
-    "hierro": 3.0
+    "hierro": 3.0,
+    "carb": 48.8,
+    "sodio": 406
    }
   },
   {
@@ -2678,49 +3134,72 @@
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "calabaza",
      "q": 150,
-     "t": "1 trozo",
+     "t": "150 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "2/3"
     },
     {
      "n": "zanahoria",
      "q": 80,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "puerro",
      "q": 50,
      "t": "1 puerro",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/2"
     },
     {
      "n": "morrón",
      "q": 40,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 30,
      "t": "1 rodaja",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.1,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2740,7 +3219,9 @@
     "prot": 18.6,
     "calcio": 129,
     "fibra": 14.5,
-    "hierro": 7.2
+    "hierro": 7.2,
+    "carb": 70.7,
+    "sodio": 402
    }
   },
   {
@@ -2761,49 +3242,72 @@
      "q": 130,
      "t": "1 bistec finito",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.6,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 200,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "1 1/4"
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "arvejas",
      "q": 60,
      "t": "1/2 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/3"
     },
     {
      "n": "zanahoria",
      "q": 50,
      "t": "1/2 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/3"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2823,7 +3327,9 @@
     "prot": 41.4,
     "calcio": 102,
     "fibra": 8.8,
-    "hierro": 6.9
+    "hierro": 6.9,
+    "carb": 48.6,
+    "sodio": 398
    }
   },
   {
@@ -2844,49 +3350,72 @@
      "q": 250,
      "t": "2 zapallitos",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 8.8,
+     "taza": "2"
     },
     {
      "n": "carne picada magra",
      "q": 80,
      "t": "1/2 taza",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "ricota",
      "q": 50,
      "t": "1/4 taza",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 25,
      "t": "1/2 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.9,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 100,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "1/2"
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -2904,7 +3433,9 @@
     "prot": 31.0,
     "calcio": 284,
     "fibra": 3.5,
-    "hierro": 3.9
+    "hierro": 3.9,
+    "carb": 13.5,
+    "sodio": 492
    }
   },
   {
@@ -2925,70 +3456,99 @@
      "q": 150,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 150,
      "t": "2 tomates",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "3/4"
     },
     {
      "n": "morrón",
      "q": 60,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/3"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "aceitunas",
      "q": 20,
      "t": "5 aceitunas descarozadas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.7,
+     "taza": null
     },
     {
      "n": "arroz integral",
      "q": 45,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/4"
     },
     {
      "n": "brócoli",
      "q": 100,
      "t": "1/2 planta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "ajo",
      "q": 3,
      "t": "1 diente",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "orégano",
      "q": 1,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3009,7 +3569,9 @@
     "prot": 36.0,
     "calcio": 153,
     "fibra": 8.9,
-    "hierro": 4.0
+    "hierro": 4.0,
+    "carb": 57.2,
+    "sodio": 668
    }
   },
   {
@@ -3030,42 +3592,63 @@
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "espinaca",
      "q": 150,
      "t": "1 atado chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "queso fresco",
      "q": 40,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 40,
      "t": "2 rodajas finas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3086,7 +3669,9 @@
     "prot": 27.7,
     "calcio": 387,
     "fibra": 6.0,
-    "hierro": 7.0
+    "hierro": 7.0,
+    "carb": 27.6,
+    "sodio": 780
    }
   },
   {
@@ -3107,49 +3692,72 @@
      "q": 140,
      "t": "1 muslo deshuesado",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.9,
+     "taza": null
     },
     {
      "n": "curry",
      "q": 3,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "batata",
      "q": 150,
-     "t": "1 batata chica",
+     "t": "150 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "2/3"
     },
     {
      "n": "arroz blanco",
      "q": 35,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.2,
+     "taza": "1/4"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "leche descremada",
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3169,7 +3777,9 @@
     "prot": 34.0,
     "calcio": 151,
     "fibra": 6.6,
-    "hierro": 3.0
+    "hierro": 3.0,
+    "carb": 65.8,
+    "sodio": 420
    }
   },
   {
@@ -3188,51 +3798,74 @@
     {
      "n": "zapallo",
      "q": 300,
-     "t": "1 trozo grande",
+     "t": "300 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 10.6,
+     "taza": "1 1/4"
     },
     {
      "n": "puerro",
      "q": 60,
      "t": "1 puerro",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "2/3"
     },
     {
      "n": "papa",
      "q": 100,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "leche entera",
      "q": 100,
      "t": "1/2 vaso",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": "1/3"
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 40,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3252,7 +3885,9 @@
     "prot": 15.3,
     "calcio": 353,
     "fibra": 11.6,
-    "hierro": 5.6
+    "hierro": 5.6,
+    "carb": 67.9,
+    "sodio": 560
    }
   },
   {
@@ -3274,56 +3909,81 @@
      "q": 60,
      "t": "1/2 taza (rinde 150 g cocidos)",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "atún al natural",
      "q": 100,
      "t": "1 lata chica escurrida",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 100,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "1/2"
     },
     {
      "n": "lechuga",
      "q": 60,
      "t": "2 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1 1/4"
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/4 de cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 10,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3343,7 +4003,9 @@
     "prot": 44.5,
     "calcio": 142,
     "fibra": 9.7,
-    "hierro": 6.6
+    "hierro": 6.6,
+    "carb": 46.2,
+    "sodio": 558
    }
   },
   {
@@ -3364,56 +4026,81 @@
      "q": 150,
      "t": "1 zapallito",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1 1/4"
     },
     {
      "n": "zanahoria",
      "q": 100,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "huevo",
      "q": 75,
      "t": "1 y 1/2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.6,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 50,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "harina integral",
      "q": 30,
      "t": "3 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "leche entera",
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "hojas verdes",
      "q": 60,
-     "t": "1 plato chico",
+     "t": "60 g",
      "est": "hojas",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3433,7 +4120,9 @@
     "prot": 27.3,
     "calcio": 396,
     "fibra": 8.7,
-    "hierro": 4.4
+    "hierro": 4.4,
+    "carb": 42.0,
+    "sodio": 614
    }
   },
   {
@@ -3454,35 +4143,54 @@
      "q": 120,
      "t": "1 bistec en tiras",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.2,
+     "taza": null
     },
     {
      "n": "fideos integrales",
      "q": 60,
      "t": "1 taza cocida",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.1,
+     "taza": "1/2"
     },
     {
      "n": "verduras de estación",
      "q": 200,
      "t": "2 tazas en tiras",
      "est": "verdura_salteado",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "ajo",
      "q": 3,
      "t": "1 diente",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3502,7 +4210,9 @@
     "prot": 36.8,
     "calcio": 98,
     "fibra": 8.7,
-    "hierro": 6.2
+    "hierro": 6.2,
+    "carb": 56.2,
+    "sodio": 317
    }
   },
   {
@@ -3523,42 +4233,63 @@
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 200,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "1 1/4"
     },
     {
      "n": "cebolla",
      "q": 60,
      "t": "1 cebolla chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/3"
     },
     {
      "n": "queso fresco",
      "q": 30,
      "t": "1 feta chica",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "hojas verdes",
      "q": 60,
-     "t": "1 plato chico",
+     "t": "60 g",
      "est": "hojas2",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3578,7 +4309,9 @@
     "prot": 23.4,
     "calcio": 241,
     "fibra": 6.4,
-    "hierro": 4.5
+    "hierro": 4.5,
+    "carb": 42.5,
+    "sodio": 489
    }
   },
   {
@@ -3599,49 +4332,72 @@
      "q": 150,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 150,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "espinaca",
      "q": 150,
      "t": "1 atado chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "leche descremada",
      "q": 80,
      "t": "1/2 vaso",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.8,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "queso rallado",
      "q": 10,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "ajo",
      "q": 3,
      "t": "1 diente",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3660,7 +4416,9 @@
     "prot": 39.8,
     "calcio": 419,
     "fibra": 6.1,
-    "hierro": 6.0
+    "hierro": 6.0,
+    "carb": 36.1,
+    "sodio": 602
    }
   },
   {
@@ -3681,35 +4439,54 @@
      "q": 110,
      "t": "1 filete en tiras",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 3.9,
+     "taza": null
     },
     {
      "n": "arroz integral",
      "q": 45,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/4"
     },
     {
      "n": "verduras de estación",
      "q": 200,
      "t": "2 tazas en tiras",
      "est": "verdura_salteado",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 25,
      "t": "1/2 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.9,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3729,7 +4506,9 @@
     "prot": 34.9,
     "calcio": 93,
     "fibra": 6.3,
-    "hierro": 3.7
+    "hierro": 3.7,
+    "carb": 46.8,
+    "sodio": 350
    }
   },
   {
@@ -3750,49 +4529,72 @@
      "q": 55,
      "t": "1/2 taza",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.9,
+     "taza": "1/4"
     },
     {
      "n": "carne vacuna magra",
      "q": 80,
-     "t": "1 trozo en cubos",
+     "t": "80 g en cubos",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "calabaza",
      "q": 200,
-     "t": "1 trozo",
+     "t": "200 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "3/4"
     },
     {
      "n": "zanahoria",
      "q": 80,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "cebolla",
      "q": 40,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 80,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3812,7 +4614,9 @@
     "prot": 31.7,
     "calcio": 151,
     "fibra": 14.6,
-    "hierro": 7.5
+    "hierro": 7.5,
+    "carb": 61.3,
+    "sodio": 324
    }
   },
   {
@@ -3833,49 +4637,72 @@
      "q": 50,
      "t": "1/2 tapa",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "puerro",
      "q": 200,
      "t": "2 puerros",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 60,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "leche entera",
      "q": 50,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "hojas verdes",
      "q": 60,
-     "t": "1 plato chico",
+     "t": "60 g",
      "est": "hojas2",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3895,7 +4722,9 @@
     "prot": 26.2,
     "calcio": 488,
     "fibra": 6.2,
-    "hierro": 7.0
+    "hierro": 7.0,
+    "carb": 56.2,
+    "sodio": 806
    }
   },
   {
@@ -3916,42 +4745,63 @@
      "q": 140,
      "t": "1 pechuga chica",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.9,
+     "taza": null
     },
     {
      "n": "quinoa",
      "q": 45,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/4"
     },
     {
      "n": "verduras de estación",
      "q": 150,
      "t": "1 y 1/2 tazas",
      "est": "verdura_horno",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 30,
      "t": "1 feta chica",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -3971,90 +4821,117 @@
     "prot": 45.7,
     "calcio": 210,
     "fibra": 7.2,
-    "hierro": 4.4
+    "hierro": 4.4,
+    "carb": 39.3,
+    "sodio": 428
    }
   },
   {
    "id": "sopa_calabaza",
-   "nombre": "Sopa crema de calabaza con huevo y tostadas",
+   "nombre": "Sopa de calabaza, jengibre y naranja",
    "tipo": "cena",
-   "tiempo": 35,
+   "tiempo": 30,
    "dificultad": "Muy fácil",
    "apto_vianda": true,
    "beneficios": [
     "hidrata",
     "huesos",
-    "musculo"
+    "digestivo"
    ],
    "ingredientes": [
     {
      "n": "calabaza",
-     "q": 250,
-     "t": "1 trozo",
+     "q": 300,
+     "t": "300 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 10.6,
+     "taza": "1 1/4"
     },
     {
      "n": "papa",
-     "q": 100,
+     "q": 80,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "puerro",
      "q": 50,
-     "t": "1 puerro",
+     "t": "1/2 puerro",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/2"
+    },
+    {
+     "n": "jengibre",
+     "q": 5,
+     "t": "1 cdta rallado",
+     "est": null,
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "naranja",
+     "q": 40,
+     "t": "jugo de 1/2 naranja",
+     "est": null,
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "leche entera",
      "q": 100,
      "t": "1/2 vaso",
      "est": null,
-     "cat": "lacteos"
-    },
-    {
-     "n": "huevo",
-     "q": 50,
-     "t": "1 unidad",
-     "est": null,
-     "cat": "lacteos"
-    },
-    {
-     "n": "pan integral",
-     "q": 30,
-     "t": "1 rodaja",
-     "est": null,
-     "cat": "panaderia"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": "1/3"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 1,
+     "t": "1 g",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
-    "Rehogar el puerro; agregar calabaza y papa en cubos y cubrir con agua.",
-    "Cocinar 20 minutos, licuar y agregar la leche.",
-    "Hervir el huevo, cortarlo en cuartos y colocarlo sobre la sopa.",
-    "Servir con el pan tostado."
+    "Rehogar el puerro y el jengibre en el aceite, sin que se doren.",
+    "Agregar la calabaza y la papa en cubos; cubrir con agua y cocinar 20 minutos.",
+    "Licuar, volver al fuego y sumar la leche sin hervir.",
+    "Apagar, agregar el jugo de naranja y servir."
    ],
    "tips": [
-    "Sopa tibia con huevo: proteína completa en un plato blando.",
-    "Si se licua, revisar la temperatura antes de servir para evitar quemaduras.",
-    "VIANDA: llevar la sopa en termo o recalentar sin hervir."
+    "El jengibre y la naranja dan sabor sin necesidad de sal.",
+    "Textura cremosa ideal para personas con dificultad para masticar.",
+    "VIANDA: congelar en porciones; recalentar suavemente."
    ],
    "porciones": 1,
    "nutricion": {
-    "kcal": 425,
-    "prot": 17.6,
-    "calcio": 252,
-    "fibra": 9.8,
-    "hierro": 5.5
+    "kcal": 299,
+    "prot": 9.1,
+    "calcio": 236,
+    "fibra": 9.5,
+    "hierro": 4.2,
+    "carb": 50.6,
+    "sodio": 458
    }
   },
   {
@@ -4075,49 +4952,72 @@
      "q": 120,
      "t": "1 filete chico",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.2,
+     "taza": null
     },
     {
      "n": "quinoa",
      "q": 60,
      "t": "5 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.1,
+     "taza": "1/3"
     },
     {
      "n": "palta",
      "q": 50,
      "t": "1/3 de palta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 100,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "1/2"
     },
     {
      "n": "lechuga",
      "q": 50,
      "t": "2 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4137,12 +5037,14 @@
     "prot": 38.1,
     "calcio": 86,
     "fibra": 9.5,
-    "hierro": 4.8
+    "hierro": 4.8,
+    "carb": 49.1,
+    "sodio": 304
    }
   },
   {
    "id": "v_ensalada_atun_garbanzos",
-   "nombre": "Ensalada de garbanzos, atún y huevo",
+   "nombre": "Ensalada de garbanzos, atún y pepino",
    "tipo": "almuerzo",
    "tiempo": 15,
    "dificultad": "Muy fácil",
@@ -4159,83 +5061,94 @@
      "q": 70,
      "t": "1/2 taza (rinde 170 g cocidos)",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.5,
+     "taza": "1/3"
     },
     {
      "n": "atún al natural",
      "q": 100,
      "t": "1 lata chica escurrida",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 3.5,
+     "taza": null
     },
     {
-     "n": "huevo",
-     "q": 50,
-     "t": "1 unidad",
+     "n": "pepino",
+     "q": 100,
+     "t": "1/2 pepino",
      "est": null,
-     "cat": "lacteos"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "tomate",
-     "q": 100,
-     "t": "1 tomate",
+     "q": 80,
+     "t": "1 tomate chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "1/2"
     },
     {
      "n": "cebolla",
-     "q": 30,
+     "q": 20,
      "t": "1/4 de cebolla",
      "est": null,
-     "cat": "verduleria"
-    },
-    {
-     "n": "lechuga",
-     "q": 40,
-     "t": "2 hojas",
-     "est": null,
-     "cat": "verduleria"
-    },
-    {
-     "n": "pan integral",
-     "q": 30,
-     "t": "1 rodaja",
-     "est": null,
-     "cat": "panaderia"
+     "cat": "verduleria",
+     "oz": 0.7,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
-     "q": 10,
-     "t": "1/2 limón",
+     "q": 15,
+     "t": "1 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.5,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 1,
+     "t": "1 g",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
     "Usar garbanzos ya cocidos (o remojar y hervir 40 minutos el día anterior).",
-    "Hervir el huevo 10 minutos y cortarlo en cuartos.",
-    "Cortar el tomate, la cebolla y la lechuga.",
-    "Mezclar con el atún escurrido, el aceite y el limón."
+    "Cortar el pepino, el tomate y la cebolla en cubos chicos.",
+    "Mezclar con el atún escurrido y los garbanzos.",
+    "Condimentar con el aceite, el jugo de limón y una pizca de sal."
    ],
    "tips": [
-    "Se prepara en 15 minutos y no necesita cocción el día que se come.",
-    "Los garbanzos aportan fibra y proteína vegetal.",
+    "Más liviana que la versión con huevo: ideal para días de mucho calor.",
+    "El pepino aporta agua y el limón realza el sabor sin sal.",
     "VIANDA: aderezo aparte; se conserva 2 días en heladera."
    ],
    "porciones": 1,
    "nutricion": {
-    "kcal": 618,
-    "prot": 48.9,
-    "calcio": 157,
-    "fibra": 12.5,
-    "hierro": 7.7
+    "kcal": 474,
+    "prot": 39.8,
+    "calcio": 116,
+    "fibra": 11.1,
+    "hierro": 5.9,
+    "carb": 52.6,
+    "sodio": 674
    }
   },
   {
@@ -4256,56 +5169,81 @@
      "q": 300,
      "t": "3 tomates maduros",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 10.6,
+     "taza": null
     },
     {
      "n": "pepino",
      "q": 100,
      "t": "1/2 pepino",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "morrón",
      "q": 50,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/4 de cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "vinagre",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 60,
      "t": "3 rodajas finas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.1,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4324,7 +5262,9 @@
     "prot": 15.9,
     "calcio": 109,
     "fibra": 9.2,
-    "hierro": 3.9
+    "hierro": 3.9,
+    "carb": 48.4,
+    "sodio": 560
    }
   },
   {
@@ -4345,42 +5285,63 @@
      "q": 60,
      "t": "1 unidad grande",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "pechuga de pollo",
      "q": 100,
      "t": "1 filete chico",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "lechuga",
      "q": 40,
      "t": "2 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "3/4"
     },
     {
      "n": "tomate",
      "q": 60,
      "t": "1/2 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "yogur natural",
      "q": 30,
      "t": "2 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4400,7 +5361,9 @@
     "prot": 29.4,
     "calcio": 91,
     "fibra": 3.4,
-    "hierro": 2.6
+    "hierro": 2.6,
+    "carb": 34.9,
+    "sodio": 593
    }
   },
   {
@@ -4421,49 +5384,72 @@
      "q": 65,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.3,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 100,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "1/2"
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/4 de cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "queso fresco",
      "q": 40,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "menta",
      "q": 3,
      "t": "unas hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4482,7 +5468,9 @@
     "prot": 24.5,
     "calcio": 222,
     "fibra": 9.2,
-    "hierro": 5.6
+    "hierro": 5.6,
+    "carb": 47.5,
+    "sodio": 351
    }
   },
   {
@@ -4503,42 +5491,63 @@
      "q": 150,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 5.3,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 200,
      "t": "1 papa grande",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "1 1/4"
     },
     {
      "n": "chaucha",
      "q": 100,
      "t": "1 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 15,
      "t": "1 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.5,
+     "taza": null
     },
     {
      "n": "perejil",
      "q": 5,
      "t": "1 cda picado",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4558,7 +5567,9 @@
     "prot": 33.1,
     "calcio": 109,
     "fibra": 7.6,
-    "hierro": 3.6
+    "hierro": 3.6,
+    "carb": 42.6,
+    "sodio": 341
    }
   },
   {
@@ -4579,56 +5590,81 @@
      "q": 110,
      "t": "1 filete chico",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 3.9,
+     "taza": null
     },
     {
      "n": "zanahoria",
      "q": 60,
      "t": "1/2 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/2"
     },
     {
      "n": "arvejas",
      "q": 50,
      "t": "1/2 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/3"
     },
     {
      "n": "morrón",
      "q": 40,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "papa",
      "q": 150,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "yogur natural",
      "q": 40,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4647,7 +5683,9 @@
     "prot": 32.9,
     "calcio": 116,
     "fibra": 8.4,
-    "hierro": 3.1
+    "hierro": 3.1,
+    "carb": 43.7,
+    "sodio": 344
    }
   },
   {
@@ -4667,35 +5705,54 @@
      "q": 100,
      "t": "1 bola chica",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 150,
      "t": "2 tomates",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "3/4"
     },
     {
      "n": "albahaca",
      "q": 5,
      "t": "6 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 80,
      "t": "3 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4714,7 +5771,9 @@
     "prot": 26.7,
     "calcio": 556,
     "fibra": 6.4,
-    "hierro": 3.0
+    "hierro": 3.0,
+    "carb": 44.2,
+    "sodio": 1168
    }
   },
   {
@@ -4735,42 +5794,63 @@
      "q": 150,
      "t": "2 tomates",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "3/4"
     },
     {
      "n": "palta",
      "q": 50,
      "t": "1/3 de palta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 60,
      "t": "3 rodajas finas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4789,7 +5869,9 @@
     "prot": 14.2,
     "calcio": 76,
     "fibra": 8.9,
-    "hierro": 3.2
+    "hierro": 3.2,
+    "carb": 38.6,
+    "sodio": 551
    }
   },
   {
@@ -4810,42 +5892,63 @@
      "q": 120,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.2,
+     "taza": null
     },
     {
      "n": "brócoli",
      "q": 100,
      "t": "1/2 planta",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "zanahoria",
      "q": 100,
      "t": "1 zanahoria",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "3/4"
     },
     {
      "n": "papa",
      "q": 180,
      "t": "1 papa grande",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 6.3,
+     "taza": "1 1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4864,7 +5967,9 @@
     "prot": 34.4,
     "calcio": 117,
     "fibra": 9.9,
-    "hierro": 3.3
+    "hierro": 3.3,
+    "carb": 48.5,
+    "sodio": 391
    }
   },
   {
@@ -4885,49 +5990,72 @@
      "q": 60,
      "t": "5 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "atún al natural",
      "q": 80,
      "t": "1 lata chica",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "morrón",
      "q": 50,
      "t": "1/2 morrón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "choclo",
      "q": 50,
      "t": "1/2 choclo",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "aceitunas",
      "q": 15,
      "t": "4 aceitunas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -4946,7 +6074,9 @@
     "prot": 26.1,
     "calcio": 33,
     "fibra": 5.0,
-    "hierro": 3.0
+    "hierro": 3.0,
+    "carb": 60.2,
+    "sodio": 638
    }
   },
   {
@@ -4967,42 +6097,63 @@
      "q": 80,
      "t": "3 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.8,
+     "taza": null
     },
     {
      "n": "pechuga de pollo",
      "q": 90,
      "t": "1 filete chico",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 3.2,
+     "taza": null
     },
     {
      "n": "lechuga",
      "q": 30,
      "t": "1 hoja",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "2/3"
     },
     {
      "n": "tomate",
      "q": 50,
      "t": "1/2 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "yogur natural",
      "q": 20,
      "t": "1 cda",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 0.7,
+     "taza": null
     },
     {
      "n": "mostaza",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5021,7 +6172,9 @@
     "prot": 29.2,
     "calcio": 85,
     "fibra": 5.8,
-    "hierro": 3.2
+    "hierro": 3.2,
+    "carb": 40.0,
+    "sodio": 694
    }
   },
   {
@@ -5042,42 +6195,63 @@
      "q": 250,
      "t": "1/4 de melón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 8.8,
+     "taza": "1 1/2"
     },
     {
      "n": "yogur natural",
      "q": 100,
      "t": "1/2 pote",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": "1/3"
     },
     {
      "n": "queso fresco",
      "q": 60,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 60,
      "t": "3 rodajas finas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "menta",
      "q": 3,
      "t": "unas hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5096,7 +6270,9 @@
     "prot": 27.5,
     "calcio": 440,
     "fibra": 6.3,
-    "hierro": 3.3
+    "hierro": 3.3,
+    "carb": 53.5,
+    "sodio": 837
    }
   },
   {
@@ -5116,42 +6292,63 @@
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "zapallito",
      "q": 200,
      "t": "2 zapallitos",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "cebolla",
      "q": 30,
      "t": "1/2 cebolla",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.1,
+     "taza": "1/4"
     },
     {
      "n": "queso fresco",
      "q": 50,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 40,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5170,7 +6367,9 @@
     "prot": 27.4,
     "calcio": 311,
     "fibra": 5.0,
-    "hierro": 3.8
+    "hierro": 3.8,
+    "carb": 28.6,
+    "sodio": 712
    }
   },
   {
@@ -5191,42 +6390,63 @@
      "q": 200,
      "t": "1 papa grande",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": "1 1/4"
     },
     {
      "n": "huevo",
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "arvejas",
      "q": 50,
      "t": "1/2 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/3"
     },
     {
      "n": "yogur natural",
      "q": 40,
      "t": "3 cdas",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5245,7 +6465,9 @@
     "prot": 20.8,
     "calcio": 143,
     "fibra": 6.8,
-    "hierro": 4.2
+    "hierro": 4.2,
+    "carb": 44.5,
+    "sodio": 373
    }
   },
   {
@@ -5264,30 +6486,38 @@
     {
      "n": "sandía",
      "q": 150,
-     "t": "1 trozo",
+     "t": "150 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "melón",
      "q": 100,
-     "t": "1 trozo",
+     "t": "100 g",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "yogur natural",
      "q": 100,
      "t": "1/2 pote",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": "1/3"
     },
     {
      "n": "avena",
      "q": 15,
      "t": "1 y 1/2 cda",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.5,
+     "taza": "1/4"
     }
    ],
    "pasos": [
@@ -5305,7 +6535,9 @@
     "prot": 7.2,
     "calcio": 148,
     "fibra": 2.5,
-    "hierro": 1.1
+    "hierro": 1.1,
+    "carb": 34.0,
+    "sodio": 64
    }
   },
   {
@@ -5326,49 +6558,72 @@
      "q": 45,
      "t": "4 cdas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.6,
+     "taza": "1/4"
     },
     {
      "n": "tomate",
      "q": 100,
      "t": "1 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "1/2"
     },
     {
      "n": "pepino",
      "q": 80,
      "t": "1/2 pepino",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.8,
+     "taza": "2/3"
     },
     {
      "n": "queso fresco",
      "q": 70,
      "t": "1 feta grande",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.5,
+     "taza": null
     },
     {
      "n": "albahaca",
      "q": 5,
      "t": "6 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.2,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5387,7 +6642,9 @@
     "prot": 19.9,
     "calcio": 341,
     "fibra": 5.3,
-    "hierro": 3.0
+    "hierro": 3.0,
+    "carb": 38.0,
+    "sodio": 454
    }
   },
   {
@@ -5408,35 +6665,54 @@
      "q": 150,
      "t": "1 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "huevo",
      "q": 100,
      "t": "2 unidades",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 3.5,
+     "taza": null
     },
     {
      "n": "menta",
      "q": 3,
      "t": "unas hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 40,
      "t": "2 rodajas",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5455,7 +6731,9 @@
     "prot": 24.4,
     "calcio": 116,
     "fibra": 10.1,
-    "hierro": 5.2
+    "hierro": 5.2,
+    "carb": 39.9,
+    "sodio": 528
    }
   },
   {
@@ -5476,42 +6754,63 @@
      "q": 200,
      "t": "1 atado chico",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 40,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.4,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 100,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5530,7 +6829,9 @@
     "prot": 19.6,
     "calcio": 251,
     "fibra": 6.3,
-    "hierro": 6.1
+    "hierro": 6.1,
+    "carb": 26.9,
+    "sodio": 420
    }
   },
   {
@@ -5551,42 +6852,63 @@
      "q": 130,
      "t": "1 filete",
      "est": null,
-     "cat": "carniceria"
+     "cat": "carniceria",
+     "oz": 4.6,
+     "taza": null
     },
     {
      "n": "papa",
      "q": 150,
      "t": "1 papa mediana",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "hojas verdes",
      "q": 60,
-     "t": "1 plato chico",
+     "t": "60 g",
      "est": "hojas",
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "tomate",
      "q": 60,
      "t": "1/2 tomate",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 2.1,
+     "taza": "1/4"
     },
     {
      "n": "aceite de oliva",
      "q": 8,
      "t": "2 cdtas",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.3,
+     "taza": null
     },
     {
      "n": "limón",
      "q": 10,
      "t": "1/2 limón",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 0.4,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5605,7 +6927,9 @@
     "prot": 34.0,
     "calcio": 68,
     "fibra": 5.1,
-    "hierro": 3.2
+    "hierro": 3.2,
+    "carb": 30.5,
+    "sodio": 327
    }
   },
   {
@@ -5626,42 +6950,63 @@
      "q": 50,
      "t": "1/2 tapa",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 1.8,
+     "taza": "1/4"
     },
     {
      "n": "zapallito",
      "q": 200,
      "t": "2 zapallitos",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 7.1,
+     "taza": null
     },
     {
      "n": "queso fresco",
      "q": 60,
      "t": "1 feta",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 2.1,
+     "taza": null
     },
     {
      "n": "huevo",
      "q": 50,
      "t": "1 unidad",
      "est": null,
-     "cat": "lacteos"
+     "cat": "lacteos",
+     "oz": 1.8,
+     "taza": null
     },
     {
      "n": "lechuga",
      "q": 50,
      "t": "2 hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1"
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5681,7 +7026,9 @@
     "prot": 23.6,
     "calcio": 333,
     "fibra": 3.5,
-    "hierro": 3.2
+    "hierro": 3.2,
+    "carb": 31.7,
+    "sodio": 760
    }
   },
   {
@@ -5702,42 +7049,63 @@
      "q": 150,
      "t": "1 taza",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 5.3,
+     "taza": "1"
     },
     {
      "n": "papa",
      "q": 100,
      "t": "1 papa chica",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 3.5,
+     "taza": "2/3"
     },
     {
      "n": "puerro",
      "q": 50,
      "t": "1 puerro",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": 1.8,
+     "taza": "1/2"
     },
     {
      "n": "menta",
      "q": 3,
      "t": "unas hojas",
      "est": null,
-     "cat": "verduleria"
+     "cat": "verduleria",
+     "oz": null,
+     "taza": null
     },
     {
      "n": "pan integral",
      "q": 30,
      "t": "1 rodaja",
      "est": null,
-     "cat": "panaderia"
+     "cat": "panaderia",
+     "oz": 1.1,
+     "taza": null
     },
     {
      "n": "aceite de oliva",
      "q": 5,
      "t": "1 cdta",
      "est": null,
-     "cat": "almacen"
+     "cat": "almacen",
+     "oz": 0.2,
+     "taza": null
+    },
+    {
+     "n": "sal",
+     "q": 0.5,
+     "t": "0,5 g (una pizca)",
+     "est": null,
+     "cat": "almacen",
+     "oz": null,
+     "taza": null
     }
    ],
    "pasos": [
@@ -5756,7 +7124,9 @@
     "prot": 13.6,
     "calcio": 97,
     "fibra": 12.5,
-    "hierro": 5.0
+    "hierro": 5.0,
+    "carb": 58.7,
+    "sodio": 355
    }
   }
  ],
@@ -5885,7 +7255,7 @@
     "meta": "Según indicacion médica (habitualmente 800-1.000 UI)",
     "para": "Absorción de calcio, fuerza muscular y prevención de caídas.",
     "fuentes": "Sol (15-20 min al día), pescados grasos, huevo, lácteos fortificados.",
-    "como": "En Argentina muchas personas mayores tienen déficit: conviene controlar en sangre una vez al año y suplementar solo con indicacion profesional."
+    "como": "En muchos países, las personas mayores tienen déficit: conviene controlar en sangre una vez al año y suplementar solo con indicacion profesional."
    },
    {
     "nutriente": "Fibra",
@@ -5921,6 +7291,13 @@
     "para": "Evitar deshidratación: con la edad disminuye la sensación de sed.",
     "fuentes": "Agua, infusiones, sopas, frutas, verduras.",
     "como": "Ofrecer agua cada 2 horas, aunque no pida. En verano, más. Evitar bebidas azucaradas y limitar el alcohol."
+   },
+   {
+    "nutriente": "Carbohidratos",
+    "meta": "45 - 55 % de la energía (190 - 230 g por día)",
+    "para": "Aportar energía al cerebro y a los músculos, y sostener la glucemia.",
+    "fuentes": "Arroz, fideos, papa, batata, pan, avena, quinoa, legumbres, frutas.",
+    "como": "Preferir integrales y repartirlos en las 5 tomas. Si hay diabetes, contar las porciones con la tabla de intercambios de este libro."
    },
    {
     "nutriente": "Sodio (sal)",
@@ -6006,16 +7383,317 @@
    "texto": "Terminar con fruta de estación o un yogur: suma calcio, fibra y agua sin azúcar agregada."
   }
  ],
+ "diabetes": {
+  "titulo": "Diabetes: cómo usar este plan",
+  "intro": "Este plan no es un tratamiento para la diabetes: es una base de comida casera con porciones controladas. Cada receta indica los carbohidratos por porción para que puedas contar las raciones con tu equipo de salud.",
+  "puntos": [
+   "Una porción de carbohidratos equivale a 15 g. La mayoria de las personas necesitan 3 a 5 porciones por comida principal, según la indicacion médica.",
+   "Reparte los carbohidratos en las 5 tomas: no los concentres en el almuerzo.",
+   "Prefiere integrales (arroz integral, pan integral, avena, quinoa) y legumbres: suben la glucemia más despacio.",
+   "Acompana siempre con proteína y verdura: la misma cantidad de carbohidratos sube menos la glucemia si va con proteína y fibra.",
+   "Evita jugos y frutas en almibar. La fruta entera, con cáscara, es mejor opcion.",
+   "No saltees comidas: el ayuno prolongado puede provocar bajones de glucemia.",
+   "Controla la glucemia antes y después de probar un plato nuevo, sobre todo si cambias las porciones."
+  ],
+  "intercambios": [
+   [
+    "1 porción",
+    "1/2 taza de arroz, fideos o quinoa cocidos",
+    "15 g"
+   ],
+   [
+    "1 porción",
+    "1 rodaja de pan integral",
+    "15 g"
+   ],
+   [
+    "1 porción",
+    "1 papa o batata chica (150 g)",
+    "15 g"
+   ],
+   [
+    "1 porción",
+    "1 fruta chica (manzana, naranja, pera)",
+    "15 g"
+   ],
+   [
+    "1 porción",
+    "1/2 taza de legumbres cocidas",
+    "15 g"
+   ],
+   [
+    "1 porción",
+    "1 taza de leche o yogur",
+    "12 g"
+   ],
+   [
+    "1 porción",
+    "3 cdas de avena cruda",
+    "15 g"
+   ]
+  ],
+  "advertencia": "Si tienes diabetes, ajusta las porciones y la medicacion con tu médico o nutricionista. Este libro no reemplaza ese control."
+ },
+ "hipertension": {
+  "titulo": "Hipertensión: sabor con poca sal",
+  "intro": "La sal sube la presión arterial. El plan ya trae poca sal agregada, pero el sodio también viene escondido en quesos, pan, caldos y enlatados. Cada receta indica el sodio por porción para que puedas elegir.",
+  "reglas": [
+   "Menos de 5 g de sal por día (2.000 mg de sodio). Una cucharadita de sal ya tiene 5 g.",
+   "No agregues sal en la mesa: prueba primero y condimenta con limón, ajo, perejil, orégano, comino, pimentón o vinagre.",
+   "Lee las etiquetas: busca 'sodio' y compara productos. Menos de 120 mg por 100 g es bajo.",
+   "Enjuaga los enlatados (atún, garbanzos, aceitunas) antes de usarlos: baja hasta 40% el sodio.",
+   "Evita caldos en cubo, embutidos, quesos duros y snacks: concentran mucho sodio.",
+   "Cocina con hierbas y especias: el sabor no depende solo de la sal.",
+   "Si tomas medicacion para la presión, no la suspendas ni la cambies por este plan."
+  ],
+  "sustituciones": [
+   [
+    "Sal de mesa",
+    "Limón, vinagre, ajo y perejil"
+   ],
+   [
+    "Caldo en cubo",
+    "Caldo de verduras casero sin sal"
+   ],
+   [
+    "Queso port salut",
+    "Queso fresco o ricota"
+   ],
+   [
+    "Atún en salmuera",
+    "Atún al natural, enjuagado"
+   ],
+   [
+    "Sal en el agua de cocción",
+    "Cocinar en agua con laurel y cebolla"
+   ],
+   [
+    "Snacks salados",
+    "Frutos secos sin sal o zanahoria en bastones"
+   ]
+  ],
+  "advertencia": "Si tienes hipertensión o enfermedad renal, consulta las metas de sodio con tu médico. Este plan es una guía y no reemplaza el tratamiento."
+ },
+ "texturas": {
+  "titulo": "Texturas seguras y disfagia",
+  "intro": "Masticar y tragar cambian con la edad. Si hay tos al comer, sensación de que la comida se queda en la garganta o pérdida de peso, conviene una evaluacion profesional. Estos son los niveles de textura que usa el plan.",
+  "niveles": [
+   [
+    "Normal",
+    "Todos los alimentos, cortados en trozos chicos.",
+    "Cualquier receta del libro."
+   ],
+   [
+    "Blanda",
+    "Alimentos tiernos, húmedos, que se aplastan con el tenedor.",
+    "Sopas, purés, guisos, huevo, pescado al vapor, fruta madura."
+   ],
+   [
+    "Picada",
+    "Trozos de 5 mm, sin piel, huesos ni semillas.",
+    "Carnes picadas, verduras ralladas, arroz bien cocido."
+   ],
+   [
+    "Puré",
+    "Sin grumos, textura homogenea y espesa (como miel o yogurt espeso).",
+    "Puré de papa, sopas licuadas, compota, mousse de fruta."
+   ]
+  ],
+  "senales": [
+   "Tos o carraspera al comer o beber.",
+   "Voz húmeda después de tragar.",
+   "Sensación de comida atascada en la garganta.",
+   "Comer muy lento, cansarse o evitar ciertos alimentos.",
+   "Pérdida de peso o deshidratación sin causa clara."
+  ],
+  "adaptaciones": [
+   "Humedecer con salsa, caldo o leche los platos que quedan secos.",
+   "Cortar la carne en tiras finas contra la fibra y eliminar huesos y cartílagos.",
+   "Evitar frutos secos enteros, uvas enteras y pan fresco si hay riesgo de atragantamiento.",
+   "No mezclar liquidos y solidos en la misma cucharada si hay disfagia.",
+   "Ofrecer cucharadas pequenas y esperar a que trague antes de la siguiente.",
+   "Mantener la cabeza erguida y no acostar inmediatamente después de comer."
+  ],
+  "advertencia": "La disfagia puede tener causas serias. Consulta con el médico y con un fonoaudiologo antes de cambiar la textura de la dieta."
+ },
+ "alergias": {
+  "titulo": "Alergias e intolerancias",
+  "intro": "El plan usa lácteos, trigo, huevo y pescado. Si hay alergia o intolerancia, estas son las sustituciones para no perder proteína ni calcio.",
+  "lactosa": [
+   "Leche sin lactosa o bebida de soja fortificada en calcio (120 mg por 100 ml).",
+   "Yogur sin lactosa o yogur de coco fortificado.",
+   "Quesos curados y ricota tienen menos lactosa que la leche.",
+   "Si se quita el lacteo, sumar calcio con almendras, chía, sesamo y hojas verdes."
+  ],
+  "gluten": [
+   "Pan y fideos sin gluten (maiz, arroz, quinoa, trigo sarraceno).",
+   "Revisar etiquetas: 'sin TACC' o 'gluten free'.",
+   "Cuidado con la contaminacion cruzada en la tostadora y la tabla.",
+   "La quinoa, el arroz y la papa son naturalmente sin gluten."
+  ],
+  "otras": [
+   [
+    "Huevo",
+    "Reemplazar por legumbres, pollo o pescado en la misma comida."
+   ],
+   [
+    "Pescado",
+    "Usar pollo, carne magra o legumbres; sumar omega 3 con nueces y chía."
+   ],
+   [
+    "Frutos secos",
+    "Sustituir por semillas de girasol o calabaza, sin sal."
+   ],
+   [
+    "Soja",
+    "Usar bebidas de arroz o avena fortificadas en calcio."
+   ]
+  ],
+  "advertencia": "Ante una alergia diagnosticada, sigue las indicaciones de tu alergista. Este libro no reemplaza esa consulta."
+ },
+ "equivalencias": [
+  [
+   "Zapallo",
+   "Calabaza (Mexico, España), ahuyama (Colombia, Venezuela)",
+   "Misma preparación."
+  ],
+  [
+   "Calabaza",
+   "Zapallo (Argentina), pumpkin (EE. UU.)",
+   "Las dos variedades sirven."
+  ],
+  [
+   "Frutilla",
+   "Fresa",
+   "Misma cantidad."
+  ],
+  [
+   "Palta",
+   "Aguacate",
+   "Misma cantidad."
+  ],
+  [
+   "Choclo",
+   "Elote, maíz dulce",
+   "1 choclo = 1 elote."
+  ],
+  [
+   "Batata",
+   "Camote, boniato",
+   "Misma cantidad."
+  ],
+  [
+   "Morrón",
+   "Pimiento, ají dulce",
+   "Misma cantidad."
+  ],
+  [
+   "Zapallito",
+   "Calabacín, zucchini",
+   "Misma cantidad."
+  ],
+  [
+   "Ricota",
+   "Requesón",
+   "Misma cantidad."
+  ],
+  [
+   "Queso port salut",
+   "Queso semiduro tipo gouda",
+   "Misma cantidad."
+  ],
+  [
+   "Arvejas",
+   "Guisantes, chícharos",
+   "Misma cantidad."
+  ],
+  [
+   "Porotos",
+   "Frijoles, caraotas",
+   "Misma cantidad."
+  ],
+  [
+   "Durazno",
+   "Melocotón",
+   "Misma cantidad."
+  ],
+  [
+   "Ananá",
+   "Piña",
+   "Misma cantidad."
+  ],
+  [
+   "Maní",
+   "Cacahuate",
+   "Misma cantidad."
+  ]
+ ],
+ "glosario": [
+  [
+   "1 taza",
+   "240 ml",
+   "16 cucharadas"
+  ],
+  [
+   "1 cucharada (cda)",
+   "15 ml",
+   "3 cucharaditas"
+  ],
+  [
+   "1 cucharadita (cdta)",
+   "5 ml",
+   "—"
+  ],
+  [
+   "1 onza (oz)",
+   "28,35 g",
+   "—"
+  ],
+  [
+   "1 libra (lb)",
+   "454 g",
+   "16 onzas"
+  ],
+  [
+   "1 vaso",
+   "200-250 ml",
+   "—"
+  ]
+ ],
+ "inversion": [
+  [
+   "Invierno (sur)",
+   "Verano (norte)",
+   "Usa el menú de verano."
+  ],
+  [
+   "Primavera (sur)",
+   "Otoño (norte)",
+   "Usa el menú de otoño."
+  ],
+  [
+   "Verano (sur)",
+   "Invierno (norte)",
+   "Usa el menú de invierno."
+  ],
+  [
+   "Otoño (sur)",
+   "Primavera (norte)",
+   "Usa el menú de primavera."
+  ]
+ ],
  "resumen": {
   "A": {
    "invierno": [
     {
      "dia": "Lunes",
-     "kcal": 1704,
-     "prot": 84,
-     "calcio": 1017,
-     "fibra": 32,
-     "hierro": 15
+     "kcal": 1725,
+     "prot": 93,
+     "calcio": 1305,
+     "fibra": 33,
+     "hierro": 15,
+     "carb": 208,
+     "sodio": 1958
     },
     {
      "dia": "Martes",
@@ -6023,7 +7701,9 @@
      "prot": 107,
      "calcio": 1064,
      "fibra": 42,
-     "hierro": 18
+     "hierro": 18,
+     "carb": 234,
+     "sodio": 1392
     },
     {
      "dia": "Miércoles",
@@ -6031,7 +7711,9 @@
      "prot": 82,
      "calcio": 946,
      "fibra": 28,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 214,
+     "sodio": 1808
     },
     {
      "dia": "Jueves",
@@ -6039,7 +7721,9 @@
      "prot": 107,
      "calcio": 834,
      "fibra": 26,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 170,
+     "sodio": 2046
     },
     {
      "dia": "Viernes",
@@ -6047,7 +7731,9 @@
      "prot": 88,
      "calcio": 1292,
      "fibra": 28,
-     "hierro": 12
+     "hierro": 12,
+     "carb": 196,
+     "sodio": 1768
     },
     {
      "dia": "Sábado",
@@ -6055,7 +7741,9 @@
      "prot": 83,
      "calcio": 1000,
      "fibra": 35,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 242,
+     "sodio": 1612
     },
     {
      "dia": "Domingo",
@@ -6063,17 +7751,21 @@
      "prot": 98,
      "calcio": 818,
      "fibra": 29,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 181,
+     "sodio": 1384
     }
    ],
    "otono": [
     {
      "dia": "Lunes",
-     "kcal": 1704,
-     "prot": 84,
-     "calcio": 1017,
-     "fibra": 32,
-     "hierro": 15
+     "kcal": 1725,
+     "prot": 93,
+     "calcio": 1305,
+     "fibra": 33,
+     "hierro": 15,
+     "carb": 208,
+     "sodio": 1958
     },
     {
      "dia": "Martes",
@@ -6081,7 +7773,9 @@
      "prot": 97,
      "calcio": 1406,
      "fibra": 38,
-     "hierro": 17
+     "hierro": 17,
+     "carb": 235,
+     "sodio": 2177
     },
     {
      "dia": "Miércoles",
@@ -6089,7 +7783,9 @@
      "prot": 82,
      "calcio": 946,
      "fibra": 28,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 214,
+     "sodio": 1808
     },
     {
      "dia": "Jueves",
@@ -6097,7 +7793,9 @@
      "prot": 105,
      "calcio": 779,
      "fibra": 30,
-     "hierro": 16
+     "hierro": 16,
+     "carb": 183,
+     "sodio": 1674
     },
     {
      "dia": "Viernes",
@@ -6105,7 +7803,9 @@
      "prot": 88,
      "calcio": 1292,
      "fibra": 28,
-     "hierro": 12
+     "hierro": 12,
+     "carb": 196,
+     "sodio": 1768
     },
     {
      "dia": "Sábado",
@@ -6113,7 +7813,9 @@
      "prot": 83,
      "calcio": 1000,
      "fibra": 35,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 242,
+     "sodio": 1612
     },
     {
      "dia": "Domingo",
@@ -6121,33 +7823,41 @@
      "prot": 98,
      "calcio": 818,
      "fibra": 29,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 181,
+     "sodio": 1384
     }
    ],
    "primavera": [
     {
      "dia": "Lunes",
-     "kcal": 1622,
-     "prot": 85,
-     "calcio": 760,
-     "fibra": 29,
-     "hierro": 12
+     "kcal": 1643,
+     "prot": 94,
+     "calcio": 1048,
+     "fibra": 30,
+     "hierro": 12,
+     "carb": 194,
+     "sodio": 1514
     },
     {
      "dia": "Martes",
-     "kcal": 1694,
-     "prot": 72,
-     "calcio": 1201,
-     "fibra": 34,
-     "hierro": 16
+     "kcal": 1751,
+     "prot": 76,
+     "calcio": 1426,
+     "fibra": 32,
+     "hierro": 16,
+     "carb": 222,
+     "sodio": 1346
     },
     {
      "dia": "Miércoles",
-     "kcal": 1653,
-     "prot": 79,
-     "calcio": 706,
-     "fibra": 34,
-     "hierro": 14
+     "kcal": 1634,
+     "prot": 80,
+     "calcio": 838,
+     "fibra": 36,
+     "hierro": 14,
+     "carb": 217,
+     "sodio": 1236
     },
     {
      "dia": "Jueves",
@@ -6155,15 +7865,19 @@
      "prot": 89,
      "calcio": 1012,
      "fibra": 24,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 158,
+     "sodio": 1799
     },
     {
      "dia": "Viernes",
-     "kcal": 1802,
-     "prot": 99,
-     "calcio": 929,
-     "fibra": 35,
-     "hierro": 15
+     "kcal": 1715,
+     "prot": 94,
+     "calcio": 1113,
+     "fibra": 31,
+     "hierro": 13,
+     "carb": 191,
+     "sodio": 1591
     },
     {
      "dia": "Sábado",
@@ -6171,7 +7885,9 @@
      "prot": 81,
      "calcio": 980,
      "fibra": 30,
-     "hierro": 10
+     "hierro": 10,
+     "carb": 219,
+     "sodio": 1770
     },
     {
      "dia": "Domingo",
@@ -6179,25 +7895,31 @@
      "prot": 90,
      "calcio": 665,
      "fibra": 33,
-     "hierro": 12
+     "hierro": 12,
+     "carb": 207,
+     "sodio": 1591
     }
    ],
    "verano": [
     {
      "dia": "Lunes",
-     "kcal": 1617,
-     "prot": 75,
-     "calcio": 657,
-     "fibra": 31,
-     "hierro": 12
+     "kcal": 1638,
+     "prot": 83,
+     "calcio": 945,
+     "fibra": 32,
+     "hierro": 13,
+     "carb": 207,
+     "sodio": 1125
     },
     {
      "dia": "Martes",
-     "kcal": 1936,
-     "prot": 106,
-     "calcio": 1386,
-     "fibra": 36,
-     "hierro": 15
+     "kcal": 1849,
+     "prot": 100,
+     "calcio": 1570,
+     "fibra": 32,
+     "hierro": 13,
+     "carb": 216,
+     "sodio": 2149
     },
     {
      "dia": "Miércoles",
@@ -6205,7 +7927,9 @@
      "prot": 87,
      "calcio": 996,
      "fibra": 27,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 196,
+     "sodio": 1399
     },
     {
      "dia": "Jueves",
@@ -6213,7 +7937,9 @@
      "prot": 90,
      "calcio": 832,
      "fibra": 28,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 169,
+     "sodio": 1626
     },
     {
      "dia": "Viernes",
@@ -6221,7 +7947,9 @@
      "prot": 83,
      "calcio": 850,
      "fibra": 32,
-     "hierro": 11
+     "hierro": 11,
+     "carb": 173,
+     "sodio": 1429
     },
     {
      "dia": "Sábado",
@@ -6229,7 +7957,9 @@
      "prot": 86,
      "calcio": 910,
      "fibra": 23,
-     "hierro": 9
+     "hierro": 9,
+     "carb": 218,
+     "sodio": 1784
     },
     {
      "dia": "Domingo",
@@ -6237,7 +7967,9 @@
      "prot": 67,
      "calcio": 1011,
      "fibra": 28,
-     "hierro": 11
+     "hierro": 11,
+     "carb": 202,
+     "sodio": 1005
     }
    ]
   },
@@ -6249,7 +7981,9 @@
      "prot": 83,
      "calcio": 886,
      "fibra": 32,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 182,
+     "sodio": 1776
     },
     {
      "dia": "Martes",
@@ -6257,7 +7991,9 @@
      "prot": 89,
      "calcio": 1189,
      "fibra": 32,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 232,
+     "sodio": 1575
     },
     {
      "dia": "Miércoles",
@@ -6265,7 +8001,9 @@
      "prot": 106,
      "calcio": 1140,
      "fibra": 34,
-     "hierro": 16
+     "hierro": 16,
+     "carb": 195,
+     "sodio": 1610
     },
     {
      "dia": "Jueves",
@@ -6273,7 +8011,9 @@
      "prot": 88,
      "calcio": 932,
      "fibra": 28,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 204,
+     "sodio": 1474
     },
     {
      "dia": "Viernes",
@@ -6281,7 +8021,9 @@
      "prot": 106,
      "calcio": 1151,
      "fibra": 30,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 198,
+     "sodio": 1749
     },
     {
      "dia": "Sábado",
@@ -6289,15 +8031,19 @@
      "prot": 85,
      "calcio": 1243,
      "fibra": 33,
-     "hierro": 18
+     "hierro": 18,
+     "carb": 221,
+     "sodio": 1528
     },
     {
      "dia": "Domingo",
-     "kcal": 1805,
-     "prot": 90,
-     "calcio": 908,
+     "kcal": 1679,
+     "prot": 82,
+     "calcio": 892,
      "fibra": 34,
-     "hierro": 15
+     "hierro": 13,
+     "carb": 202,
+     "sodio": 1047
     }
    ],
    "otono": [
@@ -6307,7 +8053,9 @@
      "prot": 83,
      "calcio": 886,
      "fibra": 32,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 182,
+     "sodio": 1776
     },
     {
      "dia": "Martes",
@@ -6315,7 +8063,9 @@
      "prot": 89,
      "calcio": 1189,
      "fibra": 32,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 232,
+     "sodio": 1575
     },
     {
      "dia": "Miércoles",
@@ -6323,7 +8073,9 @@
      "prot": 106,
      "calcio": 1140,
      "fibra": 34,
-     "hierro": 16
+     "hierro": 16,
+     "carb": 195,
+     "sodio": 1610
     },
     {
      "dia": "Jueves",
@@ -6331,7 +8083,9 @@
      "prot": 86,
      "calcio": 834,
      "fibra": 28,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 206,
+     "sodio": 1358
     },
     {
      "dia": "Viernes",
@@ -6339,7 +8093,9 @@
      "prot": 106,
      "calcio": 1151,
      "fibra": 30,
-     "hierro": 14
+     "hierro": 14,
+     "carb": 198,
+     "sodio": 1749
     },
     {
      "dia": "Sábado",
@@ -6347,25 +8103,31 @@
      "prot": 85,
      "calcio": 1243,
      "fibra": 33,
-     "hierro": 18
+     "hierro": 18,
+     "carb": 221,
+     "sodio": 1528
     },
     {
      "dia": "Domingo",
-     "kcal": 1805,
-     "prot": 90,
-     "calcio": 908,
+     "kcal": 1679,
+     "prot": 82,
+     "calcio": 892,
      "fibra": 34,
-     "hierro": 15
+     "hierro": 13,
+     "carb": 202,
+     "sodio": 1047
     }
    ],
    "primavera": [
     {
      "dia": "Lunes",
-     "kcal": 1457,
-     "prot": 63,
-     "calcio": 713,
-     "fibra": 33,
-     "hierro": 15
+     "kcal": 1535,
+     "prot": 76,
+     "calcio": 1226,
+     "fibra": 31,
+     "hierro": 15,
+     "carb": 179,
+     "sodio": 1238
     },
     {
      "dia": "Martes",
@@ -6373,7 +8135,9 @@
      "prot": 73,
      "calcio": 1123,
      "fibra": 31,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 195,
+     "sodio": 1404
     },
     {
      "dia": "Miércoles",
@@ -6381,7 +8145,9 @@
      "prot": 95,
      "calcio": 1226,
      "fibra": 28,
-     "hierro": 11
+     "hierro": 11,
+     "carb": 181,
+     "sodio": 1933
     },
     {
      "dia": "Jueves",
@@ -6389,7 +8155,9 @@
      "prot": 81,
      "calcio": 1017,
      "fibra": 20,
-     "hierro": 9
+     "hierro": 9,
+     "carb": 171,
+     "sodio": 2021
     },
     {
      "dia": "Viernes",
@@ -6397,15 +8165,19 @@
      "prot": 88,
      "calcio": 935,
      "fibra": 33,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 217,
+     "sodio": 1838
     },
     {
      "dia": "Sábado",
-     "kcal": 1675,
-     "prot": 81,
-     "calcio": 799,
-     "fibra": 30,
-     "hierro": 12
+     "kcal": 1732,
+     "prot": 85,
+     "calcio": 1049,
+     "fibra": 32,
+     "hierro": 12,
+     "carb": 220,
+     "sodio": 1225
     },
     {
      "dia": "Domingo",
@@ -6413,25 +8185,31 @@
      "prot": 97,
      "calcio": 878,
      "fibra": 34,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 199,
+     "sodio": 940
     }
    ],
    "verano": [
     {
      "dia": "Lunes",
-     "kcal": 1882,
-     "prot": 96,
-     "calcio": 1175,
-     "fibra": 32,
-     "hierro": 14
+     "kcal": 1738,
+     "prot": 87,
+     "calcio": 1134,
+     "fibra": 30,
+     "hierro": 12,
+     "carb": 200,
+     "sodio": 2003
     },
     {
      "dia": "Martes",
-     "kcal": 1557,
-     "prot": 80,
-     "calcio": 899,
-     "fibra": 36,
-     "hierro": 12
+     "kcal": 1614,
+     "prot": 84,
+     "calcio": 1124,
+     "fibra": 34,
+     "hierro": 11,
+     "carb": 216,
+     "sodio": 1258
     },
     {
      "dia": "Miércoles",
@@ -6439,7 +8217,9 @@
      "prot": 99,
      "calcio": 1100,
      "fibra": 35,
-     "hierro": 15
+     "hierro": 15,
+     "carb": 212,
+     "sodio": 1139
     },
     {
      "dia": "Jueves",
@@ -6447,7 +8227,9 @@
      "prot": 83,
      "calcio": 645,
      "fibra": 32,
-     "hierro": 13
+     "hierro": 13,
+     "carb": 172,
+     "sodio": 1625
     },
     {
      "dia": "Viernes",
@@ -6455,7 +8237,9 @@
      "prot": 84,
      "calcio": 1135,
      "fibra": 22,
-     "hierro": 9
+     "hierro": 9,
+     "carb": 192,
+     "sodio": 1828
     },
     {
      "dia": "Sábado",
@@ -6463,15 +8247,19 @@
      "prot": 84,
      "calcio": 806,
      "fibra": 23,
-     "hierro": 9
+     "hierro": 9,
+     "carb": 206,
+     "sodio": 1684
     },
     {
      "dia": "Domingo",
-     "kcal": 1703,
-     "prot": 82,
-     "calcio": 895,
-     "fibra": 32,
-     "hierro": 11
+     "kcal": 1724,
+     "prot": 91,
+     "calcio": 1183,
+     "fibra": 33,
+     "hierro": 12,
+     "carb": 217,
+     "sodio": 1024
     }
    ]
   }
@@ -6494,5 +8282,5 @@
   "verdura_salteado": "Verduras para salteado",
   "verdura_sopa": "Verduras para sopa"
  },
- "generado": "2026-11-12"
+ "generado": "2026-12-01"
 }
