@@ -4,6 +4,10 @@
 import html
 import os
 import sys
+import base64
+import io
+
+from PIL import Image
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -85,11 +89,14 @@ h2{font-size:clamp(21px,3vw,28px);color:var(--verde2);margin:38px 0 8px;border-b
 h3{font-size:18px;color:var(--terra);margin:24px 0 4px}
 p{margin:.5em 0}
 .meta{color:var(--gris);font-size:13.5px;font-style:italic}
-.hero{background:var(--verde);color:#fff;border-radius:16px;padding:52px 34px;margin-top:26px;text-align:center}
+.hero{background:var(--verde);color:#fff;border-radius:16px;padding:40px 38px;margin-top:26px;display:flex;gap:34px;align-items:center}
+.hero-texto{flex:1;text-align:left}
+.hero-img{width:280px;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.3);flex:0 0 auto}
+@media(max-width:780px){.hero{flex-direction:column;text-align:center;padding:32px 24px}.hero-texto{text-align:center}.hero-img{width:70%;max-width:320px}.hero-texto .datos{justify-content:center}}
 .hero .kicker{color:#f3c877;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-.hero h1{color:#fff;font-size:clamp(32px,6vw,56px);margin:12px 0 10px}
-.hero p{color:#dbe5d3;font-size:17px;margin:0}
-.datos{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.hero h1{color:#fff;font-size:clamp(28px,3.4vw,40px);margin:12px 0 10px;line-height:1.15}
+.hero p{color:#dbe5d3;font-size:16px;margin:0}
+.datos{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
 .datos span{background:rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-family:Arial,sans-serif;font-size:13px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
 a.card{display:block;text-decoration:none;color:inherit;background:var(--blanco);border:1px solid #e2d8c8;border-left:5px solid var(--terra);border-radius:10px;padding:16px 18px;transition:transform .12s}
@@ -179,19 +186,34 @@ def bloque_receta(r):
     return "\n".join(out)
 
 
+def _cover_b64():
+    img = Image.open(os.path.join(BASE, "portadas", "portada_ebook.jpg")).convert("RGB")
+    r = 760 / img.width
+    img = img.resize((760, int(img.height * r)), Image.LANCZOS)
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=82, optimize=True)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+COVER = _cover_b64()
+
+
 def construir():
     partes = []
     # hero
-    partes.append("""
+    partes.append(f"""
 <section id="inicio">
 <div class="hero">
-  <div class="kicker">Edición revisada · 2026</div>
-  <h1>Comer bien después de los 65</h1>
-  <p>8 semanas de menús, 66 recetas y listas de compras para cada estación.</p>
-  <div class="datos">
-    <span>2 menús</span><span>4 estaciones</span><span>66 recetas</span>
-    <span>Carbohidratos y sodio por porción</span><span>Diabetes · Hipertensión · Texturas</span>
+  <div class="hero-texto">
+    <div class="kicker">Edición revisada · 2026</div>
+    <h1>Comer bien después de los 65</h1>
+    <p>8 semanas de menús, 66 recetas y listas de compras para cada estación.</p>
+    <div class="datos">
+      <span>2 menús</span><span>4 estaciones</span><span>66 recetas</span>
+      <span>Carbohidratos y sodio por porción</span><span>Diabetes · Hipertensión · Texturas</span>
+    </div>
   </div>
+  <img class="hero-img" src="{COVER}" alt="Portada de Viandas Mayores">
 </div>
 <div class="grid">
   <a class="card" href="#menus"><h3>Menús por estación</h3><p>Invierno, otoño, primavera y verano, con dos semanas cada uno.</p></a>

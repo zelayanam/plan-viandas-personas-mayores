@@ -352,6 +352,7 @@ def nuevo_documento(nombre_pack):
     sec.right_margin = Cm(1.9)
     sec.header_distance = Cm(1.0)
     sec.footer_distance = Cm(1.0)
+    sec.different_first_page_header_footer = True
     est = doc.styles["Normal"]
     est.font.name = "Calibri"
     est.font.size = Pt(10.5)
@@ -366,50 +367,13 @@ def nuevo_documento(nombre_pack):
     return doc
 
 
-def portada(kicker, titulo, subtitulo, datos, pie):
-    for _ in range(6):
-        doc.add_paragraph()
-    t = doc.add_table(rows=1, cols=1)
-    t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    sin_bordes(t)
-    c = t.cell(0, 0)
-    sombrear(c, "2B4D38")
-    c.width = Cm(17.2)
-    c.text = ""
-    p = c.paragraphs[0]
-    p.paragraph_format.space_before = Pt(26)
-    p.paragraph_format.space_after = Pt(2)
-    r = p.add_run(kicker)
-    r.font.size = Pt(9)
-    r.font.bold = True
-    r.font.color.rgb = AMARILLO
-
-    p2 = c.add_paragraph()
-    p2.paragraph_format.space_before = Pt(4)
-    p2.paragraph_format.space_after = Pt(6)
-    r = p2.add_run(titulo)
-    r.font.size = Pt(34)
-    r.font.bold = True
-    r.font.color.rgb = BLANCO
-
-    p3 = c.add_paragraph()
-    p3.paragraph_format.space_after = Pt(24)
-    r = p3.add_run(subtitulo)
-    r.font.size = Pt(12)
-    r.font.color.rgb = RGBColor(0xDB, 0xE5, 0xD3)
-
-    doc.add_paragraph()
-    parrafo(pie, size=11, color=GRIS, align=WD_ALIGN_PARAGRAPH.CENTER, espacio_despues=18)
-
-    t = doc.add_table(rows=len(datos), cols=2)
-    t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    bordes_tabla(t, "E2D8C8", "6")
-    ancho_columnas(t, [5.2, 11.6])
-    for i, (k, v) in enumerate(datos):
-        celda_texto(t.cell(i, 0), k, bold=True, size=8.5, color=VERDE)
-        sombrear(t.cell(i, 0), CREMA)
-        celda_texto(t.cell(i, 1), v, size=9)
-    filas_sin_cortar(t)
+def portada(archivo):
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(0)
+    p.paragraph_format.space_before = Pt(0)
+    p.add_run().add_picture(os.path.join(BASE, "portadas", archivo), width=Cm(17.2))
+    doc.add_page_break()
 
 
 def tabla_resumen(filas, cabecera, anchos):
@@ -550,17 +514,7 @@ def pack_diabetes():
     prom_carb = sum(a["carb"] for _, a in tot) / 7
     prom_prot = sum(a["prot"] for _, a in tot) / 7
 
-    portada(
-        "PACK DIABETES  ·  VIANDAS MAYORES",
-        "Comer rico,\ncontar fácil",
-        "Siete días de menú con carbohidratos controlados,\nrecetas y lista de compras.",
-        [
-            ("Para quién", "Personas con diabetes tipo 2 y quienes cocinan para ellas."),
-            ("Cobertura diaria", f"{prom_carb:.0f} g de carbohidratos ({prom_carb/15:.0f} raciones) · "
-                                 f"{prom_prot:.0f} g de proteína"),
-            ("Qué incluye", f"Menú de 7 días, {len(ids_unicos)} recetas, lista de compras y guía de conteo."),
-        ],
-        "Una guía práctica para comer casero sin adivinar las porciones.")
+    portada("portada_diabetes.jpg")
 
     h1("Para quién es este pack")
     parrafo("Para la persona con diabetes tipo 2 que quiere comer casero sin adivinar cuántos "
@@ -674,16 +628,7 @@ def pack_hipertension():
     prom_na = sum(a["sodio"] for _, a in tot) / 7
     prom_prot = sum(a["prot"] for _, a in tot) / 7
 
-    portada(
-        "PACK HIPERTENSIÓN  ·  VIANDAS MAYORES",
-        "Sabor sin sal",
-        "Siete días de menú bajo en sodio,\nrecetas y lista de compras.",
-        [
-            ("Para quién", "Personas con hipertensión y quienes cocinan para ellas."),
-            ("Cobertura diaria", f"{prom_na:.0f} mg de sodio · {prom_prot:.0f} g de proteína"),
-            ("Qué incluye", f"Menú de 7 días, {len(ids_unicos)} recetas, lista de compras y guía de etiquetas."),
-        ],
-        "Una guía práctica para cocinar rico con poca sal.")
+    portada("portada_hipertension.jpg")
 
     h1("Para quién es este pack")
     parrafo("Para la persona con hipertensión que quiere cocinar rico sin sal, y para quien cocina "
@@ -804,4 +749,5 @@ def pack_hipertension():
 if __name__ == "__main__":
     pack_diabetes()
     pack_hipertension()
+
 

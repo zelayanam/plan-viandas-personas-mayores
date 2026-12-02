@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Genera un DOCX de letra grande para imprimir y lo convierte a PDF."""
 
 import os
@@ -36,6 +36,7 @@ sec.top_margin = Cm(2)
 sec.bottom_margin = Cm(2)
 sec.left_margin = Cm(2.2)
 sec.right_margin = Cm(2.2)
+sec.different_first_page_header_footer = True
 
 st = doc.styles["Normal"]
 st.font.name = "Calibri"
@@ -115,37 +116,11 @@ def tabla(filas, cabecera, anchos, size=12):
 
 
 # ---------------------------------------------------------------- portada
-for _ in range(6):
-    doc.add_paragraph()
 p = doc.add_paragraph()
 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = p.add_run("PLAN DE VIANDAS")
-r.font.size = Pt(20)
-r.bold = True
-r.font.color.rgb = TERRA
-
-p = doc.add_paragraph()
-p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = p.add_run("Comer bien\ndespués de los 65")
-r.font.size = Pt(44)
-r.bold = True
-r.font.color.rgb = VERDE
-
-doc.add_paragraph()
-p = doc.add_paragraph()
-p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = p.add_run("8 semanas de menús · 66 recetas · 4 estaciones")
-r.font.size = Pt(17)
-r.font.color.rgb = GRIS
-
-doc.add_paragraph()
-p = doc.add_paragraph()
-p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = p.add_run("Edición revisada · letra grande para imprimir")
-r.font.size = Pt(14)
-r.italic = True
-r.font.color.rgb = GRIS
-
+p.paragraph_format.space_after = Pt(0)
+p.paragraph_format.space_before = Pt(0)
+p.add_run().add_picture(os.path.join(BASE, "portadas", "portada_plan.jpg"), width=Cm(17.2))
 doc.add_page_break()
 h2("Cómo usar este cuaderno")
 par("Está pensado para imprimir y colgar en la heladera. Cada semana tiene cinco comidas por día, "
@@ -361,3 +336,4 @@ par("Versión 2.0 · diciembre de 2026.", size=12, italic=True, color=GRIS)
 salida = os.path.join(BASE, "Plan_Alimentario_Letra_Grande.docx")
 doc.save(salida)
 print("DOCX:", salida)
+

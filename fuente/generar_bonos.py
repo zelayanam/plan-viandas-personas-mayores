@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Genera el pack de bonos imprimibles (DOCX)."""
 
 import os
@@ -33,6 +33,7 @@ sec.top_margin = Cm(1.8)
 sec.bottom_margin = Cm(1.8)
 sec.left_margin = Cm(2)
 sec.right_margin = Cm(2)
+sec.different_first_page_header_footer = True
 st = doc.styles["Normal"]
 st.font.name = "Calibri"
 st.font.size = Pt(12)
@@ -122,18 +123,12 @@ def tabla(filas, cabecera, anchos, size=10.5, alto=None):
 
 
 # ---------------------------------------------------------------- portada
-for _ in range(5):
-    doc.add_paragraph()
-par("PACK DE BONOS", size=18, bold=True, color=TERRA, align=WD_ALIGN_PARAGRAPH.CENTER)
-par("Para arrancar hoy", size=40, bold=True, color=VERDE,
-    align=WD_ALIGN_PARAGRAPH.CENTER, after=4)
-par("Menú de 7 días · planilla semanal · guía de etiquetas · equivalencias",
-    size=15, color=GRIS, align=WD_ALIGN_PARAGRAPH.CENTER)
-doc.add_paragraph()
-par("Complemento del libro «Comer bien después de los 65»",
-    size=12, italic=True, color=GRIS, align=WD_ALIGN_PARAGRAPH.CENTER)
-doc.add_paragraph()
-par("Viandas Mayores · 2026", size=12, color=GRIS, align=WD_ALIGN_PARAGRAPH.CENTER)
+p = doc.add_paragraph()
+p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+p.paragraph_format.space_after = Pt(0)
+p.paragraph_format.space_before = Pt(0)
+p.add_run().add_picture(os.path.join(BASE, "portadas", "portada_bonos.jpg"), width=Cm(17.2))
+doc.add_page_break()
 
 # ---------------------------------------------------------------- bono 1
 h1("Bono 1 · Menú de arranque de 7 días")
@@ -282,3 +277,4 @@ par("Este pack es un complemento educativo del libro. No reemplaza la consulta m
 salida = os.path.join(BASE, "Bonus_Viandas_Mayores.docx")
 doc.save(salida)
 print("DOCX:", salida)
+

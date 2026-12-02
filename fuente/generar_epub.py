@@ -3,6 +3,7 @@
 
 import html
 import os
+import shutil
 import sys
 import uuid
 import zipfile
@@ -436,6 +437,15 @@ def seccion_autoria():
     c.append(f"<div class='alerta'>{e(m.get('aviso',''))}</div>")
     c.append("<p class='meta'>Versión 2.0 · diciembre de 2026.</p>")
     return pagina("Autoría y fuentes", "\n".join(c))
+
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def portada():
+    os.makedirs("epub-build", exist_ok=True)
+    shutil.copyfile(os.path.join(BASE_DIR, "portadas", "portada_ebook.jpg"),
+                    "epub-build/cover.jpg")
 
 
 def construir():

@@ -1,7 +1,8 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Genera el documento Word del plan de viandas."""
 
 import math
+import os
 
 from docx import Document
 from docx.enum.section import WD_SECTION
@@ -15,6 +16,7 @@ import colectar
 
 D = colectar.datos
 REC = {r["id"]: r for r in D["recetas"]}
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 VERDE = RGBColor(0x2B, 0x4D, 0x38)
 VERDE2 = RGBColor(0x3D, 0x6B, 0x50)
@@ -294,6 +296,7 @@ sec.left_margin = Cm(1.9)
 sec.right_margin = Cm(1.9)
 sec.header_distance = Cm(1.0)
 sec.footer_distance = Cm(1.0)
+sec.different_first_page_header_footer = True
 
 est = doc.styles["Normal"]
 est.font.name = "Calibri"
@@ -329,63 +332,12 @@ for run in ftr.runs:
     run.font.color.rgb = GRIS
 
 # ============================================================== PORTADA
-for _ in range(6):
-    doc.add_paragraph()
-
-t = doc.add_table(rows=1, cols=1)
-t.alignment = WD_TABLE_ALIGNMENT.CENTER
-sin_bordes(t)
-c = t.cell(0, 0)
-sombrear(c, "2B4D38")
-c.width = Cm(17.2)
-c.text = ""
-p = c.paragraphs[0]
-p.paragraph_format.space_before = Pt(26)
-p.paragraph_format.space_after = Pt(2)
-r = p.add_run("PLAN DE VIANDAS  ·  ARGENTINA")
-r.font.size = Pt(9)
-r.font.bold = True
-r.font.color.rgb = RGBColor(0xF3, 0xC8, 0x77)
-
-p2 = c.add_paragraph()
-p2.paragraph_format.space_before = Pt(4)
-p2.paragraph_format.space_after = Pt(6)
-r = p2.add_run("Comer bien\ndespués de los 65")
-r.font.size = Pt(34)
-r.font.bold = True
-r.font.color.rgb = BLANCO
-
-p3 = c.add_paragraph()
-p3.paragraph_format.space_after = Pt(24)
-r = p3.add_run("Ocho semanas de menús, recetas y cantidades para cocinar,\nenvasar y mantener la fuerza, los huesos y la energía.")
-r.font.size = Pt(12)
-r.font.color.rgb = RGBColor(0xDB, 0xE5, 0xD3)
-
-doc.add_paragraph()
-parrafo("Una guía práctica para familias, cuidadores y personas mayores que quieren "
-        "comer mejor sin complicarse. Con productos de estación de todo el año.",
-        size=11, color=GRIS, align=WD_ALIGN_PARAGRAPH.CENTER, espacio_despues=18)
-
-# recuadro de datos
-t = doc.add_table(rows=3, cols=2)
-t.alignment = WD_TABLE_ALIGNMENT.CENTER
-bordes_tabla(t, "E2D8C8", "6")
-ancho_columnas(t, [5.2, 11.6])
-datos_portada = [
-    ("Para quién", "Adultos mayores de 65 años, con o sin dentadura completa, actividad física liviana."),
-    ("Cobertura diaria", f"{D['meta']['energia_objetivo']} · {D['meta']['proteina_objetivo']} · "
-                         f"{D['meta']['calcio_objetivo']} de calcio"),
-    ("Cómo está armado", "8 semanas (2 menús × 4 estaciones) × 5 comidas, con 66 recetas y lista de compras."),
-]
-for i, (k, v) in enumerate(datos_portada):
-    celda_texto(t.cell(i, 0), k, bold=True, size=9, color=VERDE)
-    sombrear(t.cell(i, 0), CREMA)
-    celda_texto(t.cell(i, 1), v, size=9, color=NEGRO)
-    sombrear(t.cell(i, 1), "FFFDF9")
-
-doc.add_paragraph()
-parrafo("Actualizado en noviembre de 2026  ·  Versión 1.0", size=9, color=GRIS,
-        align=WD_ALIGN_PARAGRAPH.CENTER)
+p = doc.add_paragraph()
+p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+p.paragraph_format.space_after = Pt(0)
+p.paragraph_format.space_before = Pt(0)
+p.add_run().add_picture(os.path.join(BASE_DIR, "portadas", "portada_plan.jpg"), width=Cm(17.2))
+doc.add_page_break()
 
 # ============================================================== CONTENIDO
 h1("Contenido")
@@ -943,3 +895,4 @@ parrafo("Este material es una guía educativa general y no reemplaza la consulta
 
 doc.save("Plan_Alimentario_Adultos_Mayores.docx")
 print("DOCX generado")
+
