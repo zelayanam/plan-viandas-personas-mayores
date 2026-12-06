@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="es">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+<dc:identifier id="uid">urn:uuid:a83ab8f4-8483-5588-93e1-f74ffa6136ee</dc:identifier>
+<dc:title>Viandas Mayores · Plan de comidas para personas mayores</dc:title>
+<dc:creator>Viandas Mayores</dc:creator>
+<dc:language>es</dc:language>
+<dc:date>2026-12-02</dc:date>
+<dc:description>8 semanas de menús, 66 recetas, listas de compras, carbohidratos y sodio por porción, y capítulos para diabetes, hipertensión, disfagia y alergias.</dc:description>
+<meta property="dcterms:modified">2026-12-01T00:00:00Z</meta>
+<meta name="cover" content="cover"/>
+</metadata>
+<manifest>
+<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+<item id="css" href="styles.css" media-type="text/css"/>
+<item id="cover" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+<item id="portada" href="text/portada.xhtml" media-type="application/xhtml+xml"/>
+<item id="d0" href="text/intro.xhtml" media-type="application/xhtml+xml"/>
+<item id="d1" href="text/menus.xhtml" media-type="application/xhtml+xml"/>
+<item id="d2" href="text/recetas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d3" href="text/compras.xhtml" media-type="application/xhtml+xml"/>
+<item id="d4" href="text/viandas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d5" href="text/nutricion.xhtml" media-type="application/xhtml+xml"/>
+<item id="d6" href="text/diabetes.xhtml" media-type="application/xhtml+xml"/>
+<item id="d7" href="text/hipertension.xhtml" media-type="application/xhtml+xml"/>
+<item id="d8" href="text/texturas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d9" href="text/alergias.xhtml" media-type="application/xhtml+xml"/>
+<item id="d10" href="text/equivalencias.xhtml" media-type="application/xhtml+xml"/>
+<item id="d11" href="text/autoria.xhtml" media-type="application/xhtml+xml"/>
+<item id="d12" href="text/receta_des_pan_queso.xhtml" media-type="application/xhtml+xml"/>
+<item id="d13" href="text/receta_des_avena.xhtml" media-type="application/xhtml+xml"/>
+<item id="d14" href="text/receta_des_yogur_fruta.xhtml" media-type="application/xhtml+xml"/>
+<item id="d15" href="text/receta_des_huevo_tomate.xhtml" media-type="application/xhtml+xml"/>
+<item id="d16" href="text/receta_des_licuado.xhtml" media-type="application/xhtml+xml"/>
+<item id="d17" href="text/receta_col_fruta_nueces.xhtml" media-type="application/xhtml+xml"/>
+<item id="d18" href="text/receta_col_yogur_avena.xhtml" media-type="application/xhtml+xml"/>
+<item id="d19" href="text/receta_col_pan_queso.xhtml" media-type="application/xhtml+xml"/>
+<item id="d20" href="text/receta_col_huevo_zanahoria.xhtml" media-type="application/xhtml+xml"/>
+<item id="d21" href="text/receta_col_citrico_almendras.xhtml" media-type="application/xhtml+xml"/>
+<item id="d22" href="text/receta_col_queso_pera.xhtml" media-type="application/xhtml+xml"/>
+<item id="d23" href="text/receta_mer_yogur_avena.xhtml" media-type="application/xhtml+xml"/>
+<item id="d24" href="text/receta_mer_tostadas_queso.xhtml" media-type="application/xhtml+xml"/>
+<item id="d25" href="text/receta_mer_palta.xhtml" media-type="application/xhtml+xml"/>
+<item id="d26" href="text/receta_mer_budin_banana.xhtml" media-type="application/xhtml+xml"/>
+<item id="d27" href="text/receta_mer_leche_vainillas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d28" href="text/receta_pollo_horno_batata.xhtml" media-type="application/xhtml+xml"/>
+<item id="d29" href="text/receta_tortilla_acelga.xhtml" media-type="application/xhtml+xml"/>
+<item id="d30" href="text/receta_guiso_lentejas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d31" href="text/receta_merluza_pure_calabaza.xhtml" media-type="application/xhtml+xml"/>
+<item id="d32" href="text/receta_albondigas_arroz.xhtml" media-type="application/xhtml+xml"/>
+<item id="d33" href="text/receta_sopa_verduras_huevo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d34" href="text/receta_milanesa_pollo_horno.xhtml" media-type="application/xhtml+xml"/>
+<item id="d35" href="text/receta_revuelto_zapallitos.xhtml" media-type="application/xhtml+xml"/>
+<item id="d36" href="text/receta_tarta_acelga_ricota.xhtml" media-type="application/xhtml+xml"/>
+<item id="d37" href="text/receta_salteado_pollo_arroz.xhtml" media-type="application/xhtml+xml"/>
+<item id="d38" href="text/receta_merluza_papas_horno.xhtml" media-type="application/xhtml+xml"/>
+<item id="d39" href="text/receta_sopa_lentejas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d40" href="text/receta_carne_horno_ensalada_papa.xhtml" media-type="application/xhtml+xml"/>
+<item id="d41" href="text/receta_zapallitos_rellenos.xhtml" media-type="application/xhtml+xml"/>
+<item id="d42" href="text/receta_merluza_mediterranea.xhtml" media-type="application/xhtml+xml"/>
+<item id="d43" href="text/receta_tortilla_espinaca.xhtml" media-type="application/xhtml+xml"/>
+<item id="d44" href="text/receta_pollo_curry.xhtml" media-type="application/xhtml+xml"/>
+<item id="d45" href="text/receta_sopa_zapallo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d46" href="text/receta_ensalada_garbanzos_atun.xhtml" media-type="application/xhtml+xml"/>
+<item id="d47" href="text/receta_budin_verduras.xhtml" media-type="application/xhtml+xml"/>
+<item id="d48" href="text/receta_carne_salteada_fideos.xhtml" media-type="application/xhtml+xml"/>
+<item id="d49" href="text/receta_tortilla_papa_horno.xhtml" media-type="application/xhtml+xml"/>
+<item id="d50" href="text/receta_merluza_pure_espinaca.xhtml" media-type="application/xhtml+xml"/>
+<item id="d51" href="text/receta_arroz_pollo_wok.xhtml" media-type="application/xhtml+xml"/>
+<item id="d52" href="text/receta_guiso_garbanzos.xhtml" media-type="application/xhtml+xml"/>
+<item id="d53" href="text/receta_tarta_puerro.xhtml" media-type="application/xhtml+xml"/>
+<item id="d54" href="text/receta_pollo_relleno_quinoa.xhtml" media-type="application/xhtml+xml"/>
+<item id="d55" href="text/receta_sopa_calabaza.xhtml" media-type="application/xhtml+xml"/>
+<item id="d56" href="text/receta_v_ensalada_pollo_quinoa.xhtml" media-type="application/xhtml+xml"/>
+<item id="d57" href="text/receta_v_ensalada_atun_garbanzos.xhtml" media-type="application/xhtml+xml"/>
+<item id="d58" href="text/receta_v_gazpacho_huevo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d59" href="text/receta_v_wrap_pollo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d60" href="text/receta_v_ensalada_lentejas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d61" href="text/receta_v_merluza_limon_papa.xhtml" media-type="application/xhtml+xml"/>
+<item id="d62" href="text/receta_v_salpicon_pollo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d63" href="text/receta_v_caprese.xhtml" media-type="application/xhtml+xml"/>
+<item id="d64" href="text/receta_v_tartar_tomate_palta.xhtml" media-type="application/xhtml+xml"/>
+<item id="d65" href="text/receta_v_pollo_vapor.xhtml" media-type="application/xhtml+xml"/>
+<item id="d66" href="text/receta_v_ensalada_arroz_atun.xhtml" media-type="application/xhtml+xml"/>
+<item id="d67" href="text/receta_v_sandwich_pollo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d68" href="text/receta_v_sopa_melon.xhtml" media-type="application/xhtml+xml"/>
+<item id="d69" href="text/receta_v_tortilla_zapallito_plancha.xhtml" media-type="application/xhtml+xml"/>
+<item id="d70" href="text/receta_v_ensalada_papa_huevo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d71" href="text/receta_v_ensalada_frutas.xhtml" media-type="application/xhtml+xml"/>
+<item id="d72" href="text/receta_v_ensalada_quinoa_verduras.xhtml" media-type="application/xhtml+xml"/>
+<item id="d73" href="text/receta_p_arvejas_huevo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d74" href="text/receta_p_esparragos_huevo.xhtml" media-type="application/xhtml+xml"/>
+<item id="d75" href="text/receta_p_pollo_plancha.xhtml" media-type="application/xhtml+xml"/>
+<item id="d76" href="text/receta_p_tarta_zapallito_fria.xhtml" media-type="application/xhtml+xml"/>
+<item id="d77" href="text/receta_p_sopa_arvejas.xhtml" media-type="application/xhtml+xml"/>
+</manifest>
+<spine>
+<itemref idref="portada"/>
+<itemref idref="d0"/>
+<itemref idref="d1"/>
+<itemref idref="d2"/>
+<itemref idref="d3"/>
+<itemref idref="d4"/>
+<itemref idref="d5"/>
+<itemref idref="d6"/>
+<itemref idref="d7"/>
+<itemref idref="d8"/>
+<itemref idref="d9"/>
+<itemref idref="d10"/>
+<itemref idref="d11"/>
+<itemref idref="d12"/>
+<itemref idref="d13"/>
+<itemref idref="d14"/>
+<itemref idref="d15"/>
+<itemref idref="d16"/>
+<itemref idref="d17"/>
+<itemref idref="d18"/>
+<itemref idref="d19"/>
+<itemref idref="d20"/>
+<itemref idref="d21"/>
+<itemref idref="d22"/>
+<itemref idref="d23"/>
+<itemref idref="d24"/>
+<itemref idref="d25"/>
+<itemref idref="d26"/>
+<itemref idref="d27"/>
+<itemref idref="d28"/>
+<itemref idref="d29"/>
+<itemref idref="d30"/>
+<itemref idref="d31"/>
+<itemref idref="d32"/>
+<itemref idref="d33"/>
+<itemref idref="d34"/>
+<itemref idref="d35"/>
+<itemref idref="d36"/>
+<itemref idref="d37"/>
+<itemref idref="d38"/>
+<itemref idref="d39"/>
+<itemref idref="d40"/>
+<itemref idref="d41"/>
+<itemref idref="d42"/>
+<itemref idref="d43"/>
+<itemref idref="d44"/>
+<itemref idref="d45"/>
+<itemref idref="d46"/>
+<itemref idref="d47"/>
+<itemref idref="d48"/>
+<itemref idref="d49"/>
+<itemref idref="d50"/>
+<itemref idref="d51"/>
+<itemref idref="d52"/>
+<itemref idref="d53"/>
+<itemref idref="d54"/>
+<itemref idref="d55"/>
+<itemref idref="d56"/>
+<itemref idref="d57"/>
+<itemref idref="d58"/>
+<itemref idref="d59"/>
+<itemref idref="d60"/>
+<itemref idref="d61"/>
+<itemref idref="d62"/>
+<itemref idref="d63"/>
+<itemref idref="d64"/>
+<itemref idref="d65"/>
+<itemref idref="d66"/>
+<itemref idref="d67"/>
+<itemref idref="d68"/>
+<itemref idref="d69"/>
+<itemref idref="d70"/>
+<itemref idref="d71"/>
+<itemref idref="d72"/>
+<itemref idref="d73"/>
+<itemref idref="d74"/>
+<itemref idref="d75"/>
+<itemref idref="d76"/>
+<itemref idref="d77"/>
+</spine>
+</package>

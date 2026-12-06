@@ -21,17 +21,5 @@ venv/
 # Autenticacion temporal
 .gh-auth/
 
-# Investigacion de mercado
-ads/
-
-# Muestras y exploraciones
-muestras/
-qa-fotos/
-
-# Intermedios
+# Intermedios de construccion
 epub-build/
-anuncios-fotos/
-
-# Visor local
-web-ebook/
-portadas-fotos/
